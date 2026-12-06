@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="svg1576" width="64" height="64" version="1.1" viewBox="0 0 33.867 33.867" xmlns:c2pa="http://c2pa.org/manifest">
+ <defs>
+  <radialGradient id="radialGradient1506" cx="17.081" cy="3.8306" r="14.544" gradientTransform="matrix(2.242 0 0 1.8353 -21.227 -3.2477)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#7ed261" offset="0"/>
+   <stop stop-color="#49bd4c" offset="1"/>
+  </radialGradient>
+  <linearGradient id="linearGradient2894" x1="16.932" x2="16.932" y1="5.8012" y2="29.238" gradientTransform="translate(-.012356 -.048002)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#151515" offset="0"/>
+   <stop stop-color="#262626" offset="1"/>
+  </linearGradient>
+ </defs>
+ <g id="layer1">
+  <g transform="matrix(.97573 0 0 .97573 -65.761 -37.251)" fill="none" opacity=".295" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".02">
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width=".1"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width=".2"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width=".3"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width=".4"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width=".5"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width=".6"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width=".7"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width=".8"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="1.2"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="1.4"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="1.6"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="1.8"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="2"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="2.2"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="2.6"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="3"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="3.4"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="3.8"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="4.2"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="4.6"/>
+   <rect x="69.5661" y="40.3473" width="30.3712" height="30.3712" rx="7.0503" ry="7.0503" stroke-width="5"/>
+  </g>
+  <rect x="2.1167" y="2.1167" width="29.6336" height="29.6336" rx="6.8792" ry="6.8792" fill="url(#radialGradient1506)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.688"/>
+  <rect x="4.337" y="4.4237" width="25.181" height="25.181" rx="5.0418" ry="5.0418" fill="url(#linearGradient2894)" opacity=".95" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.688"/>
+  <g fill="#5dbf50" transform="translate(16.9275 17.014) scale(12.9) translate(-0.596 0.3645)">
+   <path d="M0.696,0L0.527,0C0.516,0 0.507,-0.003 0.5,-0.008C0.493,-0.013 0.488,-0.02 0.484,-0.027L0.338,-0.282C0.335,-0.275 0.332,-0.268 0.329,-0.263L0.193,-0.027C0.188,-0.02 0.182,-0.014 0.176,-0.009C0.17,-0.003 0.162,0 0.152,0L-0.007,0L0.228,-0.375L0.003,-0.729L0.172,-0.729C0.183,-0.729 0.191,-0.727 0.196,-0.724C0.201,-0.721 0.205,-0.717 0.21,-0.71L0.355,-0.465C0.356,-0.469 0.358,-0.473 0.36,-0.477C0.362,-0.481 0.365,-0.485 0.368,-0.49L0.495,-0.708C0.499,-0.715 0.504,-0.72 0.509,-0.724C0.514,-0.727 0.521,-0.729 0.529,-0.729L0.691,-0.729L0.462,-0.382L0.696,0Z"/>
+   <path transform="translate(0.69 0)" d="M0.509,-0.135L0.509,0L0.07,0L0.07,-0.729L0.239,-0.729L0.239,-0.135L0.509,-0.135Z"/>
+  </g>
+ </g>
+</svg>
