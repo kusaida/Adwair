@@ -598,8 +598,14 @@ fi
 if [[ -n "$INDEX_THEME" ]]; then
     if [[ "$DRY_RUN" -eq 1 ]]; then
         echo "Would copy: $INDEX_THEME -> $DEST_BASE/"
+        echo "Would set Name=$THEME_NAME in: $DEST_BASE/index.theme"
     else
         cp -f "$INDEX_THEME" "$DEST_BASE/"
+        awk -v name="$THEME_NAME" '
+            /^Name=/ { print "Name=" name; next }
+            { print }
+        ' "$DEST_BASE/index.theme" > "$DEST_BASE/index.theme.tmp" \
+            && mv -f "$DEST_BASE/index.theme.tmp" "$DEST_BASE/index.theme"
     fi
 else
     warn "index.theme not found next to $SCRIPT_DIR or in $SRC_DIR — skipping."
