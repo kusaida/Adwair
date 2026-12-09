@@ -1,0 +1,1505 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="64" height="64" viewBox="0 0 64 64" version="1.1">
+ <defs>
+  <image id="img1" width="251" height="251" xlink:href="data:image/png;base64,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"/>
+  <clipPath id="p"><path d="m17 4h30c7.18 0 13 5.82 13 13v30c0 7.18-5.82 13-13 13h-30c-7.18 0-13-5.82-13-13v-30c0-7.18 5.82-13 13-13z"/></clipPath>
+  <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#f1efeb"/>
+   <stop offset="1" stop-color="#fdfcfc"/>
+  </linearGradient>
+ </defs>
+ <use xlink:href="#img1" transform="matrix(.243,0,0,.247,1.559,1.999)"/>
+ <g clip-path="url(#p)">
+  <path d="m17 4h30c7.18 0 13 5.82 13 13v30c0 7.18-5.82 13-13 13h-30c-7.18 0-13-5.82-13-13v-30c0-7.18 5.82-13 13-13z" fill="url(#plate)"/>
+  <g transform="translate(12.0982 12.1293) scale(0.31097)"><defs
+     id="lg-xemu-defs24"><clipPath
+       id="lg-xemu-SVGID_2_">
+        <use
+   xlink:href="#SVGID_1_"
+   overflow="visible"
+   id="lg-xemu-use5" />
+      </clipPath><linearGradient
+       id="lg-xemu-SVGID_16_"
+       gradientUnits="userSpaceOnUse"
+       x1="8"
+       y1="104.2421"
+       x2="130.64841"
+       y2="104.2421">
+          <stop
+   offset="0"
+   style="stop-color:#F4B400;stop-opacity:0.4"
+   id="lg-xemu-stop119" />
+          <stop
+   offset="0.0863"
+   style="stop-color:#F2A700;stop-opacity:0.2954"
+   id="lg-xemu-stop121" />
+          <stop
+   offset="0.2188"
+   style="stop-color:#F19800;stop-opacity:0.1348"
+   id="lg-xemu-stop123" />
+          <stop
+   offset="0.33"
+   style="stop-color:#F09300;stop-opacity:0"
+   id="lg-xemu-stop125" />
+        </linearGradient><clipPath
+       id="lg-xemu-SVGID_15_">
+          <use
+   xlink:href="#lg-xemu-SVGID_14_"
+   overflow="visible"
+   id="lg-xemu-use116" />
+        </clipPath><clipPath
+       id="lg-xemu-SVGID_11_">
+          <use
+   xlink:href="#lg-xemu-SVGID_10_"
+   overflow="visible"
+   id="lg-xemu-use86" />
+        </clipPath><linearGradient
+       id="lg-xemu-SVGID_12_"
+       gradientUnits="userSpaceOnUse"
+       x1="29.336599"
+       y1="75.020599"
+       x2="81.836601"
+       y2="44.353901">
+            <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.6"
+   id="lg-xemu-stop95" />
+            <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop97" />
+          </linearGradient><linearGradient
+       id="lg-xemu-SVGID_9_"
+       gradientUnits="userSpaceOnUse"
+       x1="121.8721"
+       y1="50.074501"
+       x2="136.2861"
+       y2="113.0091">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.3"
+   id="lg-xemu-stop74" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop76" />
+        </linearGradient><linearGradient
+       id="lg-xemu-SVGID_5_"
+       gradientUnits="userSpaceOnUse"
+       x1="118.568"
+       y1="169.112"
+       x2="54.575699"
+       y2="131.5679">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop38" />
+          <stop
+   offset="0.33"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop40" />
+        </linearGradient><linearGradient
+       id="lg-xemu-SVGID_4_"
+       gradientUnits="userSpaceOnUse"
+       x1="30.428699"
+       y1="74.399002"
+       x2="86.541298"
+       y2="41.609501">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop25" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop27" />
+        </linearGradient><polygon
+       id="lg-xemu-SVGID_10_"
+       points="130.65,116 91.77,184 184,184 184,56 96,56 " /><polyline
+       id="lg-xemu-SVGID_14_"
+       points="61.36,116 96,56 184,56 184,8 21.97,8 21.97,48.34           " /><clipPath
+       id="lg-xemu-SVGID_2_-3">
+        <use
+   xlink:href="#SVGID_1_"
+   overflow="visible"
+   id="lg-xemu-use5-6" />
+      </clipPath><linearGradient
+       id="lg-xemu-SVGID_16_-7"
+       gradientUnits="userSpaceOnUse"
+       x1="8"
+       y1="104.2421"
+       x2="130.64841"
+       y2="104.2421">
+          <stop
+   offset="0"
+   style="stop-color:#F4B400;stop-opacity:0.4"
+   id="lg-xemu-stop119-5" />
+          <stop
+   offset="0.0863"
+   style="stop-color:#F2A700;stop-opacity:0.2954"
+   id="lg-xemu-stop121-3" />
+          <stop
+   offset="0.2188"
+   style="stop-color:#F19800;stop-opacity:0.1348"
+   id="lg-xemu-stop123-5" />
+          <stop
+   offset="0.33"
+   style="stop-color:#F09300;stop-opacity:0"
+   id="lg-xemu-stop125-6" />
+        </linearGradient><clipPath
+       id="lg-xemu-SVGID_15_-2">
+          <use
+   xlink:href="#lg-xemu-SVGID_14_-4"
+   overflow="visible"
+   id="lg-xemu-use116-9" />
+        </clipPath><clipPath
+       id="lg-xemu-SVGID_11_-1">
+          <use
+   xlink:href="#lg-xemu-SVGID_10_-3"
+   overflow="visible"
+   id="lg-xemu-use86-2" />
+        </clipPath><linearGradient
+       id="lg-xemu-SVGID_12_-7"
+       gradientUnits="userSpaceOnUse"
+       x1="29.336599"
+       y1="75.020599"
+       x2="81.836601"
+       y2="44.353901">
+            <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.6"
+   id="lg-xemu-stop95-0" />
+            <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop97-9" />
+          </linearGradient><linearGradient
+       id="lg-xemu-SVGID_9_-3"
+       gradientUnits="userSpaceOnUse"
+       x1="121.8721"
+       y1="50.074501"
+       x2="136.2861"
+       y2="113.0091">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.3"
+   id="lg-xemu-stop74-6" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop76-0" />
+        </linearGradient><linearGradient
+       id="lg-xemu-SVGID_5_-6"
+       gradientUnits="userSpaceOnUse"
+       x1="118.568"
+       y1="169.112"
+       x2="54.575699"
+       y2="131.5679">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop38-2" />
+          <stop
+   offset="0.33"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop40-6" />
+        </linearGradient><linearGradient
+       id="lg-xemu-SVGID_4_-1"
+       gradientUnits="userSpaceOnUse"
+       x1="30.428699"
+       y1="74.399002"
+       x2="86.541298"
+       y2="41.609501">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop25-8" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop27-7" />
+        </linearGradient><polygon
+       id="lg-xemu-SVGID_10_-3"
+       points="130.65,116 91.77,184 184,184 184,56 96,56 " /><polyline
+       id="lg-xemu-SVGID_14_-4"
+       points="61.36,116 96,56 184,56 184,8 21.97,8 21.97,48.34           " /><clipPath
+       id="lg-xemu-SVGID_2_-5">
+        <use
+   xlink:href="#SVGID_1_"
+   overflow="visible"
+   id="lg-xemu-use5-4" />
+      </clipPath><linearGradient
+       id="lg-xemu-SVGID_16_-74"
+       gradientUnits="userSpaceOnUse"
+       x1="8"
+       y1="104.2421"
+       x2="130.64841"
+       y2="104.2421">
+          <stop
+   offset="0"
+   style="stop-color:#F4B400;stop-opacity:0.4"
+   id="lg-xemu-stop119-52" />
+          <stop
+   offset="0.0863"
+   style="stop-color:#F2A700;stop-opacity:0.2954"
+   id="lg-xemu-stop121-5" />
+          <stop
+   offset="0.2188"
+   style="stop-color:#F19800;stop-opacity:0.1348"
+   id="lg-xemu-stop123-4" />
+          <stop
+   offset="0.33"
+   style="stop-color:#F09300;stop-opacity:0"
+   id="lg-xemu-stop125-7" />
+        </linearGradient><clipPath
+       id="lg-xemu-SVGID_15_-4">
+          <use
+   xlink:href="#lg-xemu-SVGID_14_-9"
+   overflow="visible"
+   id="lg-xemu-use116-4" />
+        </clipPath><clipPath
+       id="lg-xemu-SVGID_11_-7">
+          <use
+   xlink:href="#lg-xemu-SVGID_10_-1"
+   overflow="visible"
+   id="lg-xemu-use86-8" />
+        </clipPath><linearGradient
+       id="lg-xemu-SVGID_12_-6"
+       gradientUnits="userSpaceOnUse"
+       x1="29.336599"
+       y1="75.020599"
+       x2="81.836601"
+       y2="44.353901">
+            <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.6"
+   id="lg-xemu-stop95-8" />
+            <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop97-8" />
+          </linearGradient><linearGradient
+       id="lg-xemu-SVGID_9_-1"
+       gradientUnits="userSpaceOnUse"
+       x1="121.8721"
+       y1="50.074501"
+       x2="136.2861"
+       y2="113.0091">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.3"
+   id="lg-xemu-stop74-4" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop76-9" />
+        </linearGradient><linearGradient
+       id="lg-xemu-SVGID_5_-9"
+       gradientUnits="userSpaceOnUse"
+       x1="118.568"
+       y1="169.112"
+       x2="54.575699"
+       y2="131.5679">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop38-26" />
+          <stop
+   offset="0.33"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop40-64" />
+        </linearGradient><linearGradient
+       id="lg-xemu-SVGID_4_-8"
+       gradientUnits="userSpaceOnUse"
+       x1="30.428699"
+       y1="74.399002"
+       x2="86.541298"
+       y2="41.609501">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop25-7" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop27-1" />
+        </linearGradient><polygon
+       id="lg-xemu-SVGID_10_-1"
+       points="130.65,116 91.77,184 184,184 184,56 96,56 " /><polyline
+       id="lg-xemu-SVGID_14_-9"
+       points="61.36,116 96,56 184,56 184,8 21.97,8 21.97,48.34           " /><clipPath
+       id="lg-xemu-SVGID_2_-8">
+        <use
+   xlink:href="#SVGID_1_"
+   overflow="visible"
+   id="lg-xemu-use5-48" />
+      </clipPath><linearGradient
+       id="lg-xemu-SVGID_4_-10"
+       gradientUnits="userSpaceOnUse"
+       x1="30.428699"
+       y1="74.399002"
+       x2="86.541298"
+       y2="41.609501">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop25-3" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop27-0" />
+        </linearGradient><linearGradient
+       id="lg-xemu-SVGID_5_-4"
+       gradientUnits="userSpaceOnUse"
+       x1="118.568"
+       y1="169.112"
+       x2="54.575699"
+       y2="131.5679">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop38-4" />
+          <stop
+   offset="0.33"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop40-4" />
+        </linearGradient><linearGradient
+       id="lg-xemu-SVGID_9_-4"
+       gradientUnits="userSpaceOnUse"
+       x1="121.8721"
+       y1="50.074501"
+       x2="136.2861"
+       y2="113.0091">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.3"
+   id="lg-xemu-stop74-7" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop76-6" />
+        </linearGradient><clipPath
+       id="lg-xemu-SVGID_11_-3">
+          <use
+   xlink:href="#lg-xemu-SVGID_10_-33"
+   overflow="visible"
+   id="lg-xemu-use86-1" />
+        </clipPath><linearGradient
+       id="lg-xemu-SVGID_12_-75"
+       gradientUnits="userSpaceOnUse"
+       x1="29.336599"
+       y1="75.020599"
+       x2="81.836601"
+       y2="44.353901">
+            <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.6"
+   id="lg-xemu-stop95-9" />
+            <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop97-6" />
+          </linearGradient><linearGradient
+       id="lg-xemu-SVGID_16_-2"
+       gradientUnits="userSpaceOnUse"
+       x1="8"
+       y1="104.2421"
+       x2="130.64841"
+       y2="104.2421">
+          <stop
+   offset="0"
+   style="stop-color:#F4B400;stop-opacity:0.4"
+   id="lg-xemu-stop119-1" />
+          <stop
+   offset="0.0863"
+   style="stop-color:#F2A700;stop-opacity:0.2954"
+   id="lg-xemu-stop121-7" />
+          <stop
+   offset="0.2188"
+   style="stop-color:#F19800;stop-opacity:0.1348"
+   id="lg-xemu-stop123-8" />
+          <stop
+   offset="0.33"
+   style="stop-color:#F09300;stop-opacity:0"
+   id="lg-xemu-stop125-5" />
+        </linearGradient><clipPath
+       id="lg-xemu-SVGID_15_-7">
+          <use
+   xlink:href="#lg-xemu-SVGID_14_-97"
+   overflow="visible"
+   id="lg-xemu-use116-41" />
+        </clipPath><polygon
+       id="lg-xemu-SVGID_10_-33"
+       points="130.65,116 91.77,184 184,184 184,56 96,56 " /><polyline
+       id="lg-xemu-SVGID_14_-97"
+       points="61.36,116 96,56 184,56 184,8 21.97,8 21.97,48.34           " /><linearGradient
+       id="lg-xemu-a"
+       gradientUnits="userSpaceOnUse"
+       x1="37.000977"
+       x2="123.27344"
+       y1="121.84668"
+       y2="121.84668"
+       gradientTransform="matrix(0.99850482,0,0,0.98183124,0.1854,3.355084)"><stop
+         offset="0"
+         stop-color="#deddda"
+         id="lg-xemu-stop1"
+         style="stop-color:#0a240c;stop-opacity:1;" /><stop
+         offset="0.36981499"
+         stop-color="#deddda"
+         id="lg-xemu-stop2"
+         style="stop-color:#81dc8a;stop-opacity:1;" /><stop
+         offset="0.78840399"
+         stop-color="#deddda"
+         id="lg-xemu-stop3"
+         style="stop-color:#0a240c;stop-opacity:1;" /><stop
+         offset="1"
+         stop-color="#f6f5f4"
+         id="lg-xemu-stop4"
+         style="stop-color:#81dc8a;stop-opacity:1;" /></linearGradient><linearGradient
+       id="lg-xemu-linearGradient5084"><stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="lg-xemu-stop5086" /><stop
+         style="stop-color:#000000;stop-opacity:0;"
+         offset="1"
+         id="lg-xemu-stop5088" /></linearGradient><radialGradient
+       xlink:href="#lg-xemu-linearGradient5084"
+       id="lg-xemu-radialGradient22432"
+       cx="-160.5031"
+       cy="192.8199"
+       fx="-160.5031"
+       fy="192.8199"
+       r="11.384634"
+       gradientTransform="matrix(5.453285,5.3618012e-7,-3.3386528e-7,3.2948537,944.50286,-533.48697)"
+       gradientUnits="userSpaceOnUse" /><clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="lg-xemu-clipPath22418"><path
+         d="m 72.939453,59.34375 c -7.909945,4.304194 -14.192111,11.436943 -17.402344,19.757812 -1.765336,4.575723 -2.611282,9.674443 -1.238281,14.378907 0.903979,3.097401 2.773551,5.927652 5.34375,7.921871 2.5702,1.99423 5.836252,3.12809 9.107422,3.06641 3.781087,-0.0713 7.512209,-1.77833 9.960938,-4.617188 2.448728,-2.838859 3.557016,-6.76963 2.884765,-10.435546 -0.461667,-2.517562 -1.699417,-4.830733 -3.076172,-7 C 77.142776,80.246748 75.605589,78.165724 74.449219,75.875 71.889765,70.804823 71.339534,64.782438 72.939453,59.34375 Z"
+         id="lg-xemu-path22420"
+         style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:#000000;stroke-width:0.817562;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker:none"
+         xlink:href="#path2453-1"
+         transform="matrix(0.8083006,0,0,0.82056729,-216.46471,115.56249)" /></clipPath><filter
+       id="lg-xemu-filter22422"
+       x="-0.10845325"
+       width="1.2168912"
+       y="-0.079143506"
+       height="1.1468227"><feGaussianBlur
+         stdDeviation="1.0634338"
+         id="lg-xemu-feGaussianBlur22424" /></filter></defs><g
+     clip-path="url(#lg-xemu-SVGID_2_)"
+     id="lg-xemu-g32"
+     transform="translate(0.05145763)">
+        <polygon
+   fill="#3367d6"
+   points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 "
+   id="lg-xemu-polygon23" />
+        <linearGradient
+   id="lg-xemu-linearGradient1000"
+   gradientUnits="userSpaceOnUse"
+   x1="30.428699"
+   y1="74.399002"
+   x2="86.541298"
+   y2="41.609501">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop996" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop998" />
+        </linearGradient>
+        <polygon
+   fill="url(#lg-xemu-SVGID_4_)"
+   points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 "
+   id="lg-xemu-polygon30"
+   style="fill:url(#lg-xemu-SVGID_4_)" />
+      </g><polygon
+     clip-path="url(#lg-xemu-SVGID_2_)"
+     fill="#1a237e"
+     fill-opacity="0.15"
+     points="22.48,47.34 21.9,48.34 61.44,116.14 62.31,115.65 "
+     id="lg-xemu-polygon34"
+     transform="translate(0.05145763)" /><g
+     clip-path="url(#lg-xemu-SVGID_2_)"
+     id="lg-xemu-g45"
+     transform="translate(0.05145763)">
+        <polygon
+   fill="#5e97f6"
+   points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 "
+   id="lg-xemu-polygon36" />
+        <linearGradient
+   id="lg-xemu-linearGradient1010"
+   gradientUnits="userSpaceOnUse"
+   x1="118.568"
+   y1="169.112"
+   x2="54.575699"
+   y2="131.5679">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop1006" />
+          <stop
+   offset="0.33"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop1008" />
+        </linearGradient>
+        <polygon
+   fill="url(#lg-xemu-SVGID_5_)"
+   points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 "
+   id="lg-xemu-polygon43"
+   style="fill:url(#lg-xemu-SVGID_5_)" />
+      </g><polygon
+     clip-path="url(#lg-xemu-SVGID_2_)"
+     fill="#1a237e"
+     fill-opacity="0.15"
+     points="91.77,184 129.87,117.36 129.84,117.33 129.01,116.85 90.62,184 "
+     id="lg-xemu-polygon47"
+     transform="translate(0.05145763)" /><g
+     clip-path="url(#lg-xemu-SVGID_2_)"
+     id="lg-xemu-g81"
+     transform="translate(0.05145763)">
+        <polygon
+   fill="#a1c2fa"
+   points="184,184 184,56 96,56 130.65,116 91.77,184 "
+   id="lg-xemu-polygon72" />
+        <linearGradient
+   id="lg-xemu-linearGradient1020"
+   gradientUnits="userSpaceOnUse"
+   x1="121.8721"
+   y1="50.074501"
+   x2="136.2861"
+   y2="113.0091">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.3"
+   id="lg-xemu-stop1016" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop1018" />
+        </linearGradient>
+        <polygon
+   fill="url(#lg-xemu-SVGID_9_)"
+   points="184,184 184,56 96,56 130.65,116 91.77,184 "
+   id="lg-xemu-polygon79"
+   style="fill:url(#lg-xemu-SVGID_9_)" />
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_)"
+     id="lg-xemu-g104"
+     transform="translate(0.05145763)">
+        <defs
+   id="lg-xemu-defs84" />
+        <clipPath
+   id="lg-xemu-clipPath1028">
+          <use
+   xlink:href="#lg-xemu-SVGID_10_"
+   overflow="visible"
+   id="lg-xemu-use1026" />
+        </clipPath>
+        <g
+   clip-path="url(#lg-xemu-SVGID_11_)"
+   id="lg-xemu-g102">
+          <g
+   id="lg-xemu-g93">
+
+              
+          </g>
+          <linearGradient
+   id="lg-xemu-linearGradient1037"
+   gradientUnits="userSpaceOnUse"
+   x1="29.336599"
+   y1="75.020599"
+   x2="81.836601"
+   y2="44.353901">
+            <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.6"
+   id="lg-xemu-stop1033" />
+            <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop1035" />
+          </linearGradient>
+          <polygon
+   fill="url(#lg-xemu-SVGID_12_)"
+   points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 "
+   id="lg-xemu-polygon100"
+   style="fill:url(#lg-xemu-SVGID_12_)" />
+        </g>
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_)"
+     id="lg-xemu-g130"
+     transform="translate(0.05145763)">
+        <defs
+   id="lg-xemu-defs114" />
+        <clipPath
+   id="lg-xemu-clipPath1046">
+          <use
+   xlink:href="#lg-xemu-SVGID_14_"
+   overflow="visible"
+   id="lg-xemu-use1044" />
+        </clipPath>
+        <linearGradient
+   id="lg-xemu-linearGradient1056"
+   gradientUnits="userSpaceOnUse"
+   x1="8"
+   y1="104.2421"
+   x2="130.64841"
+   y2="104.2421">
+          <stop
+   offset="0"
+   style="stop-color:#F4B400;stop-opacity:0.4"
+   id="lg-xemu-stop1048" />
+          <stop
+   offset="0.0863"
+   style="stop-color:#F2A700;stop-opacity:0.2954"
+   id="lg-xemu-stop1050" />
+          <stop
+   offset="0.2188"
+   style="stop-color:#F19800;stop-opacity:0.1348"
+   id="lg-xemu-stop1052" />
+          <stop
+   offset="0.33"
+   style="stop-color:#F09300;stop-opacity:0"
+   id="lg-xemu-stop1054" />
+        </linearGradient>
+        <polygon
+   clip-path="url(#lg-xemu-SVGID_15_)"
+   fill="url(#lg-xemu-SVGID_16_)"
+   points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 "
+   id="lg-xemu-polygon128"
+   style="fill:url(#lg-xemu-SVGID_16_)" />
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_)"
+     id="lg-xemu-g154"
+     transform="translate(0.05145763)">
+        <g
+   id="lg-xemu-g148">
+          <circle
+   fill="#f5f5f5"
+   cx="96"
+   cy="96"
+   r="40"
+   id="lg-xemu-circle146" />
+        </g>
+        <g
+   id="lg-xemu-g152">
+          <circle
+   fill="#4285f4"
+   cx="96"
+   cy="96"
+   r="32"
+   id="lg-xemu-circle150" />
+        </g>
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_)"
+     id="lg-xemu-g168"
+     transform="translate(0.05145763)">
+        <path
+   fill="#1a237e"
+   fill-opacity="0.2"
+   d="M 96,55 C 73.91,55 56,72.91 56,95 v 1 C 56,73.91 73.91,56 96,56 h 88 v -1 z"
+   id="lg-xemu-path156" />
+        <path
+   fill="#ffffff"
+   fill-opacity="0.1"
+   d="m 130.6,116 c -6.92,11.94 -19.81,20 -34.6,20 -14.8,0 -27.69,-8.06 -34.61,-20 H 61.35 L 8,24.48 v 1 L 61.36,117 h 0.04 c 6.92,11.94 19.81,20 34.61,20 14.79,0 27.68,-8.05 34.6,-20 h 0.05 v -1 z"
+   id="lg-xemu-path158" />
+        <g
+   id="lg-xemu-g166">
+          <g
+   id="lg-xemu-g162">
+            <path
+   opacity="0.1"
+   fill="#1a237e"
+   d="m 97,56 c -0.17,0 -0.33,0.02 -0.5,0.03 21.86,0.27 39.5,18.05 39.5,39.97 0,21.92 -17.64,39.7 -39.5,39.97 0.17,0 0.33,0.03 0.5,0.03 22.09,0 40,-17.91 40,-40 0,-22.09 -17.91,-40 -40,-40 z"
+   id="lg-xemu-path160" />
+          </g>
+          <path
+   fill="#ffffff"
+   fill-opacity="0.2"
+   d="m 131,117.33 c 3.4,-5.88 5.37,-12.68 5.37,-19.96 0,-4.22 -0.66,-8.28 -1.87,-12.09 0.95,3.42 1.5,7.01 1.5,10.73 0,7.28 -1.97,14.08 -5.37,19.96 l 0.02,0.04 -38.87,68 h 1.16 l 38.09,-66.64 z"
+   id="lg-xemu-path164" />
+        </g>
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_)"
+     id="lg-xemu-g174"
+     transform="translate(0.05145763)">
+        <path
+   fill="#ffffff"
+   fill-opacity="0.2"
+   d="m 96,9 c 48.43,0 87.72,39.13 87.99,87.5 0,-0.17 0.01,-0.33 0.01,-0.5 C 184,47.4 144.6,8 96,8 47.4,8 8,47.4 8,96 8,96.17 8.01,96.33 8.01,96.5 8.28,48.13 47.57,9 96,9 Z"
+   id="lg-xemu-path170" />
+        <path
+   fill="#1a237e"
+   fill-opacity="0.15"
+   d="m 96,183 c 48.43,0 87.72,-39.13 87.99,-87.5 0,0.17 0.01,0.33 0.01,0.5 0,48.6 -39.4,88 -88,88 C 47.4,184 8,144.6 8,96 8,95.83 8.01,95.67 8.01,95.5 8.28,143.87 47.57,183 96,183 Z"
+   id="lg-xemu-path172" />
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_-3)"
+     id="lg-xemu-g32-9"
+     transform="translate(0.05145763)">
+        <polygon
+   fill="#3367d6"
+   points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 "
+   id="lg-xemu-polygon23-2" />
+        <linearGradient
+   id="lg-xemu-linearGradient1623"
+   gradientUnits="userSpaceOnUse"
+   x1="30.428699"
+   y1="74.399002"
+   x2="86.541298"
+   y2="41.609501">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop1619" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop1621" />
+        </linearGradient>
+        <polygon
+   fill="url(#lg-xemu-SVGID_4_)"
+   points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 "
+   id="lg-xemu-polygon30-0"
+   style="fill:url(#lg-xemu-SVGID_4_-1)" />
+      </g><polygon
+     clip-path="url(#lg-xemu-SVGID_2_-3)"
+     fill="#1a237e"
+     fill-opacity="0.15"
+     points="22.48,47.34 21.9,48.34 61.44,116.14 62.31,115.65 "
+     id="lg-xemu-polygon34-2"
+     transform="translate(0.05145763)" /><g
+     clip-path="url(#lg-xemu-SVGID_2_-3)"
+     id="lg-xemu-g45-3"
+     transform="translate(0.05145763)">
+        <polygon
+   fill="#5e97f6"
+   points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 "
+   id="lg-xemu-polygon36-7" />
+        <linearGradient
+   id="lg-xemu-linearGradient1633"
+   gradientUnits="userSpaceOnUse"
+   x1="118.568"
+   y1="169.112"
+   x2="54.575699"
+   y2="131.5679">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop1629" />
+          <stop
+   offset="0.33"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop1631" />
+        </linearGradient>
+        <polygon
+   fill="url(#lg-xemu-SVGID_5_)"
+   points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 "
+   id="lg-xemu-polygon43-5"
+   style="fill:url(#lg-xemu-SVGID_5_-6)" />
+      </g><polygon
+     clip-path="url(#lg-xemu-SVGID_2_-3)"
+     fill="#1a237e"
+     fill-opacity="0.15"
+     points="91.77,184 129.87,117.36 129.84,117.33 129.01,116.85 90.62,184 "
+     id="lg-xemu-polygon47-9"
+     transform="translate(0.05145763)" /><g
+     clip-path="url(#lg-xemu-SVGID_2_-3)"
+     id="lg-xemu-g81-2"
+     transform="translate(0.05145763)">
+        <polygon
+   fill="#a1c2fa"
+   points="184,184 184,56 96,56 130.65,116 91.77,184 "
+   id="lg-xemu-polygon72-2" />
+        <linearGradient
+   id="lg-xemu-linearGradient1643"
+   gradientUnits="userSpaceOnUse"
+   x1="121.8721"
+   y1="50.074501"
+   x2="136.2861"
+   y2="113.0091">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.3"
+   id="lg-xemu-stop1639" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop1641" />
+        </linearGradient>
+        <polygon
+   fill="url(#lg-xemu-SVGID_9_)"
+   points="184,184 184,56 96,56 130.65,116 91.77,184 "
+   id="lg-xemu-polygon79-8"
+   style="fill:url(#lg-xemu-SVGID_9_-3)" />
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_-3)"
+     id="lg-xemu-g104-9"
+     transform="translate(0.05145763)">
+        <defs
+   id="lg-xemu-defs84-7" />
+        <clipPath
+   id="lg-xemu-clipPath1651">
+          <use
+   xlink:href="#lg-xemu-SVGID_10_-3"
+   overflow="visible"
+   id="lg-xemu-use1649" />
+        </clipPath>
+        <g
+   clip-path="url(#lg-xemu-SVGID_11_-1)"
+   id="lg-xemu-g102-6">
+          <g
+   id="lg-xemu-g93-1">
+
+              
+          </g>
+          <linearGradient
+   id="lg-xemu-linearGradient1660"
+   gradientUnits="userSpaceOnUse"
+   x1="29.336599"
+   y1="75.020599"
+   x2="81.836601"
+   y2="44.353901">
+            <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.6"
+   id="lg-xemu-stop1656" />
+            <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop1658" />
+          </linearGradient>
+          <polygon
+   fill="url(#lg-xemu-SVGID_12_)"
+   points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 "
+   id="lg-xemu-polygon100-3"
+   style="fill:url(#lg-xemu-SVGID_12_-7)" />
+        </g>
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_-3)"
+     id="lg-xemu-g130-1"
+     transform="translate(0.05145763)">
+        <defs
+   id="lg-xemu-defs114-9" />
+        <clipPath
+   id="lg-xemu-clipPath1669">
+          <use
+   xlink:href="#lg-xemu-SVGID_14_-4"
+   overflow="visible"
+   id="lg-xemu-use1667" />
+        </clipPath>
+        <linearGradient
+   id="lg-xemu-linearGradient1679"
+   gradientUnits="userSpaceOnUse"
+   x1="8"
+   y1="104.2421"
+   x2="130.64841"
+   y2="104.2421">
+          <stop
+   offset="0"
+   style="stop-color:#F4B400;stop-opacity:0.4"
+   id="lg-xemu-stop1671" />
+          <stop
+   offset="0.0863"
+   style="stop-color:#F2A700;stop-opacity:0.2954"
+   id="lg-xemu-stop1673" />
+          <stop
+   offset="0.2188"
+   style="stop-color:#F19800;stop-opacity:0.1348"
+   id="lg-xemu-stop1675" />
+          <stop
+   offset="0.33"
+   style="stop-color:#F09300;stop-opacity:0"
+   id="lg-xemu-stop1677" />
+        </linearGradient>
+        <polygon
+   clip-path="url(#lg-xemu-SVGID_15_-2)"
+   fill="url(#lg-xemu-SVGID_16_)"
+   points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 "
+   id="lg-xemu-polygon128-7"
+   style="fill:url(#lg-xemu-SVGID_16_-7)" />
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_-3)"
+     id="lg-xemu-g154-8"
+     transform="translate(0.05145763)">
+        <g
+   id="lg-xemu-g148-4">
+          <circle
+   fill="#f5f5f5"
+   cx="96"
+   cy="96"
+   r="40"
+   id="lg-xemu-circle146-5" />
+        </g>
+        <g
+   id="lg-xemu-g152-0">
+          <circle
+   fill="#4285f4"
+   cx="96"
+   cy="96"
+   r="32"
+   id="lg-xemu-circle150-3" />
+        </g>
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_-3)"
+     id="lg-xemu-g168-6"
+     transform="translate(0.05145763)">
+        <path
+   fill="#1a237e"
+   fill-opacity="0.2"
+   d="M 96,55 C 73.91,55 56,72.91 56,95 v 1 C 56,73.91 73.91,56 96,56 h 88 v -1 z"
+   id="lg-xemu-path156-1" />
+        <path
+   fill="#ffffff"
+   fill-opacity="0.1"
+   d="m 130.6,116 c -6.92,11.94 -19.81,20 -34.6,20 -14.8,0 -27.69,-8.06 -34.61,-20 H 61.35 L 8,24.48 v 1 L 61.36,117 h 0.04 c 6.92,11.94 19.81,20 34.61,20 14.79,0 27.68,-8.05 34.6,-20 h 0.05 v -1 z"
+   id="lg-xemu-path158-0" />
+        <g
+   id="lg-xemu-g166-6">
+          <g
+   id="lg-xemu-g162-3">
+            <path
+   opacity="0.1"
+   fill="#1a237e"
+   d="m 97,56 c -0.17,0 -0.33,0.02 -0.5,0.03 21.86,0.27 39.5,18.05 39.5,39.97 0,21.92 -17.64,39.7 -39.5,39.97 0.17,0 0.33,0.03 0.5,0.03 22.09,0 40,-17.91 40,-40 0,-22.09 -17.91,-40 -40,-40 z"
+   id="lg-xemu-path160-2" />
+          </g>
+          <path
+   fill="#ffffff"
+   fill-opacity="0.2"
+   d="m 131,117.33 c 3.4,-5.88 5.37,-12.68 5.37,-19.96 0,-4.22 -0.66,-8.28 -1.87,-12.09 0.95,3.42 1.5,7.01 1.5,10.73 0,7.28 -1.97,14.08 -5.37,19.96 l 0.02,0.04 -38.87,68 h 1.16 l 38.09,-66.64 z"
+   id="lg-xemu-path164-0" />
+        </g>
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_-3)"
+     id="lg-xemu-g174-6"
+     transform="translate(0.05145763)">
+        <path
+   fill="#ffffff"
+   fill-opacity="0.2"
+   d="m 96,9 c 48.43,0 87.72,39.13 87.99,87.5 0,-0.17 0.01,-0.33 0.01,-0.5 C 184,47.4 144.6,8 96,8 47.4,8 8,47.4 8,96 8,96.17 8.01,96.33 8.01,96.5 8.28,48.13 47.57,9 96,9 Z"
+   id="lg-xemu-path170-1" />
+        <path
+   fill="#1a237e"
+   fill-opacity="0.15"
+   d="m 96,183 c 48.43,0 87.72,-39.13 87.99,-87.5 0,0.17 0.01,0.33 0.01,0.5 0,48.6 -39.4,88 -88,88 C 47.4,184 8,144.6 8,96 8,95.83 8.01,95.67 8.01,95.5 8.28,143.87 47.57,183 96,183 Z"
+   id="lg-xemu-path172-5" />
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_-5)"
+     id="lg-xemu-g32-7"
+     transform="translate(0.05145763)">
+        <polygon
+   fill="#3367d6"
+   points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 "
+   id="lg-xemu-polygon23-27" />
+        <linearGradient
+   id="lg-xemu-linearGradient2428"
+   gradientUnits="userSpaceOnUse"
+   x1="30.428699"
+   y1="74.399002"
+   x2="86.541298"
+   y2="41.609501">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop1619-2" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop1621-2" />
+        </linearGradient>
+        <polygon
+   fill="url(#lg-xemu-SVGID_4_)"
+   points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 "
+   id="lg-xemu-polygon30-6"
+   style="fill:url(#lg-xemu-SVGID_4_-8)" />
+      </g><polygon
+     clip-path="url(#lg-xemu-SVGID_2_-5)"
+     fill="#1a237e"
+     fill-opacity="0.15"
+     points="22.48,47.34 21.9,48.34 61.44,116.14 62.31,115.65 "
+     id="lg-xemu-polygon34-1"
+     transform="translate(0.05145763)" /><g
+     clip-path="url(#lg-xemu-SVGID_2_-5)"
+     id="lg-xemu-g45-0"
+     transform="translate(0.05145763)">
+        <polygon
+   fill="#5e97f6"
+   points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 "
+   id="lg-xemu-polygon36-6" />
+        <linearGradient
+   id="lg-xemu-linearGradient2436"
+   gradientUnits="userSpaceOnUse"
+   x1="118.568"
+   y1="169.112"
+   x2="54.575699"
+   y2="131.5679">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop1629-1" />
+          <stop
+   offset="0.33"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop1631-5" />
+        </linearGradient>
+        <polygon
+   fill="url(#lg-xemu-SVGID_5_)"
+   points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 "
+   id="lg-xemu-polygon43-9"
+   style="fill:url(#lg-xemu-SVGID_5_-9)" />
+      </g><polygon
+     clip-path="url(#lg-xemu-SVGID_2_-5)"
+     fill="#1a237e"
+     fill-opacity="0.15"
+     points="91.77,184 129.87,117.36 129.84,117.33 129.01,116.85 90.62,184 "
+     id="lg-xemu-polygon47-4"
+     transform="translate(0.05145763)" /><g
+     clip-path="url(#lg-xemu-SVGID_2_-5)"
+     id="lg-xemu-g81-9"
+     transform="translate(0.05145763)">
+        <polygon
+   fill="#a1c2fa"
+   points="184,184 184,56 96,56 130.65,116 91.77,184 "
+   id="lg-xemu-polygon72-0" />
+        <linearGradient
+   id="lg-xemu-linearGradient2444"
+   gradientUnits="userSpaceOnUse"
+   x1="121.8721"
+   y1="50.074501"
+   x2="136.2861"
+   y2="113.0091">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.3"
+   id="lg-xemu-stop1639-9" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop1641-1" />
+        </linearGradient>
+        <polygon
+   fill="url(#lg-xemu-SVGID_9_)"
+   points="184,184 184,56 96,56 130.65,116 91.77,184 "
+   id="lg-xemu-polygon79-7"
+   style="fill:url(#lg-xemu-SVGID_9_-1)" />
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_-5)"
+     id="lg-xemu-g104-7"
+     transform="translate(0.05145763)">
+        <defs
+   id="lg-xemu-defs84-1" />
+        <clipPath
+   id="lg-xemu-clipPath1651-5">
+          <use
+   xlink:href="#lg-xemu-SVGID_10_-1"
+   overflow="visible"
+   id="lg-xemu-use1649-9" />
+        </clipPath>
+        <g
+   clip-path="url(#lg-xemu-SVGID_11_-7)"
+   id="lg-xemu-g102-7">
+          <g
+   id="lg-xemu-g93-7">
+
+              
+          </g>
+          <linearGradient
+   id="lg-xemu-linearGradient2458"
+   gradientUnits="userSpaceOnUse"
+   x1="29.336599"
+   y1="75.020599"
+   x2="81.836601"
+   y2="44.353901">
+            <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.6"
+   id="lg-xemu-stop1656-3" />
+            <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop1658-6" />
+          </linearGradient>
+          <polygon
+   fill="url(#lg-xemu-SVGID_12_)"
+   points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 "
+   id="lg-xemu-polygon100-5"
+   style="fill:url(#lg-xemu-SVGID_12_-6)" />
+        </g>
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_-5)"
+     id="lg-xemu-g130-6"
+     transform="translate(0.05145763)">
+        <defs
+   id="lg-xemu-defs114-3" />
+        <clipPath
+   id="lg-xemu-clipPath1669-4">
+          <use
+   xlink:href="#lg-xemu-SVGID_14_-9"
+   overflow="visible"
+   id="lg-xemu-use1667-8" />
+        </clipPath>
+        <linearGradient
+   id="lg-xemu-linearGradient2472"
+   gradientUnits="userSpaceOnUse"
+   x1="8"
+   y1="104.2421"
+   x2="130.64841"
+   y2="104.2421">
+          <stop
+   offset="0"
+   style="stop-color:#F4B400;stop-opacity:0.4"
+   id="lg-xemu-stop1671-1" />
+          <stop
+   offset="0.0863"
+   style="stop-color:#F2A700;stop-opacity:0.2954"
+   id="lg-xemu-stop1673-2" />
+          <stop
+   offset="0.2188"
+   style="stop-color:#F19800;stop-opacity:0.1348"
+   id="lg-xemu-stop1675-9" />
+          <stop
+   offset="0.33"
+   style="stop-color:#F09300;stop-opacity:0"
+   id="lg-xemu-stop1677-3" />
+        </linearGradient>
+        <polygon
+   clip-path="url(#lg-xemu-SVGID_15_-4)"
+   fill="url(#lg-xemu-SVGID_16_)"
+   points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 "
+   id="lg-xemu-polygon128-9"
+   style="fill:url(#lg-xemu-SVGID_16_-74)" />
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_-5)"
+     id="lg-xemu-g154-0"
+     transform="translate(0.05145763)">
+        <g
+   id="lg-xemu-g148-8">
+          <circle
+   fill="#f5f5f5"
+   cx="96"
+   cy="96"
+   r="40"
+   id="lg-xemu-circle146-8" />
+        </g>
+        <g
+   id="lg-xemu-g152-5">
+          <circle
+   fill="#4285f4"
+   cx="96"
+   cy="96"
+   r="32"
+   id="lg-xemu-circle150-0" />
+        </g>
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_-5)"
+     id="lg-xemu-g168-9"
+     transform="translate(0.05145763)">
+        <path
+   fill="#1a237e"
+   fill-opacity="0.2"
+   d="M 96,55 C 73.91,55 56,72.91 56,95 v 1 C 56,73.91 73.91,56 96,56 h 88 v -1 z"
+   id="lg-xemu-path156-6" />
+        <path
+   fill="#ffffff"
+   fill-opacity="0.1"
+   d="m 130.6,116 c -6.92,11.94 -19.81,20 -34.6,20 -14.8,0 -27.69,-8.06 -34.61,-20 H 61.35 L 8,24.48 v 1 L 61.36,117 h 0.04 c 6.92,11.94 19.81,20 34.61,20 14.79,0 27.68,-8.05 34.6,-20 h 0.05 v -1 z"
+   id="lg-xemu-path158-3" />
+        <g
+   id="lg-xemu-g166-8">
+          <g
+   id="lg-xemu-g162-5">
+            <path
+   opacity="0.1"
+   fill="#1a237e"
+   d="m 97,56 c -0.17,0 -0.33,0.02 -0.5,0.03 21.86,0.27 39.5,18.05 39.5,39.97 0,21.92 -17.64,39.7 -39.5,39.97 0.17,0 0.33,0.03 0.5,0.03 22.09,0 40,-17.91 40,-40 0,-22.09 -17.91,-40 -40,-40 z"
+   id="lg-xemu-path160-6" />
+          </g>
+          <path
+   fill="#ffffff"
+   fill-opacity="0.2"
+   d="m 131,117.33 c 3.4,-5.88 5.37,-12.68 5.37,-19.96 0,-4.22 -0.66,-8.28 -1.87,-12.09 0.95,3.42 1.5,7.01 1.5,10.73 0,7.28 -1.97,14.08 -5.37,19.96 l 0.02,0.04 -38.87,68 h 1.16 l 38.09,-66.64 z"
+   id="lg-xemu-path164-1" />
+        </g>
+      </g><g
+     clip-path="url(#lg-xemu-SVGID_2_-5)"
+     id="lg-xemu-g174-1"
+     transform="translate(0.05145763)">
+        <path
+   fill="#ffffff"
+   fill-opacity="0.2"
+   d="m 96,9 c 48.43,0 87.72,39.13 87.99,87.5 0,-0.17 0.01,-0.33 0.01,-0.5 C 184,47.4 144.6,8 96,8 47.4,8 8,47.4 8,96 8,96.17 8.01,96.33 8.01,96.5 8.28,48.13 47.57,9 96,9 Z"
+   id="lg-xemu-path170-5" />
+        <path
+   fill="#1a237e"
+   fill-opacity="0.15"
+   d="m 96,183 c 48.43,0 87.72,-39.13 87.99,-87.5 0,0.17 0.01,0.33 0.01,0.5 0,48.6 -39.4,88 -88,88 C 47.4,184 8,144.6 8,96 8,95.83 8.01,95.67 8.01,95.5 8.28,143.87 47.57,183 96,183 Z"
+   id="lg-xemu-path172-9" />
+      </g><g
+     id="lg-xemu-g2610"
+     transform="translate(0.05145763)"><g
+       clip-path="url(#lg-xemu-SVGID_2_-8)"
+       id="lg-xemu-g32-8">
+        <polygon
+   fill="#3367d6"
+   points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 "
+   id="lg-xemu-polygon23-5" />
+        <linearGradient
+   id="lg-xemu-linearGradient2684"
+   gradientUnits="userSpaceOnUse"
+   x1="30.428699"
+   y1="74.399002"
+   x2="86.541298"
+   y2="41.609501">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop2680" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop2682" />
+        </linearGradient>
+        <polygon
+   fill="url(#lg-xemu-SVGID_4_)"
+   points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 "
+   id="lg-xemu-polygon30-9"
+   style="fill:url(#lg-xemu-SVGID_4_-10)" />
+      </g><polygon
+       clip-path="url(#lg-xemu-SVGID_2_-8)"
+       fill="#1a237e"
+       fill-opacity="0.15"
+       points="22.48,47.34 21.9,48.34 61.44,116.14 62.31,115.65 "
+       id="lg-xemu-polygon34-7" /><g
+       clip-path="url(#lg-xemu-SVGID_2_-8)"
+       id="lg-xemu-g45-5">
+        <polygon
+   fill="#5e97f6"
+   points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 "
+   id="lg-xemu-polygon36-3" />
+        <linearGradient
+   id="lg-xemu-linearGradient2694"
+   gradientUnits="userSpaceOnUse"
+   x1="118.568"
+   y1="169.112"
+   x2="54.575699"
+   y2="131.5679">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.2"
+   id="lg-xemu-stop2690" />
+          <stop
+   offset="0.33"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop2692" />
+        </linearGradient>
+        <polygon
+   fill="url(#lg-xemu-SVGID_5_)"
+   points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 "
+   id="lg-xemu-polygon43-8"
+   style="fill:url(#lg-xemu-SVGID_5_-4)" />
+      </g><polygon
+       clip-path="url(#lg-xemu-SVGID_2_-8)"
+       fill="#1a237e"
+       fill-opacity="0.15"
+       points="91.77,184 129.87,117.36 129.84,117.33 129.01,116.85 90.62,184 "
+       id="lg-xemu-polygon47-8" /><g
+       clip-path="url(#lg-xemu-SVGID_2_-8)"
+       id="lg-xemu-g81-3">
+        <polygon
+   fill="#a1c2fa"
+   points="184,184 184,56 96,56 130.65,116 91.77,184 "
+   id="lg-xemu-polygon72-1" />
+        <linearGradient
+   id="lg-xemu-linearGradient2704"
+   gradientUnits="userSpaceOnUse"
+   x1="121.8721"
+   y1="50.074501"
+   x2="136.2861"
+   y2="113.0091">
+          <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.3"
+   id="lg-xemu-stop2700" />
+          <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop2702" />
+        </linearGradient>
+        <polygon
+   fill="url(#lg-xemu-SVGID_9_)"
+   points="184,184 184,56 96,56 130.65,116 91.77,184 "
+   id="lg-xemu-polygon79-89"
+   style="fill:url(#lg-xemu-SVGID_9_-4)" />
+      </g><g
+       clip-path="url(#lg-xemu-SVGID_2_-8)"
+       id="lg-xemu-g104-6">
+        <defs
+   id="lg-xemu-defs84-4" />
+        <clipPath
+   id="lg-xemu-clipPath2712">
+          <use
+   xlink:href="#lg-xemu-SVGID_10_-33"
+   overflow="visible"
+   id="lg-xemu-use2710" />
+        </clipPath>
+        <g
+   clip-path="url(#lg-xemu-SVGID_11_-3)"
+   id="lg-xemu-g102-3">
+          <g
+   id="lg-xemu-g93-8">
+
+              
+          </g>
+          <linearGradient
+   id="lg-xemu-linearGradient2721"
+   gradientUnits="userSpaceOnUse"
+   x1="29.336599"
+   y1="75.020599"
+   x2="81.836601"
+   y2="44.353901">
+            <stop
+   offset="0"
+   style="stop-color:#1A237E;stop-opacity:0.6"
+   id="lg-xemu-stop2717" />
+            <stop
+   offset="0.66"
+   style="stop-color:#1A237E;stop-opacity:0"
+   id="lg-xemu-stop2719" />
+          </linearGradient>
+          <polygon
+   fill="url(#lg-xemu-SVGID_12_)"
+   points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 "
+   id="lg-xemu-polygon100-8"
+   style="fill:url(#lg-xemu-SVGID_12_-75)" />
+        </g>
+      </g><g
+       clip-path="url(#lg-xemu-SVGID_2_-8)"
+       id="lg-xemu-g130-8">
+        <defs
+   id="lg-xemu-defs114-8" />
+        <clipPath
+   id="lg-xemu-clipPath2730">
+          <use
+   xlink:href="#lg-xemu-SVGID_14_-97"
+   overflow="visible"
+   id="lg-xemu-use2728" />
+        </clipPath>
+        <linearGradient
+   id="lg-xemu-linearGradient2740"
+   gradientUnits="userSpaceOnUse"
+   x1="8"
+   y1="104.2421"
+   x2="130.64841"
+   y2="104.2421">
+          <stop
+   offset="0"
+   style="stop-color:#F4B400;stop-opacity:0.4"
+   id="lg-xemu-stop2732" />
+          <stop
+   offset="0.0863"
+   style="stop-color:#F2A700;stop-opacity:0.2954"
+   id="lg-xemu-stop2734" />
+          <stop
+   offset="0.2188"
+   style="stop-color:#F19800;stop-opacity:0.1348"
+   id="lg-xemu-stop2736" />
+          <stop
+   offset="0.33"
+   style="stop-color:#F09300;stop-opacity:0"
+   id="lg-xemu-stop2738" />
+        </linearGradient>
+        <polygon
+   clip-path="url(#lg-xemu-SVGID_15_-7)"
+   fill="url(#lg-xemu-SVGID_16_)"
+   points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 "
+   id="lg-xemu-polygon128-76"
+   style="fill:url(#lg-xemu-SVGID_16_-2)" />
+      </g><g
+       clip-path="url(#lg-xemu-SVGID_2_-8)"
+       id="lg-xemu-g154-4">
+        <g
+   id="lg-xemu-g148-3">
+          <circle
+   fill="#f5f5f5"
+   cx="96"
+   cy="96"
+   r="40"
+   id="lg-xemu-circle146-0" />
+        </g>
+        <g
+   id="lg-xemu-g152-3">
+          <circle
+   fill="#4285f4"
+   cx="96"
+   cy="96"
+   r="32"
+   id="lg-xemu-circle150-09" />
+        </g>
+      </g><g
+       clip-path="url(#lg-xemu-SVGID_2_-8)"
+       id="lg-xemu-g168-2">
+        <path
+   fill="#1a237e"
+   fill-opacity="0.2"
+   d="M 96,55 C 73.91,55 56,72.91 56,95 v 1 C 56,73.91 73.91,56 96,56 h 88 v -1 z"
+   id="lg-xemu-path156-5" />
+        <path
+   fill="#ffffff"
+   fill-opacity="0.1"
+   d="m 130.6,116 c -6.92,11.94 -19.81,20 -34.6,20 -14.8,0 -27.69,-8.06 -34.61,-20 H 61.35 L 8,24.48 v 1 L 61.36,117 h 0.04 c 6.92,11.94 19.81,20 34.61,20 14.79,0 27.68,-8.05 34.6,-20 h 0.05 v -1 z"
+   id="lg-xemu-path158-4" />
+        <g
+   id="lg-xemu-g166-0">
+          <g
+   id="lg-xemu-g162-59">
+            <path
+   opacity="0.1"
+   fill="#1a237e"
+   d="m 97,56 c -0.17,0 -0.33,0.02 -0.5,0.03 21.86,0.27 39.5,18.05 39.5,39.97 0,21.92 -17.64,39.7 -39.5,39.97 0.17,0 0.33,0.03 0.5,0.03 22.09,0 40,-17.91 40,-40 0,-22.09 -17.91,-40 -40,-40 z"
+   id="lg-xemu-path160-4" />
+          </g>
+          <path
+   fill="#ffffff"
+   fill-opacity="0.2"
+   d="m 131,117.33 c 3.4,-5.88 5.37,-12.68 5.37,-19.96 0,-4.22 -0.66,-8.28 -1.87,-12.09 0.95,3.42 1.5,7.01 1.5,10.73 0,7.28 -1.97,14.08 -5.37,19.96 l 0.02,0.04 -38.87,68 h 1.16 l 38.09,-66.64 z"
+   id="lg-xemu-path164-6" />
+        </g>
+      </g><g
+       clip-path="url(#lg-xemu-SVGID_2_-8)"
+       id="lg-xemu-g174-9">
+        <path
+   fill="#ffffff"
+   fill-opacity="0.2"
+   d="m 96,9 c 48.43,0 87.72,39.13 87.99,87.5 0,-0.17 0.01,-0.33 0.01,-0.5 C 184,47.4 144.6,8 96,8 47.4,8 8,47.4 8,96 8,96.17 8.01,96.33 8.01,96.5 8.28,48.13 47.57,9 96,9 Z"
+   id="lg-xemu-path170-2" />
+        <path
+   fill="#1a237e"
+   fill-opacity="0.15"
+   d="m 96,183 c 48.43,0 87.72,-39.13 87.99,-87.5 0,0.17 0.01,0.33 0.01,0.5 0,48.6 -39.4,88 -88,88 C 47.4,184 8,144.6 8,96 8,95.83 8.01,95.67 8.01,95.5 8.28,143.87 47.57,183 96,183 Z"
+   id="lg-xemu-path172-2" />
+      </g></g><path
+     d="m 64,6.979424 c -33.13787,0 -60.00389,26.41356 -60,58.99808 0,32.58453 26.86213,59.001916 60,59.001916 33.13788,-0.004 60,-26.417386 60,-59.001916 0,-32.58068 -26.86212,-58.99808 -60,-58.99808 z"
+     fill="url(#lg-xemu-a)"
+     id="lg-xemu-path12"
+     style="fill:url(#lg-xemu-a);stroke-width:0.990133" /><path
+     xlink:href="#path2453-1"
+     style="color:#000000;display:inline;overflow:visible;visibility:visible;fill:none;stroke:url(#lg-xemu-radialGradient22432);stroke-width:1.00387;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker:none;filter:url(#lg-xemu-filter22422)"
+     id="lg-xemu-path22412"
+     d="m 72.939453,59.34375 c -7.909945,4.304194 -14.192111,11.436943 -17.402344,19.757812 -1.765336,4.575723 -2.611282,9.674443 -1.238281,14.378907 0.903979,3.097401 2.773551,5.927652 5.34375,7.921871 2.5702,1.99423 5.836252,3.12809 9.107422,3.06641 3.781087,-0.0713 7.512209,-1.77833 9.960938,-4.617188 2.448728,-2.838859 3.557016,-6.76963 2.884765,-10.435546 -0.461667,-2.517562 -1.699417,-4.830733 -3.076172,-7 C 77.142776,80.246748 75.605589,78.165724 74.449219,75.875 71.889765,70.804823 71.339534,64.782438 72.939453,59.34375 Z"
+     clip-path="url(#lg-xemu-clipPath22418)" /><path
+     d="m 64,2.979424 c -33.13787,0 -60.00389,26.41356 -60,58.99808 0,32.58453 26.86213,59.001916 60,59.001916 33.13788,-0.004 60,-26.417386 60,-59.001916 0,-32.58068 -26.86212,-58.99808 -60,-58.99808 z"
+     fill="url(#lg-xemu-a)"
+     id="lg-xemu-path21"
+     style="fill:#0f3612;stroke-width:0.990133;fill-opacity:1" /><path
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#81dc8a;enable-background:accumulate;stop-color:#000000;stop-opacity:1;opacity:1"
+     d="m 64,7.9785156 c -30.351702,0 -55,24.1784104 -55,54.0000004 0,29.821589 24.648298,54.000004 55,54.000004 30.351702,0 55,-24.178415 55,-54.000004 C 119,32.156926 94.351702,7.9785156 64,7.9785156 Z m 0,2.1914064 c 29.189543,0 52.80859,23.193512 52.80859,51.808594 0,28.615081 -23.619047,51.810544 -52.80859,51.810544 -29.189543,0 -52.808594,-23.195463 -52.808594,-51.810544 0,-28.615082 23.619051,-51.808594 52.808594,-51.808594 z"
+     id="lg-xemu-path2234" /><path
+     id="lg-xemu-path1"
+     style="font-size:35.1795px;line-height:1.25;font-family:'ubuntu mono';-inkscape-font-specification:'ubuntu mono';letter-spacing:0px;word-spacing:0px;baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#81dc8a;enable-background:accumulate;stop-color:#000000"
+     d="M 56.259766 53.154297 C 55.264411 53.154297 54.292678 53.335749 53.347656 53.699219 C 52.398191 54.064398 51.543194 54.613882 50.791016 55.341797 C 50.033453 56.074922 49.426538 57.001045 48.96875 58.109375 C 48.506379 59.228799 48.279297 60.53129 48.279297 62.013672 C 48.279297 63.259863 48.458396 64.42792 48.820312 65.513672 L 48.822266 65.515625 C 49.185641 66.581529 49.733682 67.51111 50.464844 68.291016 C 51.19699 69.071971 52.110864 69.691687 53.197266 70.150391 L 53.201172 70.152344 L 53.205078 70.152344 C 54.321975 70.589391 55.600276 70.804688 57.035156 70.804688 C 58.201313 70.804688 59.253926 70.697261 60.193359 70.480469 C 61.117967 70.267097 61.758464 70.071658 62.160156 69.857422 L 62.333984 69.765625 L 61.857422 66.734375 L 61.519531 66.902344 C 61.179383 67.072418 60.64265 67.246771 59.927734 67.408203 C 59.228158 67.566172 58.368805 67.648439 57.351562 67.648438 C 55.591246 67.648438 54.258896 67.22937 53.3125 66.416016 L 53.310547 66.414062 C 52.452486 65.635696 51.97695 64.498754 51.818359 63.03125 L 63.433594 63.03125 L 63.433594 61.732422 C 63.433594 58.902752 62.827717 56.756997 61.570312 55.326172 C 60.319148 53.878747 58.522302 53.154297 56.259766 53.154297 z M 70.15625 53.189453 C 68.873171 53.189453 67.514665 53.466448 66.082031 54.015625 L 65.904297 54.083984 L 65.904297 70.417969 L 69.095703 70.417969 L 69.095703 56.398438 C 69.576668 56.242734 70.027033 56.134766 70.402344 56.134766 C 71.095131 56.134766 71.468553 56.325637 71.671875 56.695312 C 71.896975 57.104588 72.025391 57.704258 72.025391 58.496094 L 72.025391 64.121094 L 75.21875 64.121094 L 75.21875 58.53125 C 75.21875 57.922122 75.13902 57.373124 75.019531 56.853516 C 75.233917 56.61878 75.454178 56.428901 75.689453 56.320312 C 75.964897 56.193185 76.217856 56.134766 76.453125 56.134766 C 76.942899 56.134766 77.317146 56.311669 77.648438 56.705078 C 77.968163 57.08475 78.146484 57.657667 78.146484 58.460938 L 78.146484 70.417969 L 81.339844 70.417969 L 81.339844 58.53125 C 81.339844 57.661293 81.219159 56.889582 80.970703 56.21875 C 80.725926 55.557852 80.389086 54.99906 79.962891 54.546875 C 79.562561 54.097477 79.08423 53.753473 78.533203 53.527344 C 78.005572 53.301216 77.437341 53.189453 76.839844 53.189453 C 75.68748 53.189453 74.603524 53.614103 73.599609 54.382812 C 73.178909 54.010717 72.708817 53.694981 72.140625 53.519531 C 71.524759 53.299088 70.861552 53.189453 70.15625 53.189453 z M 30.267578 53.541016 L 36.351562 61.554688 C 35.312165 62.846739 34.254072 64.20551 33.171875 65.648438 C 32.062961 67.134854 31.116918 68.587846 30.335938 70.007812 L 30.111328 70.417969 L 33.728516 70.417969 L 33.808594 70.279297 C 34.062738 69.840321 34.377214 69.340428 34.75 68.78125 C 35.122792 68.222062 35.519727 67.651367 35.939453 67.068359 L 35.941406 67.066406 C 36.384137 66.460631 36.838729 65.865652 37.304688 65.283203 C 37.696793 64.793072 38.062398 64.328627 38.421875 63.871094 C 38.770291 64.306649 39.117814 64.751629 39.466797 65.236328 L 39.46875 65.240234 L 39.470703 65.242188 C 39.912401 65.823369 40.329522 66.417232 40.724609 67.021484 L 40.726562 67.023438 L 40.728516 67.025391 C 41.123922 67.60687 41.483747 68.175542 41.808594 68.732422 L 41.810547 68.736328 L 41.8125 68.740234 C 42.160629 69.297241 42.450114 69.806475 42.679688 70.265625 L 42.755859 70.417969 L 46.619141 70.417969 L 46.410156 70.013672 C 45.653054 68.546785 44.731574 67.058729 43.646484 65.548828 L 43.644531 65.546875 C 42.627893 64.101414 41.61237 62.71619 40.595703 61.378906 L 46.173828 53.541016 L 42.396484 53.541016 L 38.486328 59.050781 L 34.234375 53.541016 L 30.267578 53.541016 z M 84.443359 53.541016 L 84.443359 63 C 84.443359 64.119972 84.551019 65.149467 84.767578 66.087891 C 84.986392 67.036085 85.36514 67.870702 85.90625 68.583984 L 85.908203 68.585938 L 85.910156 68.587891 C 86.454376 69.280533 87.161114 69.82527 88.017578 70.216797 L 88.021484 70.21875 L 88.023438 70.220703 C 88.890824 70.592441 89.959374 70.769531 91.228516 70.769531 C 92.647264 70.769531 93.882174 70.675761 94.935547 70.484375 C 95.99524 70.295985 96.84563 70.118292 97.490234 69.951172 L 97.697266 69.898438 L 97.697266 53.541016 L 94.222656 53.541016 L 94.222656 67.392578 C 94.159106 67.408628 94.129816 67.417373 94.03125 67.439453 C 93.823297 67.462913 93.584887 67.498543 93.316406 67.542969 C 93.036239 67.566319 92.733657 67.589901 92.40625 67.613281 L 92.404297 67.613281 C 92.106448 67.636191 91.807552 67.648438 91.509766 67.648438 C 90.16064 67.648438 89.263737 67.25936 88.712891 66.5 L 88.712891 66.498047 C 88.186029 65.738361 87.882813 64.356249 87.882812 62.367188 L 87.882812 53.541016 L 84.443359 53.541016 z M 56.224609 56.169922 C 57.357346 56.169922 58.225291 56.54418 58.902344 57.308594 L 58.904297 57.310547 L 58.90625 57.310547 C 59.52665 57.990986 59.832966 58.935416 59.882812 60.119141 L 51.908203 60.119141 C 51.986753 59.69266 52.07774 59.267683 52.257812 58.853516 C 52.479993 58.342502 52.777418 57.889282 53.154297 57.490234 C 53.52952 57.092939 53.97014 56.773367 54.480469 56.529297 C 55.003944 56.290051 55.581022 56.169922 56.224609 56.169922 z " /></g>
+ </g>
+</svg>

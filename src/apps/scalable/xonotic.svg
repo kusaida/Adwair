@@ -1,0 +1,378 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64" version="1.1">
+<defs>
+<image id="img1" width="251" height="251" xlink:href="data:image/png;base64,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"/>
+<clipPath id="p"><path d="m17 4h30c7.18 0 13 5.82 13 13v30c0 7.18-5.82 13-13 13h-30c-7.18 0-13-5.82-13-13v-30c0-7.18 5.82-13 13-13z"/></clipPath>
+<linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1efeb"/><stop offset="1" stop-color="#fdfcfc"/></linearGradient>
+</defs>
+<use xlink:href="#img1" transform="matrix(.243,0,0,.247,1.559,1.999)"/>
+<g clip-path="url(#p)">
+<path d="m17 4h30c7.18 0 13 5.82 13 13v30c0 7.18-5.82 13-13 13h-30c-7.18 0-13-5.82-13-13v-30c0-7.18 5.82-13 13-13z" fill="url(#plate)"/>
+<g transform="translate(11.2137 8.3312) scale(0.32479)">
+<defs id="lg-xonotic-defs24"><linearGradient id="lg-xonotic-linearGradient64"><stop style="stop-color:#000000;stop-opacity:1;" offset="0" id="lg-xonotic-stop53" /><stop style="stop-color:#ffffff;stop-opacity:1;" offset="0.00588928" id="lg-xonotic-stop54" /><stop style="stop-color:#000000;stop-opacity:1;" offset="0.04445353" id="lg-xonotic-stop55" /><stop style="stop-color:#000000;stop-opacity:1;" offset="0.9427067" id="lg-xonotic-stop62" /><stop style="stop-color:#ffffff;stop-opacity:1;" offset="0.99411571" id="lg-xonotic-stop63" /><stop style="stop-color:#000000;stop-opacity:1;" offset="1" id="lg-xonotic-stop64" /></linearGradient><linearGradient id="lg-xonotic-linearGradient48"><stop style="stop-color:#000000;stop-opacity:1;" offset="0" id="lg-xonotic-stop48" /><stop style="stop-color:#ffffff;stop-opacity:1;" offset="0.40926439" id="lg-xonotic-stop50" /><stop style="stop-color:#000000;stop-opacity:1;" offset="0.81017816" id="lg-xonotic-stop51" /><stop style="stop-color:#e5e5e5;stop-opacity:1;" offset="1" id="lg-xonotic-stop49" /></linearGradient><linearGradient id="lg-xonotic-linearGradient31"><stop style="stop-color:#000000;stop-opacity:1;" offset="0.12250873" id="lg-xonotic-stop35" /><stop style="stop-color:#ffffff;stop-opacity:1;" offset="0.14238128" id="lg-xonotic-stop39" /><stop style="stop-color:#000000;stop-opacity:1;" offset="0.17184386" id="lg-xonotic-stop41" /><stop style="stop-color:#000000;stop-opacity:1;" offset="0.91868311" id="lg-xonotic-stop42" /><stop style="stop-color:#ffffff;stop-opacity:1;" offset="0.95497197" id="lg-xonotic-stop43" /><stop style="stop-color:#000000;stop-opacity:1;" offset="0.97339368" id="lg-xonotic-stop44" /></linearGradient><linearGradient id="lg-xonotic-linearGradient20"><stop style="stop-color:#3d0e00;stop-opacity:1;" offset="0" id="lg-xonotic-stop18" /><stop id="lg-xonotic-stop19" offset="0.75" style="stop-color:#ff7e2e;stop-opacity:1;" /><stop style="stop-color:#ffa061;stop-opacity:1;" offset="1" id="lg-xonotic-stop20" /></linearGradient><linearGradient id="lg-xonotic-linearGradient8"><stop style="stop-color:#030d16;stop-opacity:1;" offset="0" id="lg-xonotic-stop8" /><stop style="stop-color:#358ce4;stop-opacity:1;" offset="0.40851203" id="lg-xonotic-stop11" /><stop style="stop-color:#030d16;stop-opacity:1;" offset="0.81297833" id="lg-xonotic-stop12" /><stop style="stop-color:#1b74ca;stop-opacity:1;" offset="1" id="lg-xonotic-stop9" /></linearGradient><clipPath id="lg-xonotic-SVGID_2_">
+        <use xlink:href="#SVGID_1_" overflow="visible" id="lg-xonotic-use5" />
+      </clipPath><linearGradient id="lg-xonotic-SVGID_16_" gradientUnits="userSpaceOnUse" x1="8" y1="104.2421" x2="130.64841" y2="104.2421">
+          <stop offset="0" style="stop-color:#F4B400;stop-opacity:0.4" id="lg-xonotic-stop119" />
+          <stop offset="0.0863" style="stop-color:#F2A700;stop-opacity:0.2954" id="lg-xonotic-stop121" />
+          <stop offset="0.2188" style="stop-color:#F19800;stop-opacity:0.1348" id="lg-xonotic-stop123" />
+          <stop offset="0.33" style="stop-color:#F09300;stop-opacity:0" id="lg-xonotic-stop125" />
+        </linearGradient><clipPath id="lg-xonotic-SVGID_15_">
+          <use xlink:href="#lg-xonotic-SVGID_14_" overflow="visible" id="lg-xonotic-use116" />
+        </clipPath><clipPath id="lg-xonotic-SVGID_11_">
+          <use xlink:href="#lg-xonotic-SVGID_10_" overflow="visible" id="lg-xonotic-use86" />
+        </clipPath><linearGradient id="lg-xonotic-SVGID_12_" gradientUnits="userSpaceOnUse" x1="29.336599" y1="75.020599" x2="81.836601" y2="44.353901">
+            <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.6" id="lg-xonotic-stop95" />
+            <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop97" />
+          </linearGradient><linearGradient id="lg-xonotic-SVGID_9_" gradientUnits="userSpaceOnUse" x1="121.8721" y1="50.074501" x2="136.2861" y2="113.0091">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.3" id="lg-xonotic-stop74" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop76" />
+        </linearGradient><linearGradient id="lg-xonotic-SVGID_5_" gradientUnits="userSpaceOnUse" x1="118.568" y1="169.112" x2="54.575699" y2="131.5679">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop38" />
+          <stop offset="0.33" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop40" />
+        </linearGradient><linearGradient id="lg-xonotic-SVGID_4_" gradientUnits="userSpaceOnUse" x1="30.428699" y1="74.399002" x2="86.541298" y2="41.609501">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop25" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop27" />
+        </linearGradient><polygon id="lg-xonotic-SVGID_10_" points="130.65,116 91.77,184 184,184 184,56 96,56 " /><polyline id="lg-xonotic-SVGID_14_" points="61.36,116 96,56 184,56 184,8 21.97,8 21.97,48.34           " /><clipPath id="lg-xonotic-SVGID_2_-3">
+        <use xlink:href="#SVGID_1_" overflow="visible" id="lg-xonotic-use5-6" />
+      </clipPath><linearGradient id="lg-xonotic-SVGID_16_-7" gradientUnits="userSpaceOnUse" x1="8" y1="104.2421" x2="130.64841" y2="104.2421">
+          <stop offset="0" style="stop-color:#F4B400;stop-opacity:0.4" id="lg-xonotic-stop119-5" />
+          <stop offset="0.0863" style="stop-color:#F2A700;stop-opacity:0.2954" id="lg-xonotic-stop121-3" />
+          <stop offset="0.2188" style="stop-color:#F19800;stop-opacity:0.1348" id="lg-xonotic-stop123-5" />
+          <stop offset="0.33" style="stop-color:#F09300;stop-opacity:0" id="lg-xonotic-stop125-6" />
+        </linearGradient><clipPath id="lg-xonotic-SVGID_15_-2">
+          <use xlink:href="#lg-xonotic-SVGID_14_-4" overflow="visible" id="lg-xonotic-use116-9" />
+        </clipPath><clipPath id="lg-xonotic-SVGID_11_-1">
+          <use xlink:href="#lg-xonotic-SVGID_10_-3" overflow="visible" id="lg-xonotic-use86-2" />
+        </clipPath><linearGradient id="lg-xonotic-SVGID_12_-7" gradientUnits="userSpaceOnUse" x1="29.336599" y1="75.020599" x2="81.836601" y2="44.353901">
+            <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.6" id="lg-xonotic-stop95-0" />
+            <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop97-9" />
+          </linearGradient><linearGradient id="lg-xonotic-SVGID_9_-3" gradientUnits="userSpaceOnUse" x1="121.8721" y1="50.074501" x2="136.2861" y2="113.0091">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.3" id="lg-xonotic-stop74-6" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop76-0" />
+        </linearGradient><linearGradient id="lg-xonotic-SVGID_5_-6" gradientUnits="userSpaceOnUse" x1="118.568" y1="169.112" x2="54.575699" y2="131.5679">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop38-2" />
+          <stop offset="0.33" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop40-6" />
+        </linearGradient><linearGradient id="lg-xonotic-SVGID_4_-1" gradientUnits="userSpaceOnUse" x1="30.428699" y1="74.399002" x2="86.541298" y2="41.609501">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop25-8" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop27-7" />
+        </linearGradient><polygon id="lg-xonotic-SVGID_10_-3" points="130.65,116 91.77,184 184,184 184,56 96,56 " /><polyline id="lg-xonotic-SVGID_14_-4" points="61.36,116 96,56 184,56 184,8 21.97,8 21.97,48.34           " /><clipPath id="lg-xonotic-SVGID_2_-5">
+        <use xlink:href="#SVGID_1_" overflow="visible" id="lg-xonotic-use5-4" />
+      </clipPath><linearGradient id="lg-xonotic-SVGID_16_-74" gradientUnits="userSpaceOnUse" x1="8" y1="104.2421" x2="130.64841" y2="104.2421">
+          <stop offset="0" style="stop-color:#F4B400;stop-opacity:0.4" id="lg-xonotic-stop119-52" />
+          <stop offset="0.0863" style="stop-color:#F2A700;stop-opacity:0.2954" id="lg-xonotic-stop121-5" />
+          <stop offset="0.2188" style="stop-color:#F19800;stop-opacity:0.1348" id="lg-xonotic-stop123-4" />
+          <stop offset="0.33" style="stop-color:#F09300;stop-opacity:0" id="lg-xonotic-stop125-7" />
+        </linearGradient><clipPath id="lg-xonotic-SVGID_15_-4">
+          <use xlink:href="#lg-xonotic-SVGID_14_-9" overflow="visible" id="lg-xonotic-use116-4" />
+        </clipPath><clipPath id="lg-xonotic-SVGID_11_-7">
+          <use xlink:href="#lg-xonotic-SVGID_10_-1" overflow="visible" id="lg-xonotic-use86-8" />
+        </clipPath><linearGradient id="lg-xonotic-SVGID_12_-6" gradientUnits="userSpaceOnUse" x1="29.336599" y1="75.020599" x2="81.836601" y2="44.353901">
+            <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.6" id="lg-xonotic-stop95-8" />
+            <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop97-8" />
+          </linearGradient><linearGradient id="lg-xonotic-SVGID_9_-1" gradientUnits="userSpaceOnUse" x1="121.8721" y1="50.074501" x2="136.2861" y2="113.0091">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.3" id="lg-xonotic-stop74-4" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop76-9" />
+        </linearGradient><linearGradient id="lg-xonotic-SVGID_5_-9" gradientUnits="userSpaceOnUse" x1="118.568" y1="169.112" x2="54.575699" y2="131.5679">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop38-26" />
+          <stop offset="0.33" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop40-64" />
+        </linearGradient><linearGradient id="lg-xonotic-SVGID_4_-8" gradientUnits="userSpaceOnUse" x1="30.428699" y1="74.399002" x2="86.541298" y2="41.609501">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop25-7" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop27-1" />
+        </linearGradient><polygon id="lg-xonotic-SVGID_10_-1" points="130.65,116 91.77,184 184,184 184,56 96,56 " /><polyline id="lg-xonotic-SVGID_14_-9" points="61.36,116 96,56 184,56 184,8 21.97,8 21.97,48.34           " /><clipPath id="lg-xonotic-SVGID_2_-8">
+        <use xlink:href="#SVGID_1_" overflow="visible" id="lg-xonotic-use5-48" />
+      </clipPath><linearGradient id="lg-xonotic-SVGID_4_-10" gradientUnits="userSpaceOnUse" x1="30.428699" y1="74.399002" x2="86.541298" y2="41.609501">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop25-3" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop27-0" />
+        </linearGradient><linearGradient id="lg-xonotic-SVGID_5_-4" gradientUnits="userSpaceOnUse" x1="118.568" y1="169.112" x2="54.575699" y2="131.5679">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop38-4" />
+          <stop offset="0.33" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop40-4" />
+        </linearGradient><linearGradient id="lg-xonotic-SVGID_9_-4" gradientUnits="userSpaceOnUse" x1="121.8721" y1="50.074501" x2="136.2861" y2="113.0091">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.3" id="lg-xonotic-stop74-7" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop76-6" />
+        </linearGradient><clipPath id="lg-xonotic-SVGID_11_-3">
+          <use xlink:href="#lg-xonotic-SVGID_10_-33" overflow="visible" id="lg-xonotic-use86-1" />
+        </clipPath><linearGradient id="lg-xonotic-SVGID_12_-75" gradientUnits="userSpaceOnUse" x1="29.336599" y1="75.020599" x2="81.836601" y2="44.353901">
+            <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.6" id="lg-xonotic-stop95-9" />
+            <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop97-6" />
+          </linearGradient><linearGradient id="lg-xonotic-SVGID_16_-2" gradientUnits="userSpaceOnUse" x1="8" y1="104.2421" x2="130.64841" y2="104.2421">
+          <stop offset="0" style="stop-color:#F4B400;stop-opacity:0.4" id="lg-xonotic-stop119-1" />
+          <stop offset="0.0863" style="stop-color:#F2A700;stop-opacity:0.2954" id="lg-xonotic-stop121-7" />
+          <stop offset="0.2188" style="stop-color:#F19800;stop-opacity:0.1348" id="lg-xonotic-stop123-8" />
+          <stop offset="0.33" style="stop-color:#F09300;stop-opacity:0" id="lg-xonotic-stop125-5" />
+        </linearGradient><clipPath id="lg-xonotic-SVGID_15_-7">
+          <use xlink:href="#lg-xonotic-SVGID_14_-97" overflow="visible" id="lg-xonotic-use116-41" />
+        </clipPath><polygon id="lg-xonotic-SVGID_10_-33" points="130.65,116 91.77,184 184,184 184,56 96,56 " /><polyline id="lg-xonotic-SVGID_14_-97" points="61.36,116 96,56 184,56 184,8 21.97,8 21.97,48.34           " /><linearGradient xlink:href="#lg-xonotic-linearGradient3698" id="lg-xonotic-linearGradient3705" gradientUnits="userSpaceOnUse" x1="1024" y1="640" x2="1024" y2="384" gradientTransform="matrix(0.4661015,0,0,0.4661015,-413.2884,-177.66516)" /><linearGradient id="lg-xonotic-linearGradient3698"><stop style="stop-color:#000000;stop-opacity:1;" offset="0" id="lg-xonotic-stop3700" /><stop id="lg-xonotic-stop3706" offset="0.5" style="stop-color:#0f3f6f;stop-opacity:1;" /><stop style="stop-color:#000000;stop-opacity:1;" offset="1" id="lg-xonotic-stop3702" /></linearGradient><linearGradient xlink:href="#lg-xonotic-linearGradient3606" id="lg-xonotic-linearGradient3708" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.4661015,0,0,0.4661015,-413.2884,-654.95307)" x1="1024" y1="1664" x2="1024" y2="1480" /><linearGradient id="lg-xonotic-linearGradient3606"><stop style="stop-color:#bfdfff;stop-opacity:1;" offset="0" id="lg-xonotic-stop3608" /><stop id="lg-xonotic-stop3616" offset="0.2" style="stop-color:#5fafff;stop-opacity:1;" /><stop id="lg-xonotic-stop3614" offset="0.80000001" style="stop-color:#5fafff;stop-opacity:1;" /><stop style="stop-color:#bfdfff;stop-opacity:1;" offset="1" id="lg-xonotic-stop3610" /></linearGradient><linearGradient id="lg-xonotic-linearGradient3674"><stop style="stop-color:#000000;stop-opacity:1;" offset="0" id="lg-xonotic-stop3676" /><stop style="stop-color:#4f0f00;stop-opacity:1;" offset="1" id="lg-xonotic-stop3678" /></linearGradient><linearGradient xlink:href="#lg-xonotic-linearGradient3666" id="lg-xonotic-linearGradient4204" x1="1024" y1="640" x2="1024" y2="440" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.46610148,0,0,0.46610148,-413.28837,-177.66515)" /><linearGradient id="lg-xonotic-linearGradient3666"><stop style="stop-color:#3f0f00;stop-opacity:1;" offset="0" id="lg-xonotic-stop3668" /><stop id="lg-xonotic-stop3671" offset="0.75" style="stop-color:#ff7f2f;stop-opacity:1;" /><stop style="stop-color:#ff9f5f;stop-opacity:1;" offset="1" id="lg-xonotic-stop3670" /></linearGradient><linearGradient xlink:href="#lg-xonotic-linearGradient8" id="lg-xonotic-linearGradient13" gradientUnits="userSpaceOnUse" x1="-147.00191" y1="63.825996" x2="-27.001913" y2="63.825996" gradientTransform="translate(151.00191,4.01653)" /><linearGradient xlink:href="#lg-xonotic-linearGradient3674" id="lg-xonotic-linearGradient14" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.46610148,0,0,0.46610148,-413.27953,-177.66019)" x1="1024" y1="640" x2="1024" y2="440" /><linearGradient xlink:href="#lg-xonotic-linearGradient20" id="lg-xonotic-linearGradient16" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.46610148,0,0,0.46610148,-413.28837,-173.66515)" x1="1024" y1="640" x2="1024" y2="440" /><linearGradient xlink:href="#lg-xonotic-linearGradient48" id="lg-xonotic-linearGradient49" x1="-122.48828" y1="101.63281" x2="-50.744141" y2="101.63281" gradientUnits="userSpaceOnUse" gradientTransform="translate(151.00191,0.01653)" /><linearGradient xlink:href="#lg-xonotic-linearGradient64" id="lg-xonotic-linearGradient53" x1="-128.21877" y1="50.400513" x2="-49.640625" y2="50.400513" gradientUnits="userSpaceOnUse" gradientTransform="translate(151.00191,0.01653)" /><linearGradient xlink:href="#lg-xonotic-linearGradient31" id="lg-xonotic-linearGradient65" gradientUnits="userSpaceOnUse" x1="-128.21846" y1="75.150621" x2="-49.64055" y2="75.150621" gradientTransform="translate(151.00191,0.01653)" /></defs><g clip-path="url(#lg-xonotic-SVGID_2_)" id="lg-xonotic-g32" transform="translate(0.05145763)">
+        <polygon fill="#3367d6" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon23" />
+        <linearGradient id="lg-xonotic-linearGradient1000" gradientUnits="userSpaceOnUse" x1="30.428699" y1="74.399002" x2="86.541298" y2="41.609501">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop996" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop998" />
+        </linearGradient>
+        <polygon fill="url(#lg-xonotic-SVGID_4_)" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon30" style="fill:url(#lg-xonotic-SVGID_4_)" />
+      </g><polygon clip-path="url(#lg-xonotic-SVGID_2_)" fill="#1a237e" fill-opacity="0.15" points="22.48,47.34 21.9,48.34 61.44,116.14 62.31,115.65 " id="lg-xonotic-polygon34" transform="translate(0.05145763)" /><g clip-path="url(#lg-xonotic-SVGID_2_)" id="lg-xonotic-g45" transform="translate(0.05145763)">
+        <polygon fill="#5e97f6" points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 " id="lg-xonotic-polygon36" />
+        <linearGradient id="lg-xonotic-linearGradient1010" gradientUnits="userSpaceOnUse" x1="118.568" y1="169.112" x2="54.575699" y2="131.5679">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop1006" />
+          <stop offset="0.33" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop1008" />
+        </linearGradient>
+        <polygon fill="url(#lg-xonotic-SVGID_5_)" points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 " id="lg-xonotic-polygon43" style="fill:url(#lg-xonotic-SVGID_5_)" />
+      </g><polygon clip-path="url(#lg-xonotic-SVGID_2_)" fill="#1a237e" fill-opacity="0.15" points="91.77,184 129.87,117.36 129.84,117.33 129.01,116.85 90.62,184 " id="lg-xonotic-polygon47" transform="translate(0.05145763)" /><g clip-path="url(#lg-xonotic-SVGID_2_)" id="lg-xonotic-g81" transform="translate(0.05145763)">
+        <polygon fill="#a1c2fa" points="184,184 184,56 96,56 130.65,116 91.77,184 " id="lg-xonotic-polygon72" />
+        <linearGradient id="lg-xonotic-linearGradient1020" gradientUnits="userSpaceOnUse" x1="121.8721" y1="50.074501" x2="136.2861" y2="113.0091">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.3" id="lg-xonotic-stop1016" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop1018" />
+        </linearGradient>
+        <polygon fill="url(#lg-xonotic-SVGID_9_)" points="184,184 184,56 96,56 130.65,116 91.77,184 " id="lg-xonotic-polygon79" style="fill:url(#lg-xonotic-SVGID_9_)" />
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_)" id="lg-xonotic-g104" transform="translate(0.05145763)">
+        <defs id="lg-xonotic-defs84" />
+        <clipPath id="lg-xonotic-clipPath1028">
+          <use xlink:href="#lg-xonotic-SVGID_10_" overflow="visible" id="lg-xonotic-use1026" />
+        </clipPath>
+        <g clip-path="url(#lg-xonotic-SVGID_11_)" id="lg-xonotic-g102">
+          <g id="lg-xonotic-g93">
+
+              <polygon fill="#3367d6" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon91" />
+          </g>
+          <linearGradient id="lg-xonotic-linearGradient1037" gradientUnits="userSpaceOnUse" x1="29.336599" y1="75.020599" x2="81.836601" y2="44.353901">
+            <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.6" id="lg-xonotic-stop1033" />
+            <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop1035" />
+          </linearGradient>
+          <polygon fill="url(#lg-xonotic-SVGID_12_)" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon100" style="fill:url(#lg-xonotic-SVGID_12_)" />
+        </g>
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_)" id="lg-xonotic-g130" transform="translate(0.05145763)">
+        <defs id="lg-xonotic-defs114" />
+        <clipPath id="lg-xonotic-clipPath1046">
+          <use xlink:href="#lg-xonotic-SVGID_14_" overflow="visible" id="lg-xonotic-use1044" />
+        </clipPath>
+        <linearGradient id="lg-xonotic-linearGradient1056" gradientUnits="userSpaceOnUse" x1="8" y1="104.2421" x2="130.64841" y2="104.2421">
+          <stop offset="0" style="stop-color:#F4B400;stop-opacity:0.4" id="lg-xonotic-stop1048" />
+          <stop offset="0.0863" style="stop-color:#F2A700;stop-opacity:0.2954" id="lg-xonotic-stop1050" />
+          <stop offset="0.2188" style="stop-color:#F19800;stop-opacity:0.1348" id="lg-xonotic-stop1052" />
+          <stop offset="0.33" style="stop-color:#F09300;stop-opacity:0" id="lg-xonotic-stop1054" />
+        </linearGradient>
+        <polygon clip-path="url(#lg-xonotic-SVGID_15_)" fill="url(#lg-xonotic-SVGID_16_)" points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 " id="lg-xonotic-polygon128" style="fill:url(#lg-xonotic-SVGID_16_)" />
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_)" id="lg-xonotic-g154" transform="translate(0.05145763)">
+        <g id="lg-xonotic-g148">
+          <circle fill="#f5f5f5" cx="96" cy="96" r="40" id="lg-xonotic-circle146" />
+        </g>
+        <g id="lg-xonotic-g152">
+          <circle fill="#4285f4" cx="96" cy="96" r="32" id="lg-xonotic-circle150" />
+        </g>
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_)" id="lg-xonotic-g168" transform="translate(0.05145763)">
+        <path fill="#1a237e" fill-opacity="0.2" d="M 96,55 C 73.91,55 56,72.91 56,95 v 1 C 56,73.91 73.91,56 96,56 h 88 v -1 z" id="lg-xonotic-path156" />
+        <path fill="#ffffff" fill-opacity="0.1" d="m 130.6,116 c -6.92,11.94 -19.81,20 -34.6,20 -14.8,0 -27.69,-8.06 -34.61,-20 H 61.35 L 8,24.48 v 1 L 61.36,117 h 0.04 c 6.92,11.94 19.81,20 34.61,20 14.79,0 27.68,-8.05 34.6,-20 h 0.05 v -1 z" id="lg-xonotic-path158" />
+        <g id="lg-xonotic-g166">
+          <g id="lg-xonotic-g162">
+            <path opacity="0.1" fill="#1a237e" d="m 97,56 c -0.17,0 -0.33,0.02 -0.5,0.03 21.86,0.27 39.5,18.05 39.5,39.97 0,21.92 -17.64,39.7 -39.5,39.97 0.17,0 0.33,0.03 0.5,0.03 22.09,0 40,-17.91 40,-40 0,-22.09 -17.91,-40 -40,-40 z" id="lg-xonotic-path160" />
+          </g>
+          <path fill="#ffffff" fill-opacity="0.2" d="m 131,117.33 c 3.4,-5.88 5.37,-12.68 5.37,-19.96 0,-4.22 -0.66,-8.28 -1.87,-12.09 0.95,3.42 1.5,7.01 1.5,10.73 0,7.28 -1.97,14.08 -5.37,19.96 l 0.02,0.04 -38.87,68 h 1.16 l 38.09,-66.64 z" id="lg-xonotic-path164" />
+        </g>
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_)" id="lg-xonotic-g174" transform="translate(0.05145763)">
+        <path fill="#ffffff" fill-opacity="0.2" d="m 96,9 c 48.43,0 87.72,39.13 87.99,87.5 0,-0.17 0.01,-0.33 0.01,-0.5 C 184,47.4 144.6,8 96,8 47.4,8 8,47.4 8,96 8,96.17 8.01,96.33 8.01,96.5 8.28,48.13 47.57,9 96,9 Z" id="lg-xonotic-path170" />
+        <path fill="#1a237e" fill-opacity="0.15" d="m 96,183 c 48.43,0 87.72,-39.13 87.99,-87.5 0,0.17 0.01,0.33 0.01,0.5 0,48.6 -39.4,88 -88,88 C 47.4,184 8,144.6 8,96 8,95.83 8.01,95.67 8.01,95.5 8.28,143.87 47.57,183 96,183 Z" id="lg-xonotic-path172" />
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-3)" id="lg-xonotic-g32-9" transform="translate(0.05145763)">
+        <polygon fill="#3367d6" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon23-2" />
+        <linearGradient id="lg-xonotic-linearGradient1623" gradientUnits="userSpaceOnUse" x1="30.428699" y1="74.399002" x2="86.541298" y2="41.609501">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop1619" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop1621" />
+        </linearGradient>
+        <polygon fill="url(#lg-xonotic-SVGID_4_)" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon30-0" style="fill:url(#lg-xonotic-SVGID_4_-1)" />
+      </g><polygon clip-path="url(#lg-xonotic-SVGID_2_-3)" fill="#1a237e" fill-opacity="0.15" points="22.48,47.34 21.9,48.34 61.44,116.14 62.31,115.65 " id="lg-xonotic-polygon34-2" transform="translate(0.05145763)" /><g clip-path="url(#lg-xonotic-SVGID_2_-3)" id="lg-xonotic-g45-3" transform="translate(0.05145763)">
+        <polygon fill="#5e97f6" points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 " id="lg-xonotic-polygon36-7" />
+        <linearGradient id="lg-xonotic-linearGradient1633" gradientUnits="userSpaceOnUse" x1="118.568" y1="169.112" x2="54.575699" y2="131.5679">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop1629" />
+          <stop offset="0.33" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop1631" />
+        </linearGradient>
+        <polygon fill="url(#lg-xonotic-SVGID_5_)" points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 " id="lg-xonotic-polygon43-5" style="fill:url(#lg-xonotic-SVGID_5_-6)" />
+      </g><polygon clip-path="url(#lg-xonotic-SVGID_2_-3)" fill="#1a237e" fill-opacity="0.15" points="91.77,184 129.87,117.36 129.84,117.33 129.01,116.85 90.62,184 " id="lg-xonotic-polygon47-9" transform="translate(0.05145763)" /><g clip-path="url(#lg-xonotic-SVGID_2_-3)" id="lg-xonotic-g81-2" transform="translate(0.05145763)">
+        <polygon fill="#a1c2fa" points="184,184 184,56 96,56 130.65,116 91.77,184 " id="lg-xonotic-polygon72-2" />
+        <linearGradient id="lg-xonotic-linearGradient1643" gradientUnits="userSpaceOnUse" x1="121.8721" y1="50.074501" x2="136.2861" y2="113.0091">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.3" id="lg-xonotic-stop1639" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop1641" />
+        </linearGradient>
+        <polygon fill="url(#lg-xonotic-SVGID_9_)" points="184,184 184,56 96,56 130.65,116 91.77,184 " id="lg-xonotic-polygon79-8" style="fill:url(#lg-xonotic-SVGID_9_-3)" />
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-3)" id="lg-xonotic-g104-9" transform="translate(0.05145763)">
+        <defs id="lg-xonotic-defs84-7" />
+        <clipPath id="lg-xonotic-clipPath1651">
+          <use xlink:href="#lg-xonotic-SVGID_10_-3" overflow="visible" id="lg-xonotic-use1649" />
+        </clipPath>
+        <g clip-path="url(#lg-xonotic-SVGID_11_-1)" id="lg-xonotic-g102-6">
+          <g id="lg-xonotic-g93-1">
+
+              <polygon fill="#3367d6" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon91-9" />
+          </g>
+          <linearGradient id="lg-xonotic-linearGradient1660" gradientUnits="userSpaceOnUse" x1="29.336599" y1="75.020599" x2="81.836601" y2="44.353901">
+            <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.6" id="lg-xonotic-stop1656" />
+            <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop1658" />
+          </linearGradient>
+          <polygon fill="url(#lg-xonotic-SVGID_12_)" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon100-3" style="fill:url(#lg-xonotic-SVGID_12_-7)" />
+        </g>
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-3)" id="lg-xonotic-g130-1" transform="translate(0.05145763)">
+        <defs id="lg-xonotic-defs114-9" />
+        <clipPath id="lg-xonotic-clipPath1669">
+          <use xlink:href="#lg-xonotic-SVGID_14_-4" overflow="visible" id="lg-xonotic-use1667" />
+        </clipPath>
+        <linearGradient id="lg-xonotic-linearGradient1679" gradientUnits="userSpaceOnUse" x1="8" y1="104.2421" x2="130.64841" y2="104.2421">
+          <stop offset="0" style="stop-color:#F4B400;stop-opacity:0.4" id="lg-xonotic-stop1671" />
+          <stop offset="0.0863" style="stop-color:#F2A700;stop-opacity:0.2954" id="lg-xonotic-stop1673" />
+          <stop offset="0.2188" style="stop-color:#F19800;stop-opacity:0.1348" id="lg-xonotic-stop1675" />
+          <stop offset="0.33" style="stop-color:#F09300;stop-opacity:0" id="lg-xonotic-stop1677" />
+        </linearGradient>
+        <polygon clip-path="url(#lg-xonotic-SVGID_15_-2)" fill="url(#lg-xonotic-SVGID_16_)" points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 " id="lg-xonotic-polygon128-7" style="fill:url(#lg-xonotic-SVGID_16_-7)" />
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-3)" id="lg-xonotic-g154-8" transform="translate(0.05145763)">
+        <g id="lg-xonotic-g148-4">
+          <circle fill="#f5f5f5" cx="96" cy="96" r="40" id="lg-xonotic-circle146-5" />
+        </g>
+        <g id="lg-xonotic-g152-0">
+          <circle fill="#4285f4" cx="96" cy="96" r="32" id="lg-xonotic-circle150-3" />
+        </g>
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-3)" id="lg-xonotic-g168-6" transform="translate(0.05145763)">
+        <path fill="#1a237e" fill-opacity="0.2" d="M 96,55 C 73.91,55 56,72.91 56,95 v 1 C 56,73.91 73.91,56 96,56 h 88 v -1 z" id="lg-xonotic-path156-1" />
+        <path fill="#ffffff" fill-opacity="0.1" d="m 130.6,116 c -6.92,11.94 -19.81,20 -34.6,20 -14.8,0 -27.69,-8.06 -34.61,-20 H 61.35 L 8,24.48 v 1 L 61.36,117 h 0.04 c 6.92,11.94 19.81,20 34.61,20 14.79,0 27.68,-8.05 34.6,-20 h 0.05 v -1 z" id="lg-xonotic-path158-0" />
+        <g id="lg-xonotic-g166-6">
+          <g id="lg-xonotic-g162-3">
+            <path opacity="0.1" fill="#1a237e" d="m 97,56 c -0.17,0 -0.33,0.02 -0.5,0.03 21.86,0.27 39.5,18.05 39.5,39.97 0,21.92 -17.64,39.7 -39.5,39.97 0.17,0 0.33,0.03 0.5,0.03 22.09,0 40,-17.91 40,-40 0,-22.09 -17.91,-40 -40,-40 z" id="lg-xonotic-path160-2" />
+          </g>
+          <path fill="#ffffff" fill-opacity="0.2" d="m 131,117.33 c 3.4,-5.88 5.37,-12.68 5.37,-19.96 0,-4.22 -0.66,-8.28 -1.87,-12.09 0.95,3.42 1.5,7.01 1.5,10.73 0,7.28 -1.97,14.08 -5.37,19.96 l 0.02,0.04 -38.87,68 h 1.16 l 38.09,-66.64 z" id="lg-xonotic-path164-0" />
+        </g>
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-3)" id="lg-xonotic-g174-6" transform="translate(0.05145763)">
+        <path fill="#ffffff" fill-opacity="0.2" d="m 96,9 c 48.43,0 87.72,39.13 87.99,87.5 0,-0.17 0.01,-0.33 0.01,-0.5 C 184,47.4 144.6,8 96,8 47.4,8 8,47.4 8,96 8,96.17 8.01,96.33 8.01,96.5 8.28,48.13 47.57,9 96,9 Z" id="lg-xonotic-path170-1" />
+        <path fill="#1a237e" fill-opacity="0.15" d="m 96,183 c 48.43,0 87.72,-39.13 87.99,-87.5 0,0.17 0.01,0.33 0.01,0.5 0,48.6 -39.4,88 -88,88 C 47.4,184 8,144.6 8,96 8,95.83 8.01,95.67 8.01,95.5 8.28,143.87 47.57,183 96,183 Z" id="lg-xonotic-path172-5" />
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-5)" id="lg-xonotic-g32-7" transform="translate(0.05145763)">
+        <polygon fill="#3367d6" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon23-27" />
+        <linearGradient id="lg-xonotic-linearGradient2428" gradientUnits="userSpaceOnUse" x1="30.428699" y1="74.399002" x2="86.541298" y2="41.609501">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop1619-2" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop1621-2" />
+        </linearGradient>
+        <polygon fill="url(#lg-xonotic-SVGID_4_)" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon30-6" style="fill:url(#lg-xonotic-SVGID_4_-8)" />
+      </g><polygon clip-path="url(#lg-xonotic-SVGID_2_-5)" fill="#1a237e" fill-opacity="0.15" points="22.48,47.34 21.9,48.34 61.44,116.14 62.31,115.65 " id="lg-xonotic-polygon34-1" transform="translate(0.05145763)" /><g clip-path="url(#lg-xonotic-SVGID_2_-5)" id="lg-xonotic-g45-0" transform="translate(0.05145763)">
+        <polygon fill="#5e97f6" points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 " id="lg-xonotic-polygon36-6" />
+        <linearGradient id="lg-xonotic-linearGradient2436" gradientUnits="userSpaceOnUse" x1="118.568" y1="169.112" x2="54.575699" y2="131.5679">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop1629-1" />
+          <stop offset="0.33" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop1631-5" />
+        </linearGradient>
+        <polygon fill="url(#lg-xonotic-SVGID_5_)" points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 " id="lg-xonotic-polygon43-9" style="fill:url(#lg-xonotic-SVGID_5_-9)" />
+      </g><polygon clip-path="url(#lg-xonotic-SVGID_2_-5)" fill="#1a237e" fill-opacity="0.15" points="91.77,184 129.87,117.36 129.84,117.33 129.01,116.85 90.62,184 " id="lg-xonotic-polygon47-4" transform="translate(0.05145763)" /><g clip-path="url(#lg-xonotic-SVGID_2_-5)" id="lg-xonotic-g81-9" transform="translate(0.05145763)">
+        <polygon fill="#a1c2fa" points="184,184 184,56 96,56 130.65,116 91.77,184 " id="lg-xonotic-polygon72-0" />
+        <linearGradient id="lg-xonotic-linearGradient2444" gradientUnits="userSpaceOnUse" x1="121.8721" y1="50.074501" x2="136.2861" y2="113.0091">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.3" id="lg-xonotic-stop1639-9" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop1641-1" />
+        </linearGradient>
+        <polygon fill="url(#lg-xonotic-SVGID_9_)" points="184,184 184,56 96,56 130.65,116 91.77,184 " id="lg-xonotic-polygon79-7" style="fill:url(#lg-xonotic-SVGID_9_-1)" />
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-5)" id="lg-xonotic-g104-7" transform="translate(0.05145763)">
+        <defs id="lg-xonotic-defs84-1" />
+        <clipPath id="lg-xonotic-clipPath1651-5">
+          <use xlink:href="#lg-xonotic-SVGID_10_-1" overflow="visible" id="lg-xonotic-use1649-9" />
+        </clipPath>
+        <g clip-path="url(#lg-xonotic-SVGID_11_-7)" id="lg-xonotic-g102-7">
+          <g id="lg-xonotic-g93-7">
+
+              <polygon fill="#3367d6" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon91-7" />
+          </g>
+          <linearGradient id="lg-xonotic-linearGradient2458" gradientUnits="userSpaceOnUse" x1="29.336599" y1="75.020599" x2="81.836601" y2="44.353901">
+            <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.6" id="lg-xonotic-stop1656-3" />
+            <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop1658-6" />
+          </linearGradient>
+          <polygon fill="url(#lg-xonotic-SVGID_12_)" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon100-5" style="fill:url(#lg-xonotic-SVGID_12_-6)" />
+        </g>
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-5)" id="lg-xonotic-g130-6" transform="translate(0.05145763)">
+        <defs id="lg-xonotic-defs114-3" />
+        <clipPath id="lg-xonotic-clipPath1669-4">
+          <use xlink:href="#lg-xonotic-SVGID_14_-9" overflow="visible" id="lg-xonotic-use1667-8" />
+        </clipPath>
+        <linearGradient id="lg-xonotic-linearGradient2472" gradientUnits="userSpaceOnUse" x1="8" y1="104.2421" x2="130.64841" y2="104.2421">
+          <stop offset="0" style="stop-color:#F4B400;stop-opacity:0.4" id="lg-xonotic-stop1671-1" />
+          <stop offset="0.0863" style="stop-color:#F2A700;stop-opacity:0.2954" id="lg-xonotic-stop1673-2" />
+          <stop offset="0.2188" style="stop-color:#F19800;stop-opacity:0.1348" id="lg-xonotic-stop1675-9" />
+          <stop offset="0.33" style="stop-color:#F09300;stop-opacity:0" id="lg-xonotic-stop1677-3" />
+        </linearGradient>
+        <polygon clip-path="url(#lg-xonotic-SVGID_15_-4)" fill="url(#lg-xonotic-SVGID_16_)" points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 " id="lg-xonotic-polygon128-9" style="fill:url(#lg-xonotic-SVGID_16_-74)" />
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-5)" id="lg-xonotic-g154-0" transform="translate(0.05145763)">
+        <g id="lg-xonotic-g148-8">
+          <circle fill="#f5f5f5" cx="96" cy="96" r="40" id="lg-xonotic-circle146-8" />
+        </g>
+        <g id="lg-xonotic-g152-5">
+          <circle fill="#4285f4" cx="96" cy="96" r="32" id="lg-xonotic-circle150-0" />
+        </g>
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-5)" id="lg-xonotic-g168-9" transform="translate(0.05145763)">
+        <path fill="#1a237e" fill-opacity="0.2" d="M 96,55 C 73.91,55 56,72.91 56,95 v 1 C 56,73.91 73.91,56 96,56 h 88 v -1 z" id="lg-xonotic-path156-6" />
+        <path fill="#ffffff" fill-opacity="0.1" d="m 130.6,116 c -6.92,11.94 -19.81,20 -34.6,20 -14.8,0 -27.69,-8.06 -34.61,-20 H 61.35 L 8,24.48 v 1 L 61.36,117 h 0.04 c 6.92,11.94 19.81,20 34.61,20 14.79,0 27.68,-8.05 34.6,-20 h 0.05 v -1 z" id="lg-xonotic-path158-3" />
+        <g id="lg-xonotic-g166-8">
+          <g id="lg-xonotic-g162-5">
+            <path opacity="0.1" fill="#1a237e" d="m 97,56 c -0.17,0 -0.33,0.02 -0.5,0.03 21.86,0.27 39.5,18.05 39.5,39.97 0,21.92 -17.64,39.7 -39.5,39.97 0.17,0 0.33,0.03 0.5,0.03 22.09,0 40,-17.91 40,-40 0,-22.09 -17.91,-40 -40,-40 z" id="lg-xonotic-path160-6" />
+          </g>
+          <path fill="#ffffff" fill-opacity="0.2" d="m 131,117.33 c 3.4,-5.88 5.37,-12.68 5.37,-19.96 0,-4.22 -0.66,-8.28 -1.87,-12.09 0.95,3.42 1.5,7.01 1.5,10.73 0,7.28 -1.97,14.08 -5.37,19.96 l 0.02,0.04 -38.87,68 h 1.16 l 38.09,-66.64 z" id="lg-xonotic-path164-1" />
+        </g>
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-5)" id="lg-xonotic-g174-1" transform="translate(0.05145763)">
+        <path fill="#ffffff" fill-opacity="0.2" d="m 96,9 c 48.43,0 87.72,39.13 87.99,87.5 0,-0.17 0.01,-0.33 0.01,-0.5 C 184,47.4 144.6,8 96,8 47.4,8 8,47.4 8,96 8,96.17 8.01,96.33 8.01,96.5 8.28,48.13 47.57,9 96,9 Z" id="lg-xonotic-path170-5" />
+        <path fill="#1a237e" fill-opacity="0.15" d="m 96,183 c 48.43,0 87.72,-39.13 87.99,-87.5 0,0.17 0.01,0.33 0.01,0.5 0,48.6 -39.4,88 -88,88 C 47.4,184 8,144.6 8,96 8,95.83 8.01,95.67 8.01,95.5 8.28,143.87 47.57,183 96,183 Z" id="lg-xonotic-path172-9" />
+      </g><g id="lg-xonotic-g2610" transform="translate(0.05145763)"><g clip-path="url(#lg-xonotic-SVGID_2_-8)" id="lg-xonotic-g32-8">
+        <polygon fill="#3367d6" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon23-5" />
+        <linearGradient id="lg-xonotic-linearGradient2684" gradientUnits="userSpaceOnUse" x1="30.428699" y1="74.399002" x2="86.541298" y2="41.609501">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop2680" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop2682" />
+        </linearGradient>
+        <polygon fill="url(#lg-xonotic-SVGID_4_)" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon30-9" style="fill:url(#lg-xonotic-SVGID_4_-10)" />
+      </g><polygon clip-path="url(#lg-xonotic-SVGID_2_-8)" fill="#1a237e" fill-opacity="0.15" points="22.48,47.34 21.9,48.34 61.44,116.14 62.31,115.65 " id="lg-xonotic-polygon34-7" /><g clip-path="url(#lg-xonotic-SVGID_2_-8)" id="lg-xonotic-g45-5">
+        <polygon fill="#5e97f6" points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 " id="lg-xonotic-polygon36-3" />
+        <linearGradient id="lg-xonotic-linearGradient2694" gradientUnits="userSpaceOnUse" x1="118.568" y1="169.112" x2="54.575699" y2="131.5679">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.2" id="lg-xonotic-stop2690" />
+          <stop offset="0.33" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop2692" />
+        </linearGradient>
+        <polygon fill="url(#lg-xonotic-SVGID_5_)" points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 " id="lg-xonotic-polygon43-8" style="fill:url(#lg-xonotic-SVGID_5_-4)" />
+      </g><polygon clip-path="url(#lg-xonotic-SVGID_2_-8)" fill="#1a237e" fill-opacity="0.15" points="91.77,184 129.87,117.36 129.84,117.33 129.01,116.85 90.62,184 " id="lg-xonotic-polygon47-8" /><g clip-path="url(#lg-xonotic-SVGID_2_-8)" id="lg-xonotic-g81-3">
+        <polygon fill="#a1c2fa" points="184,184 184,56 96,56 130.65,116 91.77,184 " id="lg-xonotic-polygon72-1" />
+        <linearGradient id="lg-xonotic-linearGradient2704" gradientUnits="userSpaceOnUse" x1="121.8721" y1="50.074501" x2="136.2861" y2="113.0091">
+          <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.3" id="lg-xonotic-stop2700" />
+          <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop2702" />
+        </linearGradient>
+        <polygon fill="url(#lg-xonotic-SVGID_9_)" points="184,184 184,56 96,56 130.65,116 91.77,184 " id="lg-xonotic-polygon79-89" style="fill:url(#lg-xonotic-SVGID_9_-4)" />
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-8)" id="lg-xonotic-g104-6">
+        <defs id="lg-xonotic-defs84-4" />
+        <clipPath id="lg-xonotic-clipPath2712">
+          <use xlink:href="#lg-xonotic-SVGID_10_-33" overflow="visible" id="lg-xonotic-use2710" />
+        </clipPath>
+        <g clip-path="url(#lg-xonotic-SVGID_11_-3)" id="lg-xonotic-g102-3">
+          <g id="lg-xonotic-g93-8">
+
+              <polygon fill="#3367d6" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon91-4" />
+          </g>
+          <linearGradient id="lg-xonotic-linearGradient2721" gradientUnits="userSpaceOnUse" x1="29.336599" y1="75.020599" x2="81.836601" y2="44.353901">
+            <stop offset="0" style="stop-color:#1A237E;stop-opacity:0.6" id="lg-xonotic-stop2717" />
+            <stop offset="0.66" style="stop-color:#1A237E;stop-opacity:0" id="lg-xonotic-stop2719" />
+          </linearGradient>
+          <polygon fill="url(#lg-xonotic-SVGID_12_)" points="21.97,116 61.36,116 96,56 184,56 184,8 21.97,8 " id="lg-xonotic-polygon100-8" style="fill:url(#lg-xonotic-SVGID_12_-75)" />
+        </g>
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-8)" id="lg-xonotic-g130-8">
+        <defs id="lg-xonotic-defs114-8" />
+        <clipPath id="lg-xonotic-clipPath2730">
+          <use xlink:href="#lg-xonotic-SVGID_14_-97" overflow="visible" id="lg-xonotic-use2728" />
+        </clipPath>
+        <linearGradient id="lg-xonotic-linearGradient2740" gradientUnits="userSpaceOnUse" x1="8" y1="104.2421" x2="130.64841" y2="104.2421">
+          <stop offset="0" style="stop-color:#F4B400;stop-opacity:0.4" id="lg-xonotic-stop2732" />
+          <stop offset="0.0863" style="stop-color:#F2A700;stop-opacity:0.2954" id="lg-xonotic-stop2734" />
+          <stop offset="0.2188" style="stop-color:#F19800;stop-opacity:0.1348" id="lg-xonotic-stop2736" />
+          <stop offset="0.33" style="stop-color:#F09300;stop-opacity:0" id="lg-xonotic-stop2738" />
+        </linearGradient>
+        <polygon clip-path="url(#lg-xonotic-SVGID_15_-7)" fill="url(#lg-xonotic-SVGID_16_)" points="91.77,184 130.65,145.12 130.65,116 61.36,116 8,24.48 8,184 " id="lg-xonotic-polygon128-76" style="fill:url(#lg-xonotic-SVGID_16_-2)" />
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-8)" id="lg-xonotic-g154-4">
+        <g id="lg-xonotic-g148-3">
+          <circle fill="#f5f5f5" cx="96" cy="96" r="40" id="lg-xonotic-circle146-0" />
+        </g>
+        <g id="lg-xonotic-g152-3">
+          <circle fill="#4285f4" cx="96" cy="96" r="32" id="lg-xonotic-circle150-09" />
+        </g>
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-8)" id="lg-xonotic-g168-2">
+        <path fill="#1a237e" fill-opacity="0.2" d="M 96,55 C 73.91,55 56,72.91 56,95 v 1 C 56,73.91 73.91,56 96,56 h 88 v -1 z" id="lg-xonotic-path156-5" />
+        <path fill="#ffffff" fill-opacity="0.1" d="m 130.6,116 c -6.92,11.94 -19.81,20 -34.6,20 -14.8,0 -27.69,-8.06 -34.61,-20 H 61.35 L 8,24.48 v 1 L 61.36,117 h 0.04 c 6.92,11.94 19.81,20 34.61,20 14.79,0 27.68,-8.05 34.6,-20 h 0.05 v -1 z" id="lg-xonotic-path158-4" />
+        <g id="lg-xonotic-g166-0">
+          <g id="lg-xonotic-g162-59">
+            <path opacity="0.1" fill="#1a237e" d="m 97,56 c -0.17,0 -0.33,0.02 -0.5,0.03 21.86,0.27 39.5,18.05 39.5,39.97 0,21.92 -17.64,39.7 -39.5,39.97 0.17,0 0.33,0.03 0.5,0.03 22.09,0 40,-17.91 40,-40 0,-22.09 -17.91,-40 -40,-40 z" id="lg-xonotic-path160-4" />
+          </g>
+          <path fill="#ffffff" fill-opacity="0.2" d="m 131,117.33 c 3.4,-5.88 5.37,-12.68 5.37,-19.96 0,-4.22 -0.66,-8.28 -1.87,-12.09 0.95,3.42 1.5,7.01 1.5,10.73 0,7.28 -1.97,14.08 -5.37,19.96 l 0.02,0.04 -38.87,68 h 1.16 l 38.09,-66.64 z" id="lg-xonotic-path164-6" />
+        </g>
+      </g><g clip-path="url(#lg-xonotic-SVGID_2_-8)" id="lg-xonotic-g174-9">
+        <path fill="#ffffff" fill-opacity="0.2" d="m 96,9 c 48.43,0 87.72,39.13 87.99,87.5 0,-0.17 0.01,-0.33 0.01,-0.5 C 184,47.4 144.6,8 96,8 47.4,8 8,47.4 8,96 8,96.17 8.01,96.33 8.01,96.5 8.28,48.13 47.57,9 96,9 Z" id="lg-xonotic-path170-2" />
+        <path fill="#1a237e" fill-opacity="0.15" d="m 96,183 c 48.43,0 87.72,-39.13 87.99,-87.5 0,0.17 0.01,0.33 0.01,0.5 0,48.6 -39.4,88 -88,88 C 47.4,184 8,144.6 8,96 8,95.83 8.01,95.67 8.01,95.5 8.28,143.87 47.57,183 96,183 Z" id="lg-xonotic-path172-2" />
+      </g></g><path id="lg-xonotic-path16" style="fill:url(#lg-xonotic-linearGradient16);fill-rule:evenodd;stroke-linejoin:round" d="M 79.306598,30.551686 C 71.133214,31.870049 62.051219,37.534336 52.496051,44.815358 42.94088,52.09638 32.65689,57.734642 22.79756,65.669278 l -0.0141,3.87268 c -0.002,0.482923 0.50655,0.933331 1.06607,0.673791 l 20.80859,-9.607422 -11.60882,8.765035 -0.01,3.915519 c -10e-4,0.47721 0.53116,0.892557 1.06807,0.639758 l 10.5,-4.916015 c -1.56685,3.813138 -2.55751,8.261597 -4.2793,12.257812 -1.97959,4.594586 -5.50435,5.096274 -11.81396,6.384688 l 0.001,3.976245 c 6e-5,0.202946 0.055,0.412774 0.22098,0.576567 6.92614,6.854767 15.82978,11.722864 25.787104,13.630864 0.855554,0.16261 1.837722,0.98367 2.771485,2.26171 0.933763,1.27805 1.811546,2.95772 2.589843,4.625 0.778297,1.66729 1.459228,3.31867 2.046876,4.58204 0.293823,0.63168 0.561691,1.16447 0.832031,1.58203 0.135169,0.20877 0.267726,0.38936 0.441406,0.55273 0.17368,0.16337 0.417506,0.34961 0.794922,0.34961 0.377411,0 0.621239,-0.18624 0.794922,-0.34961 0.173682,-0.16337 0.306235,-0.34396 0.441406,-0.55273 0.270342,-0.41756 0.536253,-0.95035 0.830078,-1.58203 0.58765,-1.26337 1.27053,-2.91475 2.048828,-4.58204 0.778298,-1.66728 1.654127,-3.34695 2.587891,-4.625 0.933764,-1.27804 1.915922,-2.0991 2.771484,-2.26171 h 0.002 c 10.338913,-1.981 19.538292,-7.154491 26.570314,-14.429692 0.157,-0.162717 0.20941,-0.362238 0.20947,-0.554871 l 0.001,-3.956259 C 91.71472,87.004763 84.775788,88.165199 80.751806,84.942311 76.727824,81.719423 74.821243,77.36413 74.84165,72.721608 c 0.04081,-9.285044 7.93956,-19.766554 23,-23.550781 0.405527,-0.100968 0.55445,-0.485673 0.555316,-0.853639 l 0.009,-3.821915 c -1.50024,-1.397847 -4.404728,1.658963 -7.536972,1.613054 -2.769666,-0.04059 -5.895751,0.314376 -8.832032,0.734375 0.83756,-2.944352 3.26722,-5.240049 6.550782,-6.728516 3.639045,-1.649611 8.158761,-2.289133 11.937496,-1.822265 0.54235,0.06727 0.82601,-0.4152 0.82712,-0.882454 l 0.009,-3.789169 c -2.289429,-2.322615 -5.093616,-0.97204 -8.330247,-1.943612 -3.117012,-0.935664 -6.8163,-0.78976 -11.244141,0.955078 L 79.956988,30.76653 c -0.169148,-0.172816 -0.411585,-0.2529 -0.65039,-0.214844 z m -4.330079,6.31836 c 0.02673,-0.0034 0.0533,0.0024 0.08008,0.002 -0.05485,0.0017 -0.110057,0.0075 -0.164063,0.02148 0.02815,-0.007 0.0555,-0.01984 0.08398,-0.02344 z m 0.173829,0.0039 c 0.01967,0.0021 0.03917,0.0022 0.05859,0.0059 -0.01925,-0.0034 -0.03913,-0.004 -0.05859,-0.0059 z m -0.292969,0.0293 c -0.03051,0.0095 -0.06027,0.02153 -0.08984,0.03516 l -6.058594,2.78125 c -0.01771,0.0081 -0.0341,0.01817 -0.05078,0.02734 0.01619,-0.0089 0.02386,-0.02537 0.04102,-0.0332 l 6.058593,-2.78125 c 0.03217,-0.01482 0.06635,-0.01933 0.09961,-0.0293 z m 0.537109,0.03711 c 0.0071,0.0035 0.01444,0.0061 0.02148,0.0098 -0.007,-0.0035 -0.0144,-0.0065 -0.02148,-0.0098 z m -0.472656,1.56836 1.345703,1.330078 c -1.178949,0.859229 -2.278023,1.386412 -3.259766,1.441406 -0.626145,0.03507 -1.23982,-0.134662 -1.855468,-0.433594 -0.200735,-0.09747 -0.401945,-0.207342 -0.603516,-0.330078 0.201589,0.122383 0.402747,0.233057 0.603516,0.330078 0.612269,0.295878 1.222976,0.462617 1.845703,0.427734 0.981743,-0.05499 2.080816,-0.582177 3.259765,-1.441406 l -1.33789,-1.322265 z m -6.466797,1.402343 c -0.02666,0.0309 -0.05138,0.06334 -0.07227,0.09766 0.02146,-0.03545 0.04465,-0.06585 0.07227,-0.09766 z m -0.160156,0.310547 c -0.0093,0.0386 -0.0144,0.07761 -0.01758,0.117188 0.003,-0.0407 0.0081,-0.07749 0.01758,-0.117188 z m 0.0039,0.369141 c 0.0066,0.02504 0.0141,0.04978 0.02344,0.07422 -0.0099,-0.02501 -0.01639,-0.04855 -0.02344,-0.07422 z m 0.205078,0.345703 c 0.006,0.0057 0.01131,0.01197 0.01758,0.01758 -0.0029,-0.0026 -0.0068,-0.0032 -0.0098,-0.0059 -0.0038,-0.0034 -0.0041,-0.0083 -0.0078,-0.01172 z" /><path id="lg-xonotic-path48" style="opacity:0.4;fill:url(#lg-xonotic-linearGradient65);fill-opacity:1;fill-rule:evenodd;stroke-linejoin:round" d="m 38.998,83.506764 h 40.187504 c -2.945886,-3.028071 -4.361277,-6.797925 -4.34375,-10.785156 0.04081,-9.285044 7.93956,-19.766554 23,-23.550781 0.405527,-0.100968 0.553821,-0.48555 0.554687,-0.853516 l 0.0098,-3.822265 c -1.50024,-1.397847 -4.404865,1.65919 -7.537109,1.613281 -2.769667,-0.04059 -5.895751,0.314376 -8.832032,0.734375 0.348286,-1.224363 0.984267,-2.329727 1.830078,-3.31836 h -9.640625 l 0.0059,0.0098 -29.574223,17.074219 -11.60937,8.765625 -0.01,3.914062 c -10e-4,0.47721 0.53145,0.893424 1.06836,0.640625 l 10.5,-4.916015 c -1.56685,3.813138 -2.55751,8.261597 -4.2793,12.257812 -0.38218,0.887029 -0.82376,1.619283 -1.33008,2.236328 z" /><path id="lg-xonotic-path46" style="opacity:0.4;fill:url(#lg-xonotic-linearGradient53);fill-opacity:1;fill-rule:evenodd;stroke-linejoin:round" d="m 44.65816,60.608327 29.574219,-17.074219 -0.0059,-0.0098 h 9.640625 c 1.1882,-1.388833 2.802559,-2.540644 4.720704,-3.410156 3.639045,-1.649611 8.158761,-2.289133 11.937502,-1.822265 0.54235,0.06727 0.82506,-0.415559 0.82617,-0.882813 l 0.01,-3.789062 c -2.28943,-2.322615 -5.093448,-0.971788 -8.330079,-1.94336 -3.117012,-0.935664 -6.8163,-0.78976 -11.244141,0.955078 l -1.830072,-1.8652 C 79.78784,30.593714 79.545402,30.51363 79.306598,30.551686 71.133214,31.870049 62.051219,37.534336 52.496051,44.815358 42.94088,52.09638 32.65616,57.734238 22.79683,65.668874 l -0.0137,3.873047 c -0.002,0.482923 0.50689,0.933368 1.06641,0.673828 z M 74.976519,36.870046 c 0.02673,-0.0034 0.0533,0.0024 0.08008,0.002 -0.05485,0.0017 -0.110057,0.0075 -0.164063,0.02148 0.02815,-0.007 0.0555,-0.01984 0.08398,-0.02344 z m -0.11914,0.0332 c -0.03051,0.0095 -0.06027,0.02153 -0.08984,0.03516 l -6.058594,2.78125 c -0.01771,0.0081 -0.0341,0.01817 -0.05078,0.02734 0.01619,-0.0089 0.02386,-0.02537 0.04102,-0.0332 l 6.058593,-2.78125 c 0.03217,-0.01482 0.06635,-0.01933 0.09961,-0.0293 z m -6.353516,4.033203 c 0.006,0.0057 0.01131,0.01197 0.01758,0.01758 -0.0029,-0.0026 -0.0068,-0.0032 -0.0098,-0.0059 -0.0038,-0.0034 -0.0041,-0.0083 -0.0078,-0.01172 z" /><path id="lg-xonotic-path47" style="opacity:0.4;fill:url(#lg-xonotic-linearGradient49);fill-opacity:1;fill-rule:evenodd;stroke-linejoin:round" d="m 38.998,83.506764 c -2.11625,2.579092 -5.39289,3.108765 -10.48437,4.148438 l 0.002,3.976562 c 6e-5,0.202946 0.0547,0.412379 0.22071,0.576172 6.92614,6.854767 15.82978,11.722864 25.787104,13.630864 0.855554,0.16261 1.837722,0.98367 2.771485,2.26171 0.933763,1.27805 1.811548,2.95772 2.589843,4.625 0.778297,1.66729 1.459226,3.31867 2.046876,4.58204 0.293823,0.63168 0.561691,1.16447 0.832031,1.58203 0.135169,0.20877 0.267726,0.38936 0.441406,0.55273 0.17368,0.16337 0.417506,0.34961 0.794922,0.34961 0.377411,0 0.621239,-0.18624 0.794922,-0.34961 0.173682,-0.16337 0.306235,-0.34396 0.441406,-0.55273 0.270342,-0.41756 0.536253,-0.95035 0.830078,-1.58203 0.58765,-1.26337 1.27053,-2.91475 2.048828,-4.58204 0.778298,-1.66728 1.654127,-3.34695 2.587891,-4.625 0.933764,-1.27804 1.915922,-2.0991 2.771484,-2.26171 h 0.002 c 10.338913,-1.981 19.538292,-7.154491 26.570314,-14.429692 0.157,-0.162717 0.20893,-0.362054 0.20898,-0.554687 l 0.002,-3.957032 c -8.542627,0.106785 -15.481874,1.26781 -19.505856,-1.955078 -0.567984,-0.45491 -1.082258,-0.937891 -1.566406,-1.435547 z" /><path id="lg-xonotic-path2" style="fill:url(#lg-xonotic-linearGradient4204);fill-rule:evenodd;stroke-linejoin:round" d="M 79.306598,26.551686 C 71.133214,27.870049 62.051219,33.534336 52.496051,40.815358 42.94088,48.09638 32.92765,57.0233 23.06832,64.957936 c -0.68613,0.551744 -0.0175,1.628326 0.78125,1.257813 L 44.65816,56.608327 33.248,68.741139 c -0.56675,0.598748 0.11348,1.538702 0.85938,1.1875 l 10.5,-4.916015 c -1.56685,3.813138 -2.55751,8.261597 -4.2793,12.257812 -1.97959,4.594586 -4.90718,8.387368 -11.21679,9.675782 -0.58474,0.119107 -0.79977,0.842571 -0.375,1.261718 6.92614,6.854767 15.82978,11.722865 25.787104,13.630864 0.855554,0.16261 1.837722,0.98367 2.771485,2.26171 0.933763,1.27805 1.811546,2.95772 2.589843,4.625 0.778297,1.66729 1.459228,3.31867 2.046876,4.58204 0.293823,0.63168 0.561691,1.16447 0.832031,1.58203 0.135169,0.20877 0.267726,0.38936 0.441406,0.55273 0.17368,0.16337 0.417506,0.34961 0.794922,0.34961 0.377411,0 0.621239,-0.18624 0.794922,-0.34961 0.173682,-0.16337 0.306235,-0.34396 0.441406,-0.55273 0.270342,-0.41756 0.536253,-0.95035 0.830078,-1.58203 0.58765,-1.26337 1.27053,-2.91475 2.048828,-4.58204 0.778298,-1.66728 1.654127,-3.34695 2.587891,-4.625 0.933764,-1.27804 1.915922,-2.0991 2.771484,-2.26171 h 0.002 c 10.338913,-1.980996 19.538292,-7.154491 26.570314,-14.429692 0.45968,-0.476411 0.11706,-1.270985 -0.544923,-1.263672 -8.54263,0.106785 -14.726018,-1.980237 -18.75,-5.203125 -4.023982,-3.222888 -5.930563,-7.578181 -5.910156,-12.220703 0.04081,-9.285044 7.93956,-19.766554 23,-23.550781 0.574419,-0.143019 0.761304,-0.866086 0.328125,-1.269531 -1.50024,-1.397847 -4.168537,-1.74706 -7.300781,-1.792969 -2.769666,-0.04059 -5.895751,0.314376 -8.832032,0.734375 0.83756,-2.944352 3.26722,-5.240049 6.550782,-6.728516 3.639045,-1.649611 8.158761,-2.289133 11.937495,-1.822265 0.70167,0.08703 1.11932,-0.76006 0.62305,-1.263672 -2.289428,-2.322615 -4.880555,-4.379991 -8.117186,-5.351563 -3.117012,-0.935664 -6.8163,-0.78976 -11.244141,0.955078 L 79.956988,26.76653 c -0.169148,-0.172816 -0.411585,-0.2529 -0.65039,-0.214844 z m -4.330079,6.31836 c 0.02673,-0.0034 0.0533,0.0024 0.08008,0.002 -0.05485,0.0017 -0.110057,0.0075 -0.164063,0.02148 0.02815,-0.007 0.0555,-0.01984 0.08398,-0.02344 z m 0.173829,0.0039 c 0.01967,0.0021 0.03917,0.0022 0.05859,0.0059 -0.01925,-0.0034 -0.03913,-0.004 -0.05859,-0.0059 z m -0.292969,0.0293 c -0.03051,0.0095 -0.06027,0.02153 -0.08984,0.03516 l -6.058594,2.78125 c -0.01771,0.0081 -0.0341,0.01817 -0.05078,0.02734 0.01619,-0.0089 0.02386,-0.02537 0.04102,-0.0332 l 6.058593,-2.78125 c 0.03217,-0.01482 0.06635,-0.01933 0.09961,-0.0293 z m 0.537109,0.03711 c 0.0071,0.0035 0.01444,0.0061 0.02148,0.0098 -0.007,-0.0035 -0.0144,-0.0065 -0.02148,-0.0098 z m -0.472656,1.56836 1.345703,1.330078 c -1.178949,0.859229 -2.278023,1.386412 -3.259766,1.441406 -0.626145,0.03507 -1.23982,-0.134662 -1.855468,-0.433594 -0.200735,-0.09747 -0.401945,-0.207342 -0.603516,-0.330078 0.201589,0.122383 0.402747,0.233057 0.603516,0.330078 0.612269,0.295878 1.222976,0.462617 1.845703,0.427734 0.981743,-0.05499 2.080816,-0.582177 3.259765,-1.441406 l -1.33789,-1.322265 z m -6.466797,1.402343 c -0.02666,0.0309 -0.05138,0.06334 -0.07227,0.09766 0.02146,-0.03545 0.04465,-0.06585 0.07227,-0.09766 z m -0.160156,0.310547 c -0.0093,0.0386 -0.0144,0.07761 -0.01758,0.117188 0.003,-0.0407 0.0081,-0.07749 0.01758,-0.117188 z m 0.0039,0.369141 c 0.0066,0.02504 0.0141,0.04978 0.02344,0.07422 -0.0099,-0.02501 -0.01639,-0.04855 -0.02344,-0.07422 z m 0.205078,0.345703 c 0.006,0.0057 0.01131,0.01197 0.01758,0.01758 -0.0029,-0.0026 -0.0068,-0.0032 -0.0098,-0.0059 -0.0038,-0.0034 -0.0041,-0.0083 -0.0078,-0.01172 z" /><path id="lg-xonotic-path1-5" style="fill:url(#lg-xonotic-linearGradient14);fill-rule:evenodd;stroke-linejoin:round" d="m 79.207017,28.127441 c -7.60098,1.34108 -16.44867,6.7541 -25.798815,13.8789 -8.084332,6.16016 -16.550112,13.49025 -25.002072,20.47071 l 19.12305,-8.82617 a 0.74583955,0.74583955 0 0 1 0.85547,1.1875 l -11.37305,12.09179 8.60547,-4.02929 a 0.74583955,0.74583955 0 0 1 0.98047,1.01367 c -1.90806,3.76111 -2.8091,9.124543 -4.88867,13.951173 -1.9275,4.47368 -5.1232,8.418171 -10.97461,10.091796 6.58784,6.200813 14.84117,10.651919 24.078232,12.42186 1.482205,0.28172 2.660575,1.42679 3.697265,2.84571 1.03668,1.41891 1.93972,3.16848 2.73633,4.875 0.79661,1.70651 1.48533,3.37254 2.04882,4.58398 0.27583,0.59298 0.52246,1.06978 0.71485,1.3711 0.19239,-0.30132 0.43902,-0.77812 0.71484,-1.3711 0.5635,-1.21144 1.25222,-2.87747 2.04883,-4.58398 0.79661,-1.70652 1.69964,-3.45609 2.73633,-4.875 1.03628,-1.41837 2.21391,-2.56343 3.69531,-2.84571 9.43044,-1.806904 17.81775,-6.425503 24.46875,-12.833969 -7.82166,-0.207365 -13.81125,-2.203877 -17.84375,-5.433597 -4.36009,-3.49208 -6.4929,-8.33201 -6.4707,-13.392573 0.0426,-9.68539 7.91409,-20.06592 22.23242,-24.37696 -1.20189,-0.40231 -2.73845,-0.70703 -4.73633,-0.73633 -2.99939,-0.044 -6.54475,0.30695 -9.73242,0.81055 a 0.74583955,0.74583955 0 0 1 -0.85352,-0.8457 c 0.60931,-4.0746 3.78762,-7.02924 7.71289,-8.8086 3.29969,-1.49577 7.11359,-2.01886 10.6875,-1.9082 -1.82369,-1.63713 -3.75777,-3.05406 -6.05664,-3.74414 -2.89013,-0.86756 -6.31882,-0.7709 -10.73633,1.07227 a 0.74583955,0.74583955 0 0 1 -0.82031,-0.16602 z m -4,4.75195 a 0.74583955,0.74583955 0 0 1 0.39649,0.20508 l 2.35937,2.33008 a 0.74583955,0.74583955 0 0 1 -0.043,1.09961 c -1.61731,1.36964 -3.21566,2.1636 -4.82812,2.2539 -1.61246,0.0903 -3.16626,-0.55604 -4.57031,-1.81445 a 0.74583955,0.74583955 0 0 1 0.1875,-1.23437 l 6.05859,-2.78126 a 0.74583955,0.74583955 0 0 1 0.43945,-0.0586 z m -0.294943,1.623467 1.3457,1.330078 c -1.17895,0.859229 -2.27802,1.386412 -3.25977,1.441406 -0.8303,0.04651 -1.6392,-0.264506 -2.45898,-0.763671 z" /><path style="fill:url(#lg-xonotic-linearGradient3705);fill-opacity:1;stroke:none;stroke-width:2.71186" d="M 17.59334,25.744466 C 10.15336,35.52875 5.73688,47.73873 5.73688,60.978817 c 0,31.552911 25.0849,57.276643 56.398287,58.262543 -3.728813,-3.26257 -6.525423,-13.5168 -8.38983,-13.98305 C 29.02618,100.49021 10.39789,78.700222 10.39789,52.588992 c 0,-9.779184 2.62088,-18.951702 7.19545,-26.844526 z m 92.81247,0 c 4.57456,7.892824 7.19545,17.065342 7.19545,26.844526 0,26.11123 -18.628262,47.901218 -43.347449,52.669318 -1.864407,0.46625 -4.661017,10.72048 -8.38983,13.98305 31.31341,-0.9859 56.398289,-26.709632 56.398289,-58.262543 0,-13.240087 -4.41646,-25.450067 -11.85646,-35.234351 z" id="lg-xonotic-RingBody" />
+</g>
+</g>
+</svg>

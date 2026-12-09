@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64" version="1.1">
+  <defs>
+   <image id="img1" width="251" height="251" xlink:href="data:image/png;base64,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"/>
+   <clipPath id="p"><path d="m17 4h30c7.18 0 13 5.82 13 13v30c0 7.18-5.82 13-13 13h-30c-7.18 0-13-5.82-13-13v-30c0-7.18 5.82-13 13-13z"/></clipPath>
+   <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f1efeb"/>
+    <stop offset="1" stop-color="#fdfcfc"/>
+   </linearGradient>
+   <linearGradient id="lg-grapejuice-roblox-studio-linearGradient50" gradientTransform="matrix(0.33230997,0,0,0.33238923,-158.80078,3.1751637)" gradientUnits="userSpaceOnUse" spreadMethod="reflect" x1="27.084999" x2="318.04001" y1="183.75999" y2="183.69">
+      <stop offset="0" stop-color="#00507a" id="lg-grapejuice-roblox-studio-stop45" style="stop-color:#0b537e;stop-opacity:1;" />
+      <stop offset="0.03143636" stop-color="#00507a" id="lg-grapejuice-roblox-studio-stop46" style="stop-color:#00edff;stop-opacity:1;" />
+      <stop offset="0.07228356" stop-color="#00507a" id="lg-grapejuice-roblox-studio-stop47" style="stop-color:#0b537e;stop-opacity:1;" />
+      <stop offset="0.83251148" stop-color="#00507a" id="lg-grapejuice-roblox-studio-stop48" style="stop-color:#0b537e;stop-opacity:1;" />
+      <stop offset="0.87" stop-color="#79cfff" id="lg-grapejuice-roblox-studio-stop49" style="stop-color:#00edff;stop-opacity:1;" />
+      <stop offset="0.89999998" stop-color="#00507a" id="lg-grapejuice-roblox-studio-stop50" style="stop-color:#0b537e;stop-opacity:1;" />
+    </linearGradient>
+    
+   <linearGradient id="lg-grapejuice-roblox-studio-linearGradient42" gradientTransform="matrix(-0.33230997,2.5071134e-7,2.5071774e-7,-0.33238923,-33.20331,128.82376)" gradientUnits="userSpaceOnUse" spreadMethod="reflect" x1="316.54999" x2="26.792" y1="351.48001" y2="351.5">
+      <stop offset="0" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop20" style="stop-color:#0b537e;stop-opacity:1;" />
+      <stop offset="0.03107928" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop26" style="stop-color:#01edff;stop-opacity:1;" />
+      <stop offset="0.07177308" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop27" style="stop-color:#0b537e;stop-opacity:1;" />
+      <stop offset="0.27663133" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop37" style="stop-color:#0b537e;stop-opacity:1;" />
+      <stop offset="0.30389464" stop-color="#c99ff3" id="lg-grapejuice-roblox-studio-stop38" style="stop-color:#01edff;stop-opacity:1;" />
+      <stop offset="0.32137245" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop39" style="stop-color:#0b537e;stop-opacity:1;" />
+      <stop offset="0.86000001" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop40" style="stop-color:#0b537e;stop-opacity:1;" />
+      <stop offset="0.89999998" stop-color="#c99ff3" id="lg-grapejuice-roblox-studio-stop41" style="stop-color:#01edff;stop-opacity:1;" />
+      <stop offset="0.93000001" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop42" style="stop-color:#0b537e;stop-opacity:1;" />
+    </linearGradient>
+    
+   <linearGradient id="lg-grapejuice-roblox-studio-linearGradient18" gradientTransform="matrix(0.93233952,0.24982029,-0.24981933,0.93234145,17.90418,-12.310824)" gradientUnits="userSpaceOnUse" x1="91.163452" x2="34.836014" y1="108.16563" y2="13.990607">
+      <stop offset="0" stop-color="#1491dc" id="lg-grapejuice-roblox-studio-stop10-2" />
+      <stop offset="0.52424" stop-color="#06a0f5" id="lg-grapejuice-roblox-studio-stop11-9" />
+      <stop offset="0.95265" stop-color="#01edff" id="lg-grapejuice-roblox-studio-stop12-1" />
+    </linearGradient>
+    
+   <linearGradient xlink:href="#lg-grapejuice-roblox-studio-linearGradient42" id="lg-grapejuice-roblox-studio-linearGradient20" x1="93.132256" y1="52.298782" x2="189.87698" y2="52.298782" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="translate(-71.876992,-14.298012)" />
+    
+   <linearGradient id="lg-grapejuice-roblox-studio-d-7" gradientTransform="matrix(-0.33230997,2.5071134e-7,2.5071774e-7,-0.33238923,-59.20201,335.82563)" gradientUnits="userSpaceOnUse" spreadMethod="reflect" x1="153.62" x2="190.47" y1="320.95999" y2="183.42">
+      <stop offset="0" stop-color="#903be5" id="lg-grapejuice-roblox-studio-stop13-0" />
+      <stop offset="1" stop-color="#c9a0f3" id="lg-grapejuice-roblox-studio-stop14-9" />
+    </linearGradient>
+    
+   <linearGradient id="lg-grapejuice-roblox-studio-c-3" gradientTransform="matrix(0.33230997,0,0,0.33238923,-184.79715,210.17735)" gradientUnits="userSpaceOnUse" spreadMethod="reflect" x1="153.62" x2="190.47" y1="320.95999" y2="183.42">
+      <stop offset="0" stop-color="#0079bc" id="lg-grapejuice-roblox-studio-stop10-6" />
+      <stop offset="0.49" stop-color="#00a1ff" id="lg-grapejuice-roblox-studio-stop11-0" />
+      <stop offset="1" stop-color="#79cfff" id="lg-grapejuice-roblox-studio-stop12-6" />
+    </linearGradient>
+    
+   <linearGradient id="lg-grapejuice-roblox-studio-linearGradient30" gradientTransform="matrix(0.33230997,0,0,0.33238923,-158.80078,3.1751637)" gradientUnits="userSpaceOnUse" spreadMethod="reflect" x1="27.084999" x2="318.04001" y1="183.75999" y2="183.69">
+      <stop offset="0" stop-color="#00507a" id="lg-grapejuice-roblox-studio-stop28" />
+      <stop offset="0.03143636" stop-color="#00507a" id="lg-grapejuice-roblox-studio-stop36" style="stop-color:#79cfff;stop-opacity:1;" />
+      <stop offset="0.07228356" stop-color="#00507a" id="lg-grapejuice-roblox-studio-stop35" style="stop-color:#00507a;stop-opacity:1;" />
+      <stop offset="0.83251148" stop-color="#00507a" id="lg-grapejuice-roblox-studio-stop34" style="stop-color:#00507a;stop-opacity:1;" />
+      <stop offset="0.87" stop-color="#79cfff" id="lg-grapejuice-roblox-studio-stop29" />
+      <stop offset="0.89999998" stop-color="#00507a" id="lg-grapejuice-roblox-studio-stop30" />
+    </linearGradient>
+    
+   <linearGradient id="lg-grapejuice-roblox-studio-linearGradient25" gradientTransform="matrix(-0.33230997,2.5071134e-7,2.5071774e-7,-0.33238923,-33.20331,128.82376)" gradientUnits="userSpaceOnUse" spreadMethod="reflect" x1="316.54999" x2="26.792" y1="351.48001" y2="351.5">
+      <stop offset="0" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop20-6" />
+      <stop offset="0.03107928" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop31" style="stop-color:#c99ff3;stop-opacity:1;" />
+      <stop offset="0.07177308" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop32" style="stop-color:#761bca;stop-opacity:1;" />
+      <stop offset="0.31126061" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop33" style="stop-color:#761bca;stop-opacity:1;" />
+      <stop offset="0.34629" stop-color="#c99ff3" id="lg-grapejuice-roblox-studio-stop21" />
+      <stop offset="0.3758091" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop22" />
+      <stop offset="0.86000001" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop23" />
+      <stop offset="0.89999998" stop-color="#c99ff3" id="lg-grapejuice-roblox-studio-stop24" />
+      <stop offset="0.93000001" stop-color="#761bca" id="lg-grapejuice-roblox-studio-stop25" />
+    </linearGradient>
+    
+   <linearGradient id="lg-grapejuice-roblox-studio-linearGradient43" gradientTransform="matrix(0.93233952,0.24982029,-0.24981933,0.93234145,17.90418,-12.308263)" gradientUnits="userSpaceOnUse" x1="91.163452" x2="34.836014" y1="108.16563" y2="13.990607">
+      <stop offset="0" stop-color="#1491dc" id="lg-grapejuice-roblox-studio-stop13-7" />
+      <stop offset="0.52424" stop-color="#04a2f7" id="lg-grapejuice-roblox-studio-stop14-92" />
+      <stop offset="0.95265" stop-color="#00edff" id="lg-grapejuice-roblox-studio-stop15-0" />
+    </linearGradient>
+    
+   <linearGradient xlink:href="#lg-grapejuice-roblox-studio-linearGradient50" id="lg-grapejuice-roblox-studio-linearGradient45" x1="46" y1="86.003296" x2="142.74474" y2="86.003296" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="translate(-36,7.9958009)" />
+  
+   <linearGradient id="lg-grapejuice-roblox-studio-a" gradientUnits="userSpaceOnUse" x1="19.672663" x2="120" y1="36.463951" y2="36.463951" gradientTransform="matrix(0.97387305,0,0,0.97387305,-179.79103,0.16976346)">
+    <stop offset="0.266392" stop-color="#087fc3" id="lg-grapejuice-roblox-studio-stop1" />
+    <stop offset="0.298761" stop-color="#84cffb" id="lg-grapejuice-roblox-studio-stop2" />
+    <stop offset="0.326847" stop-color="#087fc3" id="lg-grapejuice-roblox-studio-stop3" />
+    <stop offset="0.857611" stop-color="#087fc3" id="lg-grapejuice-roblox-studio-stop4" />
+    <stop offset="0.914561" stop-color="#84cffb" id="lg-grapejuice-roblox-studio-stop5" />
+    <stop offset="0.955036" stop-color="#087fc3" id="lg-grapejuice-roblox-studio-stop6" />
+  </linearGradient>
+  
+   <linearGradient id="lg-grapejuice-roblox-studio-b" gradientUnits="userSpaceOnUse" x1="8" x2="108.327347" y1="94.535728" y2="94.535728" gradientTransform="matrix(0.97387305,0,0,0.97387305,-179.79103,0.16976346)">
+    <stop offset="0.798165" stop-color="#0770ab" id="lg-grapejuice-roblox-studio-stop7" />
+    <stop offset="0.864413" stop-color="#84cffb" id="lg-grapejuice-roblox-studio-stop8" />
+    <stop offset="0.937476" stop-color="#0770ab" id="lg-grapejuice-roblox-studio-stop9" />
+  </linearGradient>
+  
+   <linearGradient id="lg-grapejuice-roblox-studio-c" gradientTransform="matrix(0.93233952,0.24982029,-0.24981933,0.93234145,19.904249,-10.810852)" gradientUnits="userSpaceOnUse" x1="91.163452" x2="34.836014" y1="108.165627" y2="13.990607">
+    <stop offset="0" stop-color="#1491dc" id="lg-grapejuice-roblox-studio-stop10" />
+    <stop offset="0.52424" stop-color="#06a0f5" id="lg-grapejuice-roblox-studio-stop11" />
+    <stop offset="0.95265" stop-color="#01edff" id="lg-grapejuice-roblox-studio-stop12" />
+  </linearGradient>
+  
+   <linearGradient id="lg-grapejuice-roblox-studio-d" gradientTransform="matrix(0.93233952,0.24982029,-0.24981933,0.93234145,19.904249,-10.808291)" gradientUnits="userSpaceOnUse" x1="91.163452" x2="34.836014" y1="108.165627" y2="13.990607">
+    <stop offset="0" stop-color="#1491dc" id="lg-grapejuice-roblox-studio-stop13" />
+    <stop offset="0.52424" stop-color="#04a2f7" id="lg-grapejuice-roblox-studio-stop14" />
+    <stop offset="0.95265" stop-color="#00edff" id="lg-grapejuice-roblox-studio-stop15" />
+  </linearGradient>
+  
+  </defs>
+  <use xlink:href="#img1" transform="matrix(.243,0,0,.247,1.559,1.999)"/>
+  <g clip-path="url(#p)">
+   <path d="m17 4h30c7.18 0 13 5.82 13 13v30c0 7.18-5.82 13-13 13h-30c-7.18 0-13-5.82-13-13v-30c0-7.18 5.82-13 13-13z" fill="url(#plate)"/>
+   <g transform="translate(10.2857 10.2857) scale(0.33929)"><path d="m 26.558611,57.954111 c -3.16824,-0.848412 -5.269654,-3.710783 -5.302948,-6.837546 -0.0068,-0.635274 2.24e-4,-3.981249 2.24e-4,-3.981249 3.744139,-13.985905 5.042819,-15.857255 8.790721,-29.839392 1.02079,-3.808174 4.95703,-6.071985 8.76144,-5.054965 27.98311,7.499578 45.89019,12.298405 73.877062,19.797984 2.90852,0.768124 4.97885,0.118997 5.31489,2.946708 0,0 0.003,3.729519 -3.7e-4,4.035208 -0.006,0.587199 -0.0853,1.182931 -0.24449,1.775753 -2.83259,10.573238 -1.78543,6.674662 -4.62178,17.255433 -1.00949,3.815708 -4.93821,6.064451 -8.77274,5.047432 -18.664202,-4.998463 -30.503062,-8.170058 -47.653022,-12.765481 -1.17146,-0.312638 -2.26381,0.433175 -2.53879,1.461495 -0.45577,1.6988 -2.85895,10.806776 -2.85895,10.806776 -0.30134,1.111188 -1.44266,1.566963 -2.37305,1.348493 z" fill="url(#lg-grapejuice-roblox-studio-c)" id="lg-grapejuice-roblox-studio-path17-2" style="fill:url(#lg-grapejuice-roblox-studio-linearGradient20);fill-rule:evenodd;stroke-width:0.964285" />
+  <path d="m 101.44139,74.045622 c 2.86368,0.766857 4.92105,0.276541 5.30218,3.042175 0,0 -0.0152,3.340495 -0.006,3.562131 0.031,0.70994 -0.0444,1.435905 -0.23789,2.157131 -3.74414,13.985905 -4.79507,17.914611 -8.54674,31.900511 -1.02078,3.80818 -4.95703,6.06823 -8.76143,5.0512 C 61.208848,112.2592 43.301767,107.46036 15.314893,99.960791 12.120319,99.11712 9.9966219,96.211218 10.000004,93.044188 10.000654,92.435879 10,89.161157 10,89.161157 c 2.832588,-10.573238 2.030296,-4.632698 4.866651,-15.213469 1.009487,-3.815708 4.938196,-6.064451 8.772736,-5.047432 18.664195,4.998464 30.503057,8.170058 47.653023,12.765481 1.17146,0.312639 2.26381,-0.433175 2.53878,-1.461495 0.45578,-1.6988 2.85896,-10.806776 2.85896,-10.806776 0.30134,-1.111187 1.44266,-1.566963 2.37304,-1.348493 z" fill="url(#lg-grapejuice-roblox-studio-d)" id="lg-grapejuice-roblox-studio-path18-2" style="fill:url(#lg-grapejuice-roblox-studio-linearGradient45);fill-rule:evenodd;stroke-width:0.964285" />
+  <path d="m 26.558611,53.954111 c -3.811941,-1.020787 -6.079518,-4.95703 -5.058732,-8.761437 3.744139,-13.985905 4.798827,-17.914613 8.546732,-31.89675 1.020787,-3.8081736 4.95703,-6.0719848 8.761437,-5.0549647 27.983107,7.4995777 45.890188,12.2984047 73.877062,19.7979837 3.80818,1.005719 6.09458,4.941961 5.07003,8.757669 -2.83259,10.573238 -1.78543,6.674662 -4.62178,17.255433 -1.00949,3.815708 -4.93821,6.064451 -8.77274,5.047432 -18.664198,-4.998463 -30.503061,-8.170058 -47.653026,-12.765481 -1.171456,-0.312638 -2.26381,0.433175 -2.538782,1.461495 -0.455776,1.6988 -2.858956,10.806776 -2.858956,10.806776 -0.301339,1.111188 -1.442661,1.566963 -2.373046,1.348493 z m 0,0" fill="url(#lg-grapejuice-roblox-studio-c)" id="lg-grapejuice-roblox-studio-path17" style="fill:url(#lg-grapejuice-roblox-studio-c);fill-rule:evenodd;stroke-width:0.964285" />
+  <path d="m 101.44139,70.045621 c 3.81194,1.020788 6.07952,4.95703 5.05874,8.761437 -3.74414,13.985905 -4.79507,17.914613 -8.546737,31.900512 -1.020787,3.80818 -4.95703,6.06823 -8.761437,5.0512 C 61.208848,108.2592 43.301767,103.46036 15.314893,95.96079 11.50672,94.95507 9.2203083,91.018828 10.244861,87.20312 c 2.832588,-10.573238 1.785435,-6.674662 4.62179,-17.255433 1.009487,-3.815708 4.938196,-6.064451 8.772736,-5.047432 18.664195,4.998464 30.503057,8.170058 47.653022,12.765481 1.171457,0.312639 2.263811,-0.433175 2.538783,-1.461495 0.455776,-1.6988 2.858956,-10.806776 2.858956,-10.806776 0.301338,-1.111187 1.44266,-1.566963 2.373046,-1.348493 z m 0,0" fill="url(#lg-grapejuice-roblox-studio-d)" id="lg-grapejuice-roblox-studio-path18" style="fill:url(#lg-grapejuice-roblox-studio-d);fill-rule:evenodd;stroke-width:0.964285" />
+</g>
+  </g>
+</svg>

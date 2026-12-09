@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64" version="1.1">
+  <defs>
+   <image id="img1" width="251" height="251" xlink:href="data:image/png;base64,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"/>
+   <clipPath id="p"><path d="m17 4h30c7.18 0 13 5.82 13 13v30c0 7.18-5.82 13-13 13h-30c-7.18 0-13-5.82-13-13v-30c0-7.18 5.82-13 13-13z"/></clipPath>
+   <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f1efeb"/>
+    <stop offset="1" stop-color="#fdfcfc"/>
+   </linearGradient>
+   <linearGradient id="lg-gpsd-logo-linearGradient3">
+      <stop style="stop-color:#a88000;stop-opacity:1;" offset="0" id="lg-gpsd-logo-stop4" />
+      <stop style="stop-color:#ffd242;stop-opacity:1;" offset="0.04439373" id="lg-gpsd-logo-stop6" />
+      <stop style="stop-color:#a88000;stop-opacity:1;" offset="0.15175083" id="lg-gpsd-logo-stop5" />
+    </linearGradient>
+    
+   <linearGradient id="lg-gpsd-logo-linearGradient1">
+      <stop style="stop-color:#dba600;stop-opacity:1;" offset="0.38331074" id="lg-gpsd-logo-stop1" />
+      <stop style="stop-color:#ffde75;stop-opacity:1;" offset="0.5" id="lg-gpsd-logo-stop3" />
+      <stop style="stop-color:#dba600;stop-opacity:1;" offset="0.61827368" id="lg-gpsd-logo-stop2" />
+    </linearGradient>
+    
+   <linearGradient id="lg-gpsd-logo-linearGradient30827" gradientTransform="matrix(2.358499,0,0,2.251294,-67.789801,-223.74319)" gradientUnits="userSpaceOnUse" x1="12.5" x2="19.5" y1="113.83251" y2="113.83251">
+      <stop offset="0" stop-color="#c0bfbc" id="lg-gpsd-logo-stop30821" style="stop-color:#6b8a99;stop-opacity:1;" />
+      <stop offset="0.5" stop-color="#9a9996" id="lg-gpsd-logo-stop30823" style="stop-color:#4b636c;stop-opacity:1;" />
+      <stop offset="1" stop-color="#c0bfbc" id="lg-gpsd-logo-stop30825" style="stop-color:#6b8a99;stop-opacity:1;" />
+    </linearGradient>
+    
+   <linearGradient id="lg-gpsd-logo-linearGradient4248">
+      <stop style="stop-color:#98aeb8;stop-opacity:1;" offset="0" id="lg-gpsd-logo-stop4246" />
+      <stop style="stop-color:#607d8b;stop-opacity:1;" offset="1" id="lg-gpsd-logo-stop4244" />
+    </linearGradient>
+    
+   <linearGradient id="lg-gpsd-logo-linearGradient4238">
+      <stop style="stop-color:#ffffff;stop-opacity:1;" offset="0" id="lg-gpsd-logo-stop4234" />
+      <stop style="stop-color:#d6d6d6;stop-opacity:1;" offset="1" id="lg-gpsd-logo-stop4236" />
+    </linearGradient>
+    
+   <linearGradient id="lg-gpsd-logo-linearGradient4230">
+      <stop style="stop-color:#455a64;stop-opacity:1;" offset="0" id="lg-gpsd-logo-stop4226" />
+      <stop style="stop-color:#303e45;stop-opacity:1;" offset="1" id="lg-gpsd-logo-stop4228" />
+    </linearGradient>
+    
+   <radialGradient xlink:href="#lg-gpsd-logo-linearGradient4248" id="lg-gpsd-logo-radialGradient4250-4-7" cx="66.115288" cy="85.999756" fx="66.115288" fy="85.999756" r="7.4959273" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.1277232,0,0,1.1277232,-4.5751691,-10.842936)" />
+    
+   <radialGradient xlink:href="#lg-gpsd-logo-linearGradient4238" id="lg-gpsd-logo-radialGradient4242-8-5" cx="76.909531" cy="20.806469" fx="76.909531" fy="20.806469" r="25.873503" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.41943189,0,0,0.47115359,38.061857,20.334637)" />
+    
+   <linearGradient xlink:href="#lg-gpsd-logo-linearGradient30827" id="lg-gpsd-logo-linearGradient31473" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.79741626,0.79742519,-0.79741626,0.79742519,-155.5608,-226.39922)" x1="306.78162" y1="1.0887855" x2="331.16574" y2="1.0887855" />
+    
+   <linearGradient xlink:href="#lg-gpsd-logo-linearGradient30827" id="lg-gpsd-logo-linearGradient31475" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-3.2723391,-3.2723757,1.7952184,-1.7952385,-80.08181,311.57626)" x1="12.5" y1="113.83251" x2="19.5" y2="113.83251" />
+    
+   <linearGradient xlink:href="#lg-gpsd-logo-linearGradient4230" id="lg-gpsd-logo-linearGradient31477" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.79741626,-0.79742519,0.79741626,0.79742519,-13.620783,-1.6854939)" x1="-44.08459" y1="89.091972" x2="-23.208432" y2="89.091972" />
+    
+   <linearGradient xlink:href="#lg-gpsd-logo-linearGradient1" id="lg-gpsd-logo-linearGradient2" x1="79.488029" y1="110.47189" x2="100.12454" y2="110.47189" gradientUnits="userSpaceOnUse" />
+    
+   <linearGradient xlink:href="#lg-gpsd-logo-linearGradient3" id="lg-gpsd-logo-linearGradient5" x1="9.2472214" y1="41.155834" x2="28.331482" y2="41.155834" gradientUnits="userSpaceOnUse" />
+  
+  </defs>
+  <use xlink:href="#img1" transform="matrix(.243,0,0,.247,1.559,1.999)"/>
+  <g clip-path="url(#p)">
+   <path d="m17 4h30c7.18 0 13 5.82 13 13v30c0 7.18-5.82 13-13 13h-30c-7.18 0-13-5.82-13-13v-30c0-7.18 5.82-13 13-13z" fill="url(#plate)"/>
+   <g transform="translate(10.2857 10.2857) scale(0.33929)"><g id="lg-gpsd-logo-g37851">
+    <g id="lg-gpsd-logo-g37835">
+      <path style="fill:url(#lg-gpsd-logo-linearGradient5);fill-opacity:1;stroke-width:2.5" d="m 9.8335494,35.736173 c -0.7987746,-0.0666 -0.931093,6.61974 0.5595826,8.110411 l 7.623801,7.6238 L 28.331482,41.155833 18.016933,30.841284 Z" id="lg-gpsd-logo-path8-5" />
+      <rect style="fill:#dba600;fill-opacity:1;stroke-width:2.5" width="14.587501" height="14.587501" x="-9.0721169" y="63.71806" transform="rotate(-45)" id="lg-gpsd-logo-rect12-5" />
+      <rect style="fill:#a88000;fill-opacity:1;stroke-width:2.5" width="14.587501" height="14.587501" x="-5.5278726" y="49.143063" transform="matrix(-0.70710678,0.70710678,0.70710678,0.70710678,0,0)" id="lg-gpsd-logo-rect14-6" />
+      <path id="lg-gpsd-logo-rect10-3" style="fill:#a88000;fill-opacity:1;stroke-width:2.5" d="m 28.334435,61.776514 8.97e-4,-4.13485 10.314025,-6.18007 10.31492,10.31492 -10.314922,10.31492 z" />
+      <path id="lg-gpsd-logo-rect16-2" style="fill:#dba600;fill-opacity:1;stroke-width:2.5" d="m 28.334436,41.164354 -10.319499,6.18826 0.0046,4.12666 10.314921,10.31492 0.01113,-4.16608 10.303795,-6.14884 z" />
+      <path style="fill:#dba600;fill-opacity:1;stroke-width:2.5" d="M 18.016933,30.841284 28.331482,41.155833 38.64603,30.841284 31.022239,23.217494 c -1.490675,-1.490681 -3.890829,-1.490681 -5.381505,0 z" id="lg-gpsd-logo-path18-9" />
+    </g>
+    <g id="lg-gpsd-logo-g37759" transform="translate(-0.65477863,-2.5530615)">
+      <path style="fill:#dba600;fill-opacity:1;stroke-width:2.5" d="m 11.047214,36.984601 c -1.4906772,1.490677 -1.4906772,3.890827 0,5.381505 L 18.671011,49.989903 28.98556,39.675356 18.671011,29.360805 Z" id="lg-gpsd-logo-path8" />
+      <rect style="fill:#dba600;fill-opacity:1;stroke-width:2.5" width="14.587501" height="14.587501" x="-22.137754" y="63.133713" transform="rotate(-45)" id="lg-gpsd-logo-rect10" />
+      <rect style="fill:#ffc510;fill-opacity:1;stroke-width:2.5" width="14.587501" height="14.587501" x="-7.5627561" y="63.133713" transform="rotate(-45)" id="lg-gpsd-logo-rect12" />
+      <rect style="fill:#dba600;fill-opacity:1;stroke-width:2.5" width="14.587501" height="14.587501" x="-7.0372438" y="48.558712" transform="matrix(-0.70710678,0.70710678,0.70710678,0.70710678,0,0)" id="lg-gpsd-logo-rect14" />
+      <rect style="fill:#ffc510;fill-opacity:1;stroke-width:2.5" width="14.587501" height="14.587501" x="7.5627561" y="48.558712" transform="matrix(-0.70710678,0.70710678,0.70710678,0.70710678,0,0)" id="lg-gpsd-logo-rect16" />
+      <path style="fill:#ffc510;fill-opacity:1;stroke-width:2.5" d="M 18.671011,29.360805 28.98556,39.675356 39.30011,29.360805 31.676312,21.737008 c -1.490675,-1.490677 -3.890828,-1.490677 -5.381504,0 z" id="lg-gpsd-logo-path18" />
+    </g>
+  </g>
+  <g id="lg-gpsd-logo-g6">
+    <path d="M 43.444553,106.24167 C 47.080604,102.60558 44.896497,94.524865 38.559701,88.187998 32.228344,81.85657 24.14771,79.672423 20.511659,83.308515 c -3.636058,3.636098 -1.451935,11.716822 4.879423,18.048255 6.336796,6.33686 14.417413,8.521 18.053471,4.8849 z m 0,0" fill="#c0bfbc" fill-rule="evenodd" id="lg-gpsd-logo-path2103-4-2" style="display:inline;fill:#4b636c;fill-opacity:1;stroke-width:1.72694;enable-background:new" />
+    <circle style="fill:url(#lg-gpsd-logo-radialGradient4250-4-7);fill-opacity:1;stroke-width:2.11333" cx="66.359772" cy="89.628143" r="8.453331" transform="matrix(0.70710282,-0.70711074,0.70710282,0.70711074,0,0)" id="lg-gpsd-logo-circle40-7-1" />
+    <path id="lg-gpsd-logo-path36-5-0" style="fill:url(#lg-gpsd-logo-linearGradient31473);fill-opacity:1;stroke-width:0.29039" d="M 105.36133 19.019531 L 93.177734 25.351562 L 75.830078 31.478516 L 86.824219 39.929688 L 95.273438 50.921875 L 101.40234 33.574219 L 107.73242 21.392578 A 5.0000001 5.0000561 0 0 1 106.33203 20.419922 A 5.0000001 5.0000561 0 0 1 105.36133 19.019531 z " />
+    <path style="fill:url(#lg-gpsd-logo-radialGradient4242-8-5);fill-opacity:1;stroke-width:2.11333" d="M 114.65253,60.443902 C 101.18302,73.765399 81.65859,71.7938 68.308861,58.443905 54.959108,45.094018 52.95911,25.449585 66.308863,12.099698 94.94843,12.144067 114.64293,32.200393 114.65253,60.443902 Z" id="lg-gpsd-logo-path48-5-9" />
+    <path d="M 42.939441,106.74678 84.356049,65.329632 C 87.076012,62.598473 84.160626,55.25985 77.841158,48.940311 71.521682,42.620764 64.183792,39.693531 61.458241,42.419111 l -0.0064,0.0064 -41.416457,41.417 c 3.887044,-0.255788 11.258658,1.477867 16.342434,6.5617 5.078329,5.078385 6.811963,12.450089 6.561602,16.342589 z" fill="url(#h)" fill-rule="evenodd" id="lg-gpsd-logo-path2095-1-7-6" style="display:inline;fill:url(#lg-gpsd-logo-linearGradient31475);stroke-width:1.48755;enable-background:new" />
+    <path id="lg-gpsd-logo-circle34-4-0-2" style="fill:url(#lg-gpsd-logo-linearGradient31477);fill-opacity:1;stroke-width:2.11333" d="m 34.210723,92.557136 c -3.138,-3.138035 -7.554365,-5.253336 -11.363501,-5.165704 -0.197599,0.152167 -0.390312,0.310576 -0.577848,0.474986 -4.596322,4.596885 -4.596322,12.04937 0,16.646252 4.596833,4.59637 12.049231,4.59637 16.646064,0 0.173792,-0.17431 0.342074,-0.35403 0.504597,-0.53889 0.325236,-3.83497 -2.070506,-8.277803 -5.209312,-11.416644 z" />
+  </g>
+  <g id="lg-gpsd-logo-g37895">
+    <g id="lg-gpsd-logo-g37879">
+      <path style="fill:url(#lg-gpsd-logo-linearGradient2);fill-opacity:1;stroke-width:2.5" d="m 79.49543,111.25825 7.623798,7.6238 c 1.490675,1.49068 3.890827,1.49068 5.381502,0 l 7.62381,-7.6238 -0.006,-4.12751 -10.308221,-6.18703 -10.32229,6.17112 z" id="lg-gpsd-logo-path20-1" />
+      <path style="fill:#a88000;fill-opacity:1;stroke-width:2.5" d="m 89.809982,100.94371 10.304738,6.18529 0.01,4.12925 7.6238,-7.62379 c 0.73907,-0.73907 1.11171,-1.7017 1.11793,-2.66621 0.002,-0.35325 0.0952,-3.722151 -8e-4,-4.065021 -0.17061,-0.60917 -0.63621,1.830641 -1.11713,1.349721 l -7.6238,-7.623803 z" id="lg-gpsd-logo-path22-2" />
+      <rect style="fill:#dba600;fill-opacity:1;stroke-width:2.5" width="14.587501" height="14.587501" x="-6.7233362" y="120.29447" transform="matrix(-0.70710678,0.70710678,0.70710678,0.70710678,0,0)" id="lg-gpsd-logo-rect24-7" />
+      <path id="lg-gpsd-logo-rect26-0" style="fill:#a88000;fill-opacity:1;stroke-width:2.5" d="m 79.491401,90.630678 -10.310074,6.170332 -0.0048,4.1446 10.31492,10.31492 -0.0017,-4.15376 10.316669,-6.16116 z" />
+      <rect style="fill:#a88000;fill-opacity:1;stroke-width:2.5" width="14.587501" height="14.587501" x="-7.8766537" y="105.71947" transform="rotate(-45)" id="lg-gpsd-logo-rect30-3" />
+      <path id="lg-gpsd-logo-rect28-9" style="fill:#dba600;fill-opacity:1;stroke-width:2.5" d="m 58.974631,90.733998 8.16e-4,-4.15678 10.218712,-6.26146 10.31492,10.31492 -10.319542,6.159902 0.0046,4.15503 z" />
+    </g>
+    <g id="lg-gpsd-logo-g37871">
+      <path style="fill:#ffc510;fill-opacity:1;stroke-width:2.5" d="m 79.494731,107.22471 7.623797,7.6238 c 1.490674,1.49068 3.890827,1.49068 5.381502,0 l 7.62381,-7.6238 -10.31456,-10.31455 z" id="lg-gpsd-logo-path20" />
+      <path style="fill:#dba600;fill-opacity:1;stroke-width:2.5" d="m 89.809281,96.910159 10.314559,10.314551 7.6238,-7.6238 c 1.49068,-1.49067 1.49068,-3.890821 0,-5.381512 l -7.6238,-7.623798 z" id="lg-gpsd-logo-path22" />
+      <rect style="fill:#ffc510;fill-opacity:1;stroke-width:2.5" width="14.587501" height="14.587501" x="-9.574996" y="117.44183" transform="matrix(-0.70710678,0.70710678,0.70710678,0.70710678,0,0)" id="lg-gpsd-logo-rect24" />
+      <rect style="fill:#dba600;fill-opacity:1;stroke-width:2.5" width="14.587501" height="14.587501" x="5.0250039" y="117.44183" transform="matrix(-0.70710678,0.70710678,0.70710678,0.70710678,0,0)" id="lg-gpsd-logo-rect26" />
+      <rect style="fill:#ffc510;fill-opacity:1;stroke-width:2.5" width="14.587501" height="14.587501" x="-19.600002" y="102.86682" transform="rotate(-45)" id="lg-gpsd-logo-rect28" />
+      <rect style="fill:#dba600;fill-opacity:1;stroke-width:2.5" width="14.587501" height="14.587501" x="-5.0250039" y="102.86682" transform="rotate(-45)" id="lg-gpsd-logo-rect30" />
+    </g>
+  </g>
+</g>
+  </g>
+</svg>
