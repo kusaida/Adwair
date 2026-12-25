@@ -131,6 +131,43 @@ For example:
 
 If you installed with a custom name or path, pass the same `-n` / `-p` values. Note that `-F` resets all non-standard `folder-*` icons, including ones you may have set by hand. `-d` / `--dry-run` only reports what would happen, so folder icons are left untouched.
 
+## Adwair Design Notes
+
+<details>
+<summary>Icon design guidelines</summary>
+
+All icons share one shape and shadow, while each app keeps its recognizable logo.
+
+## Shape
+
+The canvas is 64×64 px. The background is a 56×56 px rounded square at (4, 4) with a 13 px corner radius.
+
+## Gradient
+
+Use a straight vertical gradient with two stops: `offset="0"` is the bottom, `offset="1"` is the top.
+
+Take a ready-made gradient from `Adwair/make/templates` if one fits.
+
+### Custom colors
+
+If no template fits, use the app's main color for the bottom.
+
+For the top, shift the hue by 15–25° on the HSL color wheel toward the nearest light hue: yellow (60°), cyan (180°) or magenta (300°). For example, blue moves toward cyan (211° → 195°) and purple toward magenta (268° → 294°).
+
+Make the top 10–15% lighter (HSL lightness) and keep it at least as saturated as the bottom. For grays, change only the lightness.
+
+## Shadow
+
+Place the shared Adwair PNG shadow under the background at `x="1.56"`, `y="2"`, sized 61×62 px. This shifts it 1 px down, so it shows about 2 px above, 2.5 px on the sides and 4 px below.
+
+## Logo
+
+Center the logo at (32, 32). Aim for about 44×44 px; anywhere from 32 to 48 px is fine. Keep its proportions.
+
+It should contrast with the background: usually white on color or black, and dark or colored on white. If it goes past the background, clip it to the rounded square.
+
+</details>
+
 ## Credits
 
 Adwair is a derivative work based on and incorporating modified artwork from the following projects:
