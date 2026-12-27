@@ -6,11 +6,13 @@
 #   ./install.sh [OPTIONS]
 #
 # Options:
-#   -c, --color [COLOR]  Use a colored places variant. (default: blue).
+#   -c, --color [COLOR]  Use a colored places variant. (default: blue),
 #                        or an unambiguous prefix, case-insensitive:
 #                          b, blue     g, green    o, orange
 #                          p, pink     pu, purple  r, red
-#                          s, slate    t, teal     y, yellow
+#                          s, slate    sc, scheme  t, teal     y, yellow
+#                        'scheme' follows the active color scheme in apps
+#                        that support current-color-scheme
 #   -a, --apps           Also install colored app icons (light and dark).
 #                        Requires -c. (default: blue).
 #   -n, --name NAME      Theme folder name (default: Adwair)
@@ -49,7 +51,7 @@ COLORS_DIR="$MAKE_DIR/generator/colors"
 APPS_COLORS_DIR="$MAKE_DIR/generator/apps"
 DARK_DIR="$MAKE_DIR/generator/dark"
 
-AVAILABLE_COLORS=(blue green orange pink purple red slate teal yellow)
+AVAILABLE_COLORS=(blue green orange pink purple red scheme slate teal yellow)
 
 COLOR=""
 COLOR_SET=0
@@ -205,6 +207,11 @@ resolve_color() {
 
     if [[ "$lower" == "p" ]]; then
         echo "pink"
+        return 0
+    fi
+
+    if [[ "$lower" == "s" ]]; then
+        echo "slate"
         return 0
     fi
 
@@ -530,6 +537,7 @@ RESOLVED_COLOR="$(resolve_color "${COLOR:-blue}")"
 
 if [[ "$INSTALL_APPS" -eq 1 ]]; then
     [[ "$COLOR_SET" -eq 1 ]] || die "Option -a requires -c (COLOR may be omitted: -c -a = blue)"
+    [[ "$RESOLVED_COLOR" != "scheme" ]] || die "Option -a cannot be combined with -c scheme"
     [[ -d "$APPS_COLORS_DIR/$RESOLVED_COLOR" ]] \
         || die "App color directory not found: $APPS_COLORS_DIR/$RESOLVED_COLOR (run generate_icons.py first)"
 fi

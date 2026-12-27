@@ -141,6 +141,7 @@ COLORS = {
     "pink": {"main": "#d56199", "light": "#e4b0cd"},
     "purple": {"main": "#9141ac", "light": "#b185c6"},
     "slate": {"main": "#6f8396", "light": "#acb2b6"},
+    "scheme": {"main": "#3a87e5", "light": "#93c0ea", "scheme": True},
 }
 
 BASE_MAIN = "#438DE6"
@@ -260,6 +261,141 @@ def recolor_folder(root, main_color, light_color):
                 element.set(attr, replace_colors(value, mapping))
 
 
+def _scheme_paint_repl(match, accent_values):
+    prop, value = match.group(1), match.group(2).strip().lower()
+
+    if prop in ("fill", "stroke", "stop-color") and value in accent_values:
+        return f"{prop}:currentColor"
+
+    return match.group(0)
+
+
+def _add_white_overlay(element, opacity=".45"):
+    if etree.QName(element).localname not in ("path", "rect", "use"):
+        return
+
+    overlay = deepcopy(element)
+    for attr in ("id", "class", "style", "fill", "fill-opacity", "opacity"):
+        overlay.attrib.pop(attr, None)
+
+    overlay.set("fill", "#ffffff")
+    overlay.set("opacity", opacity)
+
+    parent = element.getparent()
+    parent.insert(parent.index(element) + 1, overlay)
+
+
+def apply_color_scheme(root, main_color, light_color):
+    """Replace the static accent with ColorScheme-Highlight / currentColor."""
+    theme = {"main": main_color, "light": light_color}
+    main_derived = {main_color.lower()}
+    light_derived = {light_color.lower()}
+
+    for _base, (which, amount) in BASE_GRADIENT.items():
+        target = main_derived if which == "main" else light_derived
+        target.add(_mix_with_white(theme[which], amount).lower())
+
+    accent_values = main_derived | light_derived
+    light_classes = set()
+
+    paint_re = re.compile(
+        r"(fill|stroke|stop-color)\s*:\s*(#[0-9a-fA-F]{3,8})",
+        re.IGNORECASE,
+    )
+
+    for element in root.iter():
+        if not isinstance(element.tag, str):
+            continue
+
+        if etree.QName(element).localname == "style" and element.text:
+            text = element.text
+            for match in re.finditer(r"\.([A-Za-z0-9_-]+)\s*\{([^}]*)\}", text):
+                for color in re.findall(r"fill\s*:\s*(#[0-9a-fA-F]{3,8})", match.group(2), re.IGNORECASE):
+                    if color.lower() in light_derived:
+                        light_classes.add(match.group(1))
+            element.text = paint_re.sub(
+                lambda m: _scheme_paint_repl(m, accent_values), text
+            )
+
+    light_class_re = (
+        re.compile(r"(?:^|\s)(" + "|".join(map(re.escape, sorted(light_classes))) + r")(?:\s|$)")
+        if light_classes else None
+    )
+
+    for element in list(root.iter()):
+        if not isinstance(element.tag, str):
+            continue
+
+        local = etree.QName(element).localname
+
+        if local in ("defs", "style", "clipPath", "metadata", "title", "desc"):
+            continue
+
+        fill = element.get("fill")
+        is_light = bool(fill and fill.lower() in light_derived)
+        if light_class_re and light_class_re.search(element.get("class") or ""):
+            is_light = True
+
+        if fill and fill.lower() in accent_values:
+            element.set("fill", "currentColor")
+
+        style = element.get("style")
+        if style:
+            element.set("style", paint_re.sub(
+                lambda m: _scheme_paint_repl(m, accent_values), style
+            ))
+
+        if local in ("path", "rect", "use"):
+            if is_light:
+                _add_white_overlay(element)
+            if element.get("fill") == "currentColor":
+                classes = (element.get("class") or "").split()
+                if "ColorScheme-Highlight" not in classes:
+                    element.set("class", " ".join(classes + ["ColorScheme-Highlight"]))
+
+    for gradient in root.iter():
+        if not isinstance(gradient.tag, str):
+            continue
+        if etree.QName(gradient).localname not in ("linearGradient", "radialGradient"):
+            continue
+
+        for stop in gradient:
+            if not isinstance(stop.tag, str) or etree.QName(stop).localname != "stop":
+                continue
+            color = stop.get("stop-color")
+            if color and color.lower() in accent_values:
+                if color.lower() in main_derived:
+                    stop.set("stop-color", "currentColor")
+                    stop.attrib.pop("stop-opacity", None)
+                else:
+                    stop.set("stop-color", "#ffffff")
+                    stop.set("stop-opacity", ".32")
+
+        classes = (gradient.get("class") or "").split()
+        if "ColorScheme-Highlight" not in classes:
+            gradient.set("class", " ".join(classes + ["ColorScheme-Highlight"]))
+
+    defs = None
+    for element in root:
+        if isinstance(element.tag, str) and etree.QName(element).localname == "defs":
+            defs = element
+            break
+
+    scheme_style = etree.Element(f"{{{SVG_NS}}}style")
+    scheme_style.set("id", "current-color-scheme")
+    scheme_style.set("type", "text/css")
+    scheme_style.text = f".ColorScheme-Highlight {{ color: {main_color}; }}"
+
+    if defs is not None:
+        defs.insert(0, scheme_style)
+    else:
+        root.insert(0, scheme_style)
+
+    classes = (root.get("class") or "").split()
+    if "ColorScheme-Highlight" not in classes:
+        root.set("class", " ".join(classes + ["ColorScheme-Highlight"]))
+
+
 def _is_symbolic_paint(value):
     normalized = re.sub(r"\s+", "", value).lower()
     return normalized == "currentcolor" or normalized in BLACK_VALUES
@@ -339,10 +475,12 @@ def create_symbolic(symbolic_root, color, base_key, base_root):
     return group
 
 
-def load_recolored_base(base_path, main_color, light_color):
+def load_recolored_base(base_path, main_color, light_color, scheme=False):
     tree = parse_svg(base_path)
     root = tree.getroot()
     recolor_folder(root, main_color, light_color)
+    if scheme:
+        apply_color_scheme(root, main_color, light_color)
     return root
 
 
@@ -423,14 +561,14 @@ def write_svg(root, path):
 FAILED = []
 
 
-def make_plain_icon(base_key, base_name, main_color, light_color, output_dir):
-    root = load_recolored_base(BASES[base_key], main_color, light_color)
+def make_plain_icon(base_key, base_name, main_color, light_color, output_dir, scheme=False):
+    root = load_recolored_base(BASES[base_key], main_color, light_color, scheme)
     output_file = output_dir / f"{base_name}.svg"
     write_svg(root, output_file)
     print(f"✓ {output_file}")
 
 
-def make_special_icon(base_key, short_name, symbolic_filename, suffix, main_color, light_color, output_dir):
+def make_special_icon(base_key, short_name, symbolic_filename, suffix, main_color, light_color, output_dir, scheme=False):
     symbolic_path = SYMBOLICS / symbolic_filename
 
     if not symbolic_path.exists():
@@ -446,14 +584,19 @@ def make_special_icon(base_key, short_name, symbolic_filename, suffix, main_colo
         FAILED.append((symbolic_filename, f"parse error: {e}"))
         return
 
-    root = load_recolored_base(BASES[base_key], main_color, light_color)
+    root = load_recolored_base(BASES[base_key], main_color, light_color, scheme)
 
     try:
-        symbolic_group = create_symbolic(symbolic_root, main_color, base_key, root)
+        symbolic_group = create_symbolic(
+            symbolic_root, "currentColor" if scheme else main_color, base_key, root
+        )
     except Exception as e:
         print(f"! skip {symbolic_filename}: {e}")
         FAILED.append((symbolic_filename, str(e)))
         return
+
+    if scheme:
+        symbolic_group.set("class", "ColorScheme-Highlight")
 
     root.append(symbolic_group)
 
@@ -784,13 +927,14 @@ for color_name, colors in COLORS.items():
 
     main_color = colors["main"]
     light_color = colors["light"]
+    scheme = colors.get("scheme", False)
 
     print(f"== {color_name} -> {output_dir} ==")
 
-    make_plain_icon("folder", "folder", main_color, light_color, output_dir)
-    make_plain_icon("folder-open", "folder-open", main_color, light_color, output_dir)
-    make_plain_icon("folder-drag-accept", "folder-drag-accept", main_color, light_color, output_dir)
-    make_plain_icon("user-desktop", "user-desktop", main_color, light_color, output_dir)
+    make_plain_icon("folder", "folder", main_color, light_color, output_dir, scheme)
+    make_plain_icon("folder-open", "folder-open", main_color, light_color, output_dir, scheme)
+    make_plain_icon("folder-drag-accept", "folder-drag-accept", main_color, light_color, output_dir, scheme)
+    make_plain_icon("user-desktop", "user-desktop", main_color, light_color, output_dir, scheme)
 
     for short_name, symbolic_filename in SPECIAL_ICONS.items():
 
@@ -798,14 +942,18 @@ for color_name, colors in COLORS.items():
 
         make_special_icon(
             "folder", short_name, symbolic_filename, "",
-            main_color, light_color, output_dir,
+            main_color, light_color, output_dir, scheme,
         )
 
         if result_name in OPEN_ICONS:
             make_special_icon(
                 "folder-open", short_name, symbolic_filename, "-open",
-                main_color, light_color, output_dir,
+                main_color, light_color, output_dir, scheme,
             )
+
+    if scheme:
+        print()
+        continue
 
     app_main, app_light = APP_PALETTE.get(color_name, (main_color, light_color))
 

@@ -45,7 +45,7 @@ gsettings set org.gnome.desktop.interface cursor-theme 'Adwair'
 
 | Option | Description |
 |:-------|:------------|
-| `-c`, `--color [COLOR]` | Use a colored folder variant (default: `blue`); accepts a case-insensitive name or unambiguous prefix, e.g. `b`, `pu` or `s` |
+| `-c`, `--color [COLOR]` | Use a colored folder variant (default: `blue`); accepts a case-insensitive name or unambiguous prefix, e.g. `b`, `pu`, `s` |
 | `-a`, `--apps` | Also install colored app icons, including the dark variants (requires `-c`) |
 | `-n`, `--name NAME` | Theme name (default: `Adwair`); the dark variant is installed as `NAME-dark` |
 | `-p`, `--path PATH` | Installation directory (default: `$HOME/.local/share/icons`) |
@@ -55,7 +55,7 @@ gsettings set org.gnome.desktop.interface cursor-theme 'Adwair'
 | `-d`, `--dry-run` | Preview what would be created, copied or removed without changing anything |
 | `-h`, `--help` | Show help |
 
-Available colors: `blue`, `green`, `orange`, `pink`, `purple`, `red`, `slate`, `teal`, `yellow`.
+Available colors: `blue`, `green`, `orange`, `pink`, `purple`, `red`, `scheme`, `slate`, `teal`, `yellow`.
 
 ### Colored folders
 
@@ -64,6 +64,18 @@ Available colors: `blue`, `green`, `orange`, `pink`, `purple`, `red`, `slate`, `
 ```
 
 ![Adwair folder variants](preview/folders.png)
+
+### Following the active color scheme
+
+```bash
+./install.sh -c scheme
+```
+
+Instead of a fixed color, folder icons use `<style id="current-color-scheme">` with
+`.ColorScheme-Highlight` / `currentColor`, so applications that substitute the active
+accent color recolor the folders automatically.
+In applications that do not support `current-color-scheme` for full-color icons, a blue fallback (`#3a87e5`) is used. `-c scheme` cannot
+be combined with `-a`.
 
 ### Colored app icons
 
