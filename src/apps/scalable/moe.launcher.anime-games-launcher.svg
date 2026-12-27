@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#ffe9c7"/>
+    </linearGradient>
+    <linearGradient id="fur" gradientUnits="userSpaceOnUse" x1="24" y1="14" x2="40" y2="54">
+      <stop offset="0" stop-color="#ffb04a"/>
+      <stop offset="1" stop-color="#f07a1e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd66b"/>
+      <stop offset="1" stop-color="#f5a623"/>
+    </linearGradient>
+    <filter id="soft" x="-.4" y="-.4" width="1.8" height="1.8">
+      <feGaussianBlur stdDeviation="1.6"/>
+    </filter>
+    <clipPath id="tile">
+      <rect x="4" y="4" width="56" height="56" rx="13"/>
+    </clipPath>
+  </defs>
+  <rect x="4" y="5.4" width="56" height="56" rx="13" opacity=".2" filter="url(#soft)"/>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#bg)"/>
+  <circle cx="32" cy="35" r="20" fill="#ffb04a" opacity=".13"/>
+  <circle cx="32" cy="35" r="26" fill="none" stroke="#ffb04a" stroke-opacity=".13" stroke-width="1.2" clip-path="url(#tile)"/>
+  <g transform="translate(34.5 32.5) scale(.8) translate(-37 -33.2)">
+    <g transform="translate(0 1.8)" opacity=".3" filter="url(#soft)" fill="#a9500c">
+      <path d="M22 49V20.500C22 16.100 23.100 13.300 25.100 13C27.700 12.900 32.500 19.100 35.900 25.800L39.500 27.700C41.900 24.300 46.300 21.300 48.500 21.600C50.500 22.100 50.900 28.300 50.700 34C53.400 36.800 53 41 48.600 43.400L30 53.400C26.200 55.400 22 53.600 22 49Z"/>
+      <path d="M0 0"/>
+      <path d="M0 0"/>
+      <path d="M26 50.5C20 58 9.4 55.6 9.8 46.8C10 42 14.4 40.4 14.6 35.6C14.7 33 13.6 31.4 12 30.4" fill="none" stroke="#a9500c" stroke-width="5.4" stroke-linecap="round"/>
+    </g>
+    <path d="M26 50.5C20 58 9.4 55.6 9.8 46.8C10 42 14.4 40.4 14.6 35.6C14.7 33 13.6 31.4 12 30.4" fill="none" stroke="#ee8426" stroke-width="5.6" stroke-linecap="round"/>
+    <path d="M13.2 31.3 12 30.4" fill="none" stroke="#ffe3bd" stroke-width="5.6" stroke-linecap="round"/>
+    <path d="M0 0" fill="url(#fur)"/>
+    <path d="M0 0" fill="url(#fur)"/>
+    <path d="M22 49V20.500C22 16.100 23.100 13.300 25.100 13C27.700 12.900 32.500 19.100 35.900 25.800L39.500 27.700C41.900 24.300 46.300 21.300 48.500 21.600C50.500 22.100 50.900 28.300 50.700 34C53.400 36.800 53 41 48.600 43.400L30 53.400C26.200 55.400 22 53.600 22 49Z" fill="url(#fur)" style=""/>
+    <path d="M 25.2 22.7 C 25.2 19.7 25.5 17.3 26.2 17.1 C 27.4 17.2 29.9 20.3 31.8 24.3 C 29.718 23.672 27.418 23.043 25.2 22.7 Z" fill="#ffd9b0"/>
+    <path d="M 43.1 29.5 C 44.5 27.5 46.7 25.5 47.7 25.5 C 48.5 25.9 48.7 28.7 48.3 32.1 C 46.551 31.193 44.721 30.348 43.1 29.5 Z" fill="#ffd9b0"/>
+  </g>
+  <path d="M51 8.6Q52.408 13.592 57.4 15Q52.408 16.408 51 21.4Q49.592 16.408 44.6 15Q49.592 13.592 51 8.6Z" fill="url(#gold)"/>
+  <path d="M50.5 47.1Q51.248 49.752 53.9 50.5Q51.248 51.248 50.5 53.9Q49.752 51.248 47.1 50.5Q49.752 49.752 50.5 47.1Z" fill="url(#gold)"/>
+  <path d="M12.5 17.4Q13.072 19.428 15.1 20Q13.072 20.572 12.5 22.6Q11.928 20.572 9.9 20Q11.928 19.428 12.5 17.4Z" fill="url(#gold)"/>
+</svg>
