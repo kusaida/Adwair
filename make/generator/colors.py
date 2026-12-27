@@ -286,7 +286,6 @@ def _add_white_overlay(element, opacity=".45"):
 
 
 def apply_color_scheme(root, main_color, light_color):
-    """Replace the static accent with ColorScheme-Highlight / currentColor."""
     theme = {"main": main_color, "light": light_color}
     main_derived = {main_color.lower()}
     light_derived = {light_color.lower()}

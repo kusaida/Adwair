@@ -11,8 +11,6 @@
 #                          b, blue     g, green    o, orange
 #                          p, pink     pu, purple  r, red
 #                          s, slate    sc, scheme  t, teal     y, yellow
-#                        'scheme' follows the active color scheme in apps
-#                        that support current-color-scheme
 #   -a, --apps           Also install colored app icons (light and dark).
 #                        Requires -c. (default: blue).
 #   -n, --name NAME      Theme folder name (default: Adwair)
@@ -120,13 +118,25 @@ spinner_start() {
         return 0
     fi
 
+    local cols max
+    cols="$(tput cols 2>/dev/null || echo "${COLUMNS:-80}")"
+    [[ "$cols" =~ ^[0-9]+$ ]] || cols=80
+    max=$((cols - 9))
+    if (( max < 8 )); then
+        echo "==> $msg..."
+        return 0
+    fi
+    if (( ${#msg} > max )); then
+        msg="${msg:0:max-1}…"
+    fi
+
     (
         local frames=('|' '/' '-' '\') i=0
         case "${LC_ALL:-${LC_CTYPE:-${LANG:-}}}" in
             *[Uu][Tt][Ff]-8*|*[Uu][Tt][Ff]8*) frames=(⠋ ⠙ ⠹ ⠸ ⠼ ⠴ ⠦ ⠧ ⠇ ⠏) ;;
         esac
         while true; do
-            printf '\r==> %s %s' "${frames[i % ${#frames[@]}]}" "$msg"
+            printf '\r\033[K==> %s %s' "${frames[i % ${#frames[@]}]}" "$msg"
             i=$((i + 1))
             sleep 0.1
         done

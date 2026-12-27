@@ -65,7 +65,8 @@ Available colors: `blue`, `green`, `orange`, `pink`, `purple`, `red`, `scheme`, 
 
 ![Adwair folder variants](preview/folders.png)
 
-### Following the active color scheme
+<details>
+<summary>Following the active color scheme</summary> 
 
 ```bash
 ./install.sh -c scheme
@@ -76,6 +77,8 @@ Instead of a fixed color, folder icons use `<style id="current-color-scheme">` w
 accent color recolor the folders automatically.
 In applications that do not support `current-color-scheme` for full-color icons, a blue fallback (`#3a87e5`) is used. `-c scheme` cannot
 be combined with `-a`.
+
+</details>
 
 ### Colored app icons
 
@@ -150,11 +153,11 @@ If you installed with a custom name or path, pass the same `-n` / `-p` values. N
 
 All icons share one shape and shadow, while each app keeps its recognizable logo.
 
-## Shape
+### Shape
 
 The canvas is 64×64 px. The background is a 56×56 px rounded square at (4, 4) with a 13 px corner radius.
 
-## Gradient
+### Gradient
 
 Use a straight vertical gradient with two stops: `offset="0"` is the bottom, `offset="1"` is the top.
 
@@ -168,11 +171,11 @@ For the top, shift the hue by 15–25° on the HSL color wheel toward the neares
 
 Make the top 10–15% lighter (HSL lightness) and keep it at least as saturated as the bottom. For grays, change only the lightness.
 
-## Shadow
+### Shadow
 
 Place the shared Adwair PNG shadow under the background at `x="1.56"`, `y="2"`, sized 61×62 px. This shifts it 1 px down, so it shows about 2 px above, 2.5 px on the sides and 4 px below.
 
-## Logo
+☐ ### Logo
 
 Center the logo at (32, 32). Aim for about 44×44 px; anywhere from 32 to 48 px is fine. Keep its proportions.
 
