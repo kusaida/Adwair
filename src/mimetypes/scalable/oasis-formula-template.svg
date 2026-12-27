@@ -14,10 +14,11 @@
     <stop offset="1" stop-color="#1c25d8" id="g_stop14"/>
   </linearGradient>
   
+<clipPath id="g_pagecut"><path d="m 28 8 c -4.433594 0 -8 3.566406 -8 8 v 96 c 0 4.433594 3.566406 8 8 8 h 72 c 4.433594 0 8.046875 -3.589844 8.042969 -8.019531 v -74.0625 l -22 0.007812 c -4.433594 0 -8.042969 -3.492187 -8.042969 -7.925781 v -22 z"/></clipPath>
 </defs>
 <path d="M3.44 1.354a1.32 1.32 0 0 0-1.323 1.323v12.171c0 .733.59 1.323 1.323 1.323h10.053a1.32 1.32 0 0 0 1.323-1.323V4.53l-3.175-3.175z" filter="url(#a)" opacity=".15" style="paint-order:stroke fill markers" transform="scale(3.7796)"/>
 <g fill-rule="evenodd"><path fill="#f4f4f4" d="M13 4c-2.77 0-5 2.23-5 5v46c0 2.77 2.23 5 5 5h38c2.77 0 5-2.23 5-5V16L44 4z" style="paint-order:stroke fill markers"/><path fill="#bbb" d="m14.816 4.233-3.175-3.175V2.91c0 .733.59 1.323 1.323 1.323z" style="paint-order:stroke fill markers" transform="scale(3.7796)"/></g>
-<g transform="matrix(0.5 0 0 0.5 0 0)"><path id="g_path1" style="display:inline;fill:#ffffff;fill-opacity:0.45554;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;enable-background:new" d="M 108.02197,110.77149 108.01997,37.917971 77.977003,8.0000006 H 63.977046 Z"/>
+<g transform="matrix(0.5 0 0 0.5 0 0)"><path id="g_path1" style="display:inline;fill:#ffffff;fill-opacity:0.45554;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;enable-background:new" clip-path="url(#g_pagecut)" d="M 108.02197,110.77149 108.01997,37.917971 77.977003,8.0000006 H 63.977046 Z"/>
   <g id="g_g1">
     <path d="M 60.967067,61.749994 47.124662,89.434802 40.782071,76.749619 h -4.907127 a 1.8749532,1.8749532 0 0 0 -1.874954,1.874953 1.8749532,1.8749532 0 0 0 1.874954,1.874953 h 2.592722 L 47.1247,97.813593 63.281546,65.4999 h 28.84203 a 1.8749532,1.8749532 0 0 0 1.874953,-1.874953 1.8749532,1.8749532 0 0 0 -1.874953,-1.874953 z" color="#000000" stroke-linecap="round" style="fill:#deddda;fill-opacity:1;fill-rule:evenodd;stroke-width:0.999999;-inkscape-stroke:none" id="g_path5"/>
     <path id="g_rect2807" style="display:inline;fill:#deddda;stroke-width:2;stroke-linecap:round;paint-order:markers stroke fill;enable-background:new;stop-color:#000000" d="m 36.00149,103 h 10.999626 c 1.108,0 2,0.55382 2,1.24174 v 1.26652 c 0,0.68792 -0.892,1.24174 -2,1.24174 H 36.00149 c -1.108,0 -2,-0.55382 -2,-1.24174 v -1.26652 c 0,-0.68792 0.892,-1.24174 2,-1.24174 z"/>

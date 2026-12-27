@@ -39,6 +39,7 @@
     <stop offset="1" stop-color="#1c25d8" id="g_stop14"/>
   </linearGradient>
   
+<clipPath id="g_pagecut"><path d="m 28 8 c -4.433594 0 -8 3.566406 -8 8 v 96 c 0 4.433594 3.566406 8 8 8 h 72 c 4.433594 0 8.046875 -3.589844 8.042969 -8.019531 v -74.0625 l -22 0.007812 c -4.433594 0 -8.042969 -3.492187 -8.042969 -7.925781 v -22 z"/></clipPath>
 </defs>
 <path d="M3.44 1.354a1.32 1.32 0 0 0-1.323 1.323v12.171c0 .733.59 1.323 1.323 1.323h10.053a1.32 1.32 0 0 0 1.323-1.323V4.53l-3.175-3.175z" filter="url(#a)" opacity=".15" style="paint-order:stroke fill markers" transform="scale(3.7796)"/>
 <g fill-rule="evenodd"><path fill="#f4f4f4" d="M13 4c-2.77 0-5 2.23-5 5v46c0 2.77 2.23 5 5 5h38c2.77 0 5-2.23 5-5V16L44 4z" style="paint-order:stroke fill markers"/><path fill="#bbb" d="m14.816 4.233-3.175-3.175V2.91c0 .733.59 1.323 1.323 1.323z" style="paint-order:stroke fill markers" transform="scale(3.7796)"/></g>
@@ -54,7 +55,7 @@
   <rect style="display:inline;fill:#deddda;fill-opacity:1;stroke-width:2;stroke-linecap:round;paint-order:markers stroke fill;enable-background:new;stop-color:#000000" id="g_rect2807-6-1" width="40" height="4" x="31.999992" y="28" rx="2" ry="1.3245217"/>
   <rect transform="scale(1,-1)" style="display:inline;vector-effect:none;fill:url(#g_radialGradient1388-9-9-1);fill-opacity:1;stroke:none;stroke-width:0.125;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;paint-order:normal;enable-background:new" id="g_rect1338-1-2-0" width="42" height="50.034641" x="31.999992" y="-104" rx="4" ry="4"/>
   <rect transform="scale(1,-1)" ry="3.9999979" rx="3.9999979" y="-104" x="31.999992" height="50.034637" width="42" id="g_rect1636-7-6-6" style="display:inline;vector-effect:none;fill:#deddda;fill-opacity:1;stroke:none;stroke-width:0.125;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;paint-order:normal;enable-background:new"/>
-  <path id="g_path1" style="display:inline;fill:#ffffff;fill-opacity:0.45554;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;enable-background:new" d="M 108.02198,110.77149 108.01998,37.91797 77.97701,7.9999996 H 63.97706 Z"/>
+  <path id="g_path1" style="display:inline;fill:#ffffff;fill-opacity:0.45554;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;enable-background:new" clip-path="url(#g_pagecut)" d="M 108.02198,110.77149 108.01998,37.91797 77.97701,7.9999996 H 63.97706 Z"/>
   </g>
 <path d="M43.998 10.999v.586c0 3 2.23 5.416 5 5.416h7v-1.002h-7a4.99 4.99 0 0 1-5.004-5z" filter="url(#b)" opacity=".1" style="paint-order:stroke fill markers"/>
 </svg>

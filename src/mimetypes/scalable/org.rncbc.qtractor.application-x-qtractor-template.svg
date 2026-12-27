@@ -150,6 +150,7 @@
     <stop offset="1" stop-color="#1c25d8" id="g_stop14"/>
   </linearGradient>
   
+<clipPath id="g_pagecut"><path d="m 28 8 c -4.433594 0 -8 3.566406 -8 8 v 96 c 0 4.433594 3.566406 8 8 8 h 72 c 4.433594 0 8.046875 -3.589844 8.042969 -8.019531 v -74.0625 l -22 0.007812 c -4.433594 0 -8.042969 -3.492187 -8.042969 -7.925781 v -22 z"/></clipPath>
 </defs>
 <path d="M3.44 1.354a1.32 1.32 0 0 0-1.323 1.323v12.171c0 .733.59 1.323 1.323 1.323h10.053a1.32 1.32 0 0 0 1.323-1.323V4.53l-3.175-3.175z" filter="url(#a)" opacity=".15" style="paint-order:stroke fill markers" transform="scale(3.7796)"/>
 <g fill-rule="evenodd"><path fill="#f4f4f4" d="M13 4c-2.77 0-5 2.23-5 5v46c0 2.77 2.23 5 5 5h38c2.77 0 5-2.23 5-5V16L44 4z" style="paint-order:stroke fill markers"/><path fill="#bbb" d="m14.816 4.233-3.175-3.175V2.91c0 .733.59 1.323 1.323 1.323z" style="paint-order:stroke fill markers" transform="scale(3.7796)"/></g>
@@ -177,7 +178,7 @@
     <path d="m 80.089909,72.528661 c 5.928709,-7.719522 5.138799,-17.857717 10.218104,-10.388043 4.720872,7.469669 3.961971,19.555112 -1.057614,23.558504 -6.095271,5.437914 -14.999023,-2.928057 -19.002414,-7.170833 -4.003702,-4.24273 3.913216,1.466529 9.841924,-5.999628 z" fill="url(#linearGradient2305)" id="g_path20-9" style="fill:url(#g_linearGradient58);fill-rule:evenodd;stroke:none;stroke-width:0.445366pt"/>
   </g>
   <rect style="opacity:0.3;fill:#f6f5f4;fill-opacity:1;stroke-width:0.204323" id="g_rect1" width="60" height="60" x="37.103008" y="43.919399"/>
-  <path id="g_path1" style="display:inline;fill:#ffffff;fill-opacity:0.45554;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;enable-background:new" d="M 108.02197,110.77149 108.01997,37.917971 77.977003,8.0000006 H 63.977046 Z"/>
+  <path id="g_path1" style="display:inline;fill:#ffffff;fill-opacity:0.45554;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;enable-background:new" clip-path="url(#g_pagecut)" d="M 108.02197,110.77149 108.01997,37.917971 77.977003,8.0000006 H 63.977046 Z"/>
   </g>
 <path d="M43.998 10.999v.586c0 3 2.23 5.416 5 5.416h7v-1.002h-7a4.99 4.99 0 0 1-5.004-5z" filter="url(#b)" opacity=".1" style="paint-order:stroke fill markers"/>
 </svg>
