@@ -6,7 +6,7 @@ Example=folder
 FollowsColorScheme=true
 KDE-Extensions=.svg
 
-Directories=places/scalable,places/symbolic,actions/22,actions/symbolic,apps/scalable,apps/symbolic,categories/32,categories/symbolic,devices/scalable,devices/symbolic,legacy/symbolic,mimetypes/scalable,mimetypes/symbolic,status/scalable,status/symbolic,ui/symbolic
+Directories=places/flat,places/scalable,places/symbolic,actions/22,actions/symbolic,apps/scalable,apps/symbolic,categories/32,categories/symbolic,devices/scalable,devices/symbolic,legacy/symbolic,mimetypes/scalable,mimetypes/symbolic,status/scalable,status/symbolic,ui/symbolic
 
 [actions/22]
 Size=22
@@ -119,3 +119,10 @@ Context=UI
 Type=Scalable
 MinSize=16
 MaxSize=512
+
+[places/flat]
+Size=16
+Context=Places
+Type=Scalable
+MinSize=16
+MaxSize=24
